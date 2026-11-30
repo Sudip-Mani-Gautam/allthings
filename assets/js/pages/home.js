@@ -138,7 +138,9 @@ function renderPostsFeed() {
       !q ||
       p.title.toLowerCase().includes(q) ||
       p.excerpt.toLowerCase().includes(q) ||
-      p.category.toLowerCase().includes(q)
+      p.category.toLowerCase().includes(q) ||
+      (p.focusKeyword && p.focusKeyword.toLowerCase().includes(q)) ||
+      (p.tags && p.tags.some((t) => t.toLowerCase().includes(q)))
   );
 
   if (state.sort === "heat") list.sort((a, b) => b.heatScore - a.heatScore);

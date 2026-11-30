@@ -20,6 +20,18 @@ document.addEventListener("DOMContentLoaded", () => {
   const canon = document.querySelector('link[rel="canonical"]');
   if (canon) canon.setAttribute("href", `https://allthings.pages.dev/post.html?slug=${encodeURIComponent(post.slug)}`);
 
+  const allKeywords = [
+    ...(post.focusKeyword ? [post.focusKeyword] : []),
+    ...(post.secondaryKeywords || []),
+    ...(post.tags || [])
+  ];
+  if (allKeywords.length) {
+    const kwMeta = document.createElement("meta");
+    kwMeta.name = "keywords";
+    kwMeta.content = [...new Set(allKeywords)].join(", ");
+    document.head.appendChild(kwMeta);
+  }
+
   const headerEl = document.querySelector("at-header");
   if (headerEl) headerEl.setAttribute("active-category", post.category);
 
@@ -53,6 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "datePublished": post.publishedAt,
         "mainEntityOfPage": canonicalUrl,
         "inLanguage": "en-US",
+        ...(allKeywords.length ? { "keywords": [...new Set(allKeywords)].join(", ") } : {}),
         "author": { "@type": "Organization", "name": post.author },
         "publisher": { "@type": "Organization", "name": "AllThings US", "url": "https://allthings.pages.dev/" }
       }
@@ -122,6 +135,22 @@ document.addEventListener("DOMContentLoaded", () => {
           <button id="share-post-btn" type="button" class="btn-outline">Copy Article Link</button>
           <a href="category.html?c=${encodeURIComponent(post.category)}" class="btn-outline">More in ${cat ? escapeHtml(cat.name) : "Category"}</a>
         </div>
+
+        ${
+          post.tags?.length
+            ? `<div style="margin-top:24px;padding-top:18px;border-top:1px solid var(--border);">
+                <div style="font-size:0.78rem;font-weight:700;text-transform:uppercase;color:var(--text-muted);margin-bottom:10px;">Related Topics &amp; Tags</div>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                  ${post.tags
+                    .map(
+                      (tag) =>
+                        `<a href="index.html?q=${encodeURIComponent(tag)}" class="cat-pill" style="font-size:0.76rem;padding:4px 10px;">#${escapeHtml(tag)}</a>`
+                    )
+                    .join("")}
+                </div>
+              </div>`
+            : ""
+        }
       </div>
     `;
 
