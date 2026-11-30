@@ -1,5 +1,31 @@
 export const SPORTS_POSTS = [
   {
+    slug: "raiders-vs-browns-where-to-watch-cleveland-weather-prediction",
+    category: "sports",
+    title: "Raiders vs. Browns (LV vs. CLE): Where to Watch, Cleveland Weather & Game Outlook",
+    excerpt: "Everything fans are searching for ahead of Las Vegas Raiders vs. Cleveland Browns: TV channel, Cleveland Ohio stadium weather, Carson Schwesinger watch, and matchup keys.",
+    bodyParagraphs: [
+      "Search interest for Las Vegas Raiders vs. Cleveland Browns (LV vs. CLE) surged +1,650% into the US Top 10 breakouts as fans check Sunday football schedules, broadcast channels, and lakefront Cleveland weather.",
+      "Where to Watch: Fans looking for what channel the Browns game or Raiders game is on can tune into the regional Sunday afternoon NFL broadcast on CBS (or Paramount+ in local markets) and NFL Sunday Ticket on YouTube TV for out-of-market viewers.",
+      "Cleveland Browns Weather Watch: With Huntington Bank Field sitting directly on Lake Erie, wind gusts and crisp late-autumn temperatures in Cleveland, Ohio often impact kicking distances and deep passing efficiency—making run defense and ball security critical.",
+      "Matchup & Prediction Keys: Analysts watching linebackers and defensive standouts—including rising interest around Carson Schwesinger—highlight third-down stops and red-zone turnovers as the deciding factors between Las Vegas and Cleveland."
+    ],
+    takeaways: [
+      "Where to Watch: Regional CBS broadcast, Paramount+ (local), and NFL Sunday Ticket on YouTube TV (out-of-market).",
+      "Cleveland Weather: Monitor Lake Erie wind speeds and temperatures before kickoff for passing & field-goal impact.",
+      "Game Outlook: Expect a physical AFC battle decided by turnovers, trench play, and special teams."
+    ],
+    heatScore: 97,
+    searchVolume: "+1,650% Breakout",
+    searchNumeric: 820000,
+    region: "Cleveland, Las Vegas & US",
+    readTime: "3 min read",
+    publishedAt: "2026-11-30T13:45:00-05:00",
+    author: "AllThings Sports Desk",
+    sourceUrl: "https://www.nfl.com/",
+    sponsored: false
+  },
+  {
     slug: "bronson-reed-3050-nfl-matchups-breakout-us-searches",
     category: "sports",
     title: "Bronson Reed (+3,050%) & NFL Marquee Matchups Sweep Top 10 US Breakout Searches",
