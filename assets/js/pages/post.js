@@ -143,12 +143,22 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
         -->
 
-        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;">
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;align-items:center;">
           <a href="${escapeHtml(post.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="btn-primary">
             Explore Primary Source ↗
           </a>
-          <button id="share-post-btn" type="button" class="btn-outline">Copy Article Link</button>
           <a href="category.html?c=${encodeURIComponent(post.category)}" class="btn-outline">More in ${cat ? escapeHtml(cat.name) : "Category"}</a>
+        </div>
+
+        <div style="margin-top:18px;padding:14px 16px;background:var(--surface-2);border-radius:10px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+          <span style="font-size:0.8rem;font-weight:700;text-transform:uppercase;color:var(--text-muted);margin-right:4px;">Share:</span>
+          <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(canonicalUrl)}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="padding:6px 11px;font-size:0.8rem;">X / Twitter</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(canonicalUrl)}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="padding:6px 11px;font-size:0.8rem;">Facebook</a>
+          <a href="https://www.reddit.com/submit?url=${encodeURIComponent(canonicalUrl)}&title=${encodeURIComponent(post.title)}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="padding:6px 11px;font-size:0.8rem;">Reddit</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(canonicalUrl)}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="padding:6px 11px;font-size:0.8rem;">LinkedIn</a>
+          <a href="https://api.whatsapp.com/send?text=${encodeURIComponent(post.title + ' ' + canonicalUrl)}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="padding:6px 11px;font-size:0.8rem;">WhatsApp</a>
+          <button id="share-post-btn" type="button" class="btn-outline" style="padding:6px 11px;font-size:0.8rem;">Copy Link</button>
+          <button id="native-share-btn" type="button" class="btn-primary" style="padding:6px 11px;font-size:0.8rem;display:none;">Share...</button>
         </div>
 
         ${
@@ -171,8 +181,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.getElementById("share-post-btn")?.addEventListener("click", (e) => {
       navigator.clipboard?.writeText(window.location.href).catch(() => {});
-      e.target.textContent = "✓ Link Copied!";
+      e.target.textContent = "Link Copied!";
     });
+
+    const nativeBtn = document.getElementById("native-share-btn");
+    if (nativeBtn && navigator.share) {
+      nativeBtn.style.display = "inline-flex";
+      nativeBtn.addEventListener("click", () => {
+        navigator.share({ title: post.title, text: post.excerpt, url: window.location.href }).catch(() => {});
+      });
+    }
   }
 
   const relatedEl = document.getElementById("related-posts-grid");
