@@ -159,6 +159,66 @@ function renderPostsFeed() {
   });
 }
 
+function renderLiveFAQ() {
+  const faqGrid = document.getElementById("faq-grid");
+  const faqUpdated = document.getElementById("faq-updated");
+  if (!faqGrid) return;
+
+  const topBreakout = US_BREAKOUT_QUERIES[0];
+  const topSearch = US_SEARCH_CSV[0];
+  const topPost = [...ALL_POSTS].filter((p) => !p.sponsored).sort((a, b) => b.heatScore - a.heatScore)[0];
+
+  const faqs = [
+    {
+      q: "What is trending #1 in the US right now?",
+      a: `${topPost.title}. ${topPost.excerpt}`
+    },
+    {
+      q: "What is the fastest-growing search query in the US?",
+      a: `"${topBreakout.query}" leads all US breakout queries with a ${topBreakout.delta} 7-day surge, alongside top NFL matchups like ${US_BREAKOUT_QUERIES[1].query} (${US_BREAKOUT_QUERIES[1].delta}) and ${US_BREAKOUT_QUERIES[2].query} (${US_BREAKOUT_QUERIES[2].delta}).`
+    },
+    {
+      q: "What is the highest-volume search topic in America?",
+      a: `"${topSearch.query}" holds the #1 overall US search interest score at ${topSearch.interest}/100 (${topSearch.delta}), followed by "${US_SEARCH_CSV[1].query}" (${US_SEARCH_CSV[1].interest}/100) and "${US_SEARCH_CSV[2].query}" (${US_SEARCH_CSV[2].interest}/100).`
+    },
+    {
+      q: "How are US breakout percentages calculated?",
+      a: "Breakout percentages measure the 7-day growth velocity of a search query compared to its previous baseline across the United States, highlighting sudden spikes in sports, retail deals, tech, and weather."
+    }
+  ];
+
+  faqGrid.innerHTML = faqs
+    .map(
+      (f) => `
+    <div>
+      <h3 style="margin:0 0 6px;font-size:1.02rem;">${escapeHtml(f.q)}</h3>
+      <p style="margin:0;color:var(--text-muted);font-size:0.94rem;">${escapeHtml(f.a)}</p>
+    </div>`
+    )
+    .join("");
+
+  if (faqUpdated) {
+    faqUpdated.textContent = `Updated ${formatRelativeTime(topPost.publishedAt)}`;
+  }
+
+  // Inject FAQPage JSON-LD matching visible FAQ content for search & AI answer engines
+  const existing = document.getElementById("home-faq-ld");
+  if (existing) existing.remove();
+  const ld = document.createElement("script");
+  ld.id = "home-faq-ld";
+  ld.type = "application/ld+json";
+  ld.textContent = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a }
+    }))
+  });
+  document.head.appendChild(ld);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   const params = new URLSearchParams(window.location.search);
   const initialQ = params.get("q");
@@ -170,6 +230,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderSearchMatrix();
   renderRisingBreakouts();
   renderPostsFeed();
+  renderLiveFAQ();
   initLivePulse();
 
   const searchInput = document.getElementById("global-search-input");

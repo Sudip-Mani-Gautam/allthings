@@ -68,6 +68,21 @@ document.addEventListener("DOMContentLoaded", () => {
         ...(allKeywords.length ? { "keywords": [...new Set(allKeywords)].join(", ") } : {}),
         "author": { "@type": "Organization", "name": post.author },
         "publisher": { "@type": "Organization", "name": "AllThings US", "url": "https://allthings.pages.dev/" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": `Why is ${post.focusKeyword || post.title} trending in the US?`,
+            "acceptedAnswer": { "@type": "Answer", "text": post.excerpt }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is search interest highest?",
+            "acceptedAnswer": { "@type": "Answer", "text": `${post.region} (${post.searchVolume}).` }
+          }
+        ]
       }
     ]
   });
