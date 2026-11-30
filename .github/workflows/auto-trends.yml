@@ -1,0 +1,34 @@
+name: Auto-Fetch US Trends & Build Static Pages
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # Every 6 hours
+  workflow_dispatch:       # Allow manual run from GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-trends:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch Google Trends US RSS and generate articles
+        run: node scripts/fetch-rss-trends.mjs
+
+      - name: Pre-render index.html, /trends/*.html, and sitemap.xml
+        run: node scripts/build-static.mjs
+
+      - name: Commit and push updated trends
+        run: |
+          git config user.name "AllThings Automation"
+          git config user.email "chatgpt.ai.np@gmail.com"
+          git add data/posts/auto-trends.js index.html sitemap.xml trends/
+          git diff --cached --quiet || (git commit -m "Auto-update US trending topics from RSS" && git push)

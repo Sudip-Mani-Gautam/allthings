@@ -11,8 +11,10 @@ import {
   WEATHER_VIRAL_POSTS,
   FINANCE_POSTS
 } from "./entertainment-and-more.js";
+import { AUTO_TRENDS_POSTS } from "./auto-trends.js";
 
 export const ALL_POSTS = [
+  ...AUTO_TRENDS_POSTS,
   ...SPORTS_POSTS,
   ...RETAIL_DEALS_POSTS,
   ...TECH_GAMING_POSTS,
