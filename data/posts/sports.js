@@ -124,6 +124,27 @@ export const SPORTS_POSTS = [
   {
     slug: "bronson-reed-3050-nfl-matchups-breakout-us-searches",
     category: "sports",
+    focusKeyword: "bronson reed",
+    secondaryKeywords: [
+      "broncos vs steelers",
+      "eagles vs cowboys",
+      "chiefs vs bills",
+      "seahawks vs 49ers",
+      "packers vs rams",
+      "bears vs lions"
+    ],
+    tags: [
+      "bronson reed",
+      "broncos vs steelers",
+      "eagles vs cowboys",
+      "chiefs vs bills",
+      "seahawks vs 49ers",
+      "bills vs chiefs",
+      "packers vs rams",
+      "bears vs lions",
+      "aaron rodgers",
+      "raiders vs browns"
+    ],
     title: "Bronson Reed (+3,050%) & NFL Marquee Matchups Sweep Top 10 US Breakout Searches",
     excerpt: "Bronson Reed leads all US breakout queries at +3,050%, followed by Broncos vs Steelers (+2,950%), Eagles vs Cowboys (+2,800%), and Chiefs vs Bills (+2,700%).",
     bodyParagraphs: [
