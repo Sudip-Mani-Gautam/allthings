@@ -10,7 +10,8 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
-const RSS_URL = "https://trends.google.com/trending/rss?geo=US";
+const RSS_URL = "https://trends.google.com/trending/rss?geo=US&hours=4&status=active";
+const FALLBACK_RSS_URL = "https://trends.google.com/trending/rss?geo=US";
 
 function slugify(str) {
   return String(str)
@@ -63,16 +64,24 @@ function parseTrafficNumber(trafficStr) {
   return parseInt(clean, 10) || 50000;
 }
 
-async function run() {
-  console.log(`Fetching ${RSS_URL}...`);
-  const res = await fetch(RSS_URL, {
+async function fetchRssXml(url) {
+  console.log(`Fetching ${url}...`);
+  const res = await fetch(url, {
     headers: { "User-Agent": "AllThingsUS-Bot/1.0 (+https://allthings.pages.dev)" }
   });
   if (!res.ok) {
     throw new Error(`RSS fetch failed with HTTP ${res.status}`);
   }
   const xml = await res.text();
-  const items = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
+  return xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
+}
+
+async function run() {
+  let items = await fetchRssXml(RSS_URL);
+  if (!items.length) {
+    console.log("No active 4h items; falling back to 24h US RSS...");
+    items = await fetchRssXml(FALLBACK_RSS_URL);
+  }
   console.log(`Found ${items.length} RSS items.`);
 
   const generated = [];

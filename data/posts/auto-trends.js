@@ -1,6 +1,6 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-11-30T08:49:25.939Z
+ * Last synced: 2026-11-30T08:52:26.943Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
@@ -92,21 +92,21 @@ export const AUTO_TRENDS_POSTS = [
       "sports",
       "yahoo sports"
     ],
-    "title": "49ers seahawks game gabby williams: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "MVP Gabby Williams Turns Heads For How She Arrived at the NFL Game Between San Francisco 49ers And Seattle Seahawks. \"49ers seahawks game gabby williams\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "49ers seahawks game gabby williams: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "MVP Gabby Williams Turns Heads For How She Arrived at the NFL Game Between San Francisco 49ers And Seattle Seahawks. \"49ers seahawks game gabby williams\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"49ers seahawks game gabby williams\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "\"49ers seahawks game gabby williams\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
       "Top reported coverage includes: \"MVP Gabby Williams Turns Heads For How She Arrived at the NFL Game Between San Francisco 49ers And Seattle Seahawks\" and \"Valkyries Celebrate Historic Title Across the Bay Area\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
+      "Search volume: 200+ US searches.",
       "Primary coverage: Yahoo Sports.",
       "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
     "publishedAt": "2026-11-30T08:20:00.000Z",
@@ -275,18 +275,18 @@ export const AUTO_TRENDS_POSTS = [
       "delimitation bill",
       "us trends",
       "entertainment",
-      "yahoo"
+      "big news network.com"
     ],
     "title": "delimitation bill: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "India parliament overhaul bill sparks opposition alarm. \"delimitation bill\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "excerpt": "NCP (SP) MP Amar Kale says Party stand on Delimitation Bill undecided, calls HM statement on support &apos;shocking&apos;. \"delimitation bill\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"delimitation bill\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"India parliament overhaul bill sparks opposition alarm\" and \"A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India\".",
+      "\"delimitation bill\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Big News Network.com and national outlets.",
+      "Top reported coverage includes: \"NCP (SP) MP Amar Kale says Party stand on Delimitation Bill undecided, calls HM statement on support &apos;shocking&apos;\" and \"India parliament overhaul bill sparks opposition alarm\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo.",
+      "Primary coverage: Big News Network.com.",
       "Category: entertainment."
     ],
     "heatScore": 85,
@@ -296,7 +296,7 @@ export const AUTO_TRENDS_POSTS = [
     "readTime": "2 min read",
     "publishedAt": "2026-11-30T06:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/news/politics/articles/india-parliament-overhaul-bill-sparks-060031054.html",
+    "sourceUrl": "https://www.bignewsnetwork.com/news/279474302/ncp-sp-mp-amar-kale-says-party-stand-on-delimitation-bill-undecided-calls-hm-statement-on-support-hocking",
     "sponsored": false
   },
   {
