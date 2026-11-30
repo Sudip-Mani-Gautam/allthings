@@ -221,6 +221,8 @@ class AtFooter extends HTMLElement {
             <a href="contact.html">Contact &amp; Advertise</a>
             <a href="privacy.html">Privacy Policy</a>
             <a href="terms.html">Terms &amp; FTC Disclosure</a>
+            <a href="disclaimer.html">Disclaimer</a>
+            <a href="dmca.html">DMCA Policy</a>
             <button type="button" id="open-cookie-settings" class="cookie-link-btn">Cookie Settings</button>
           </div>
         </div>

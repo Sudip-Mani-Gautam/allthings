@@ -23,4 +23,6 @@
   <url><loc>https://allthings.pages.dev/contact.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://allthings.pages.dev/privacy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://allthings.pages.dev/terms.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://allthings.pages.dev/disclaimer.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://allthings.pages.dev/dmca.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
 </urlset>
