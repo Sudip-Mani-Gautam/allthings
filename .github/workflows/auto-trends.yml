@@ -2,7 +2,7 @@ name: Auto-Fetch US Trends & Build Static Pages
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # Every 6 hours
+    - cron: "0 */4 * * *" # Every 4 hours
   workflow_dispatch:       # Allow manual run from GitHub Actions tab
 
 permissions:
