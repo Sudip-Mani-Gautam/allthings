@@ -1,0 +1,8 @@
+# Cloudflare Pages 301 Redirects
+/home / 301
+/news /index.html 301
+/trends /index.html 301
+/about-us /about.html 301
+/contact-us /contact.html 301
+/privacy-policy /privacy.html 301
+/terms-of-service /terms.html 301

@@ -1,0 +1,18 @@
+# AllThings US
+
+> AllThings (https://allthings.pages.dev/) is a United States trending topics and search pulse publication covering Sports, Retail & Deals, Tech & Gaming, Entertainment, Weather & Travel, and Finance & Economy.
+
+## Main Pages
+- [Home](https://allthings.pages.dev/): US Search Velocity Matrix, Top 10 Breakouts, and Latest Briefings
+- [About](https://allthings.pages.dev/about.html): Editorial mission and monetization transparency
+- [Contact](https://allthings.pages.dev/contact.html): Editorial tips and advertising inquiries (chatgpt.ai.np@gmail.com)
+- [Privacy Policy](https://allthings.pages.dev/privacy.html): Cookie and US CCPA privacy disclosures
+- [Terms](https://allthings.pages.dev/terms.html): Terms of Service and FTC affiliate disclosure
+
+## Category Hubs
+- [Sports](https://allthings.pages.dev/category.html?c=sports): NFL matchups, Aaron Rodgers, Bronson Reed, NBA, College Football
+- [Retail & Deals](https://allthings.pages.dev/category.html?c=retail-deals): Black Friday, Cyber Week, Amazon, Walmart, Target, Costco, Macy's
+- [Tech & Gaming](https://allthings.pages.dev/category.html?c=tech-gaming): GTA 6, PS5, Apple, Google, ChatGPT, Roblox
+- [Entertainment](https://allthings.pages.dev/category.html?c=entertainment): Hunger Games, Netflix, YouTube, Wordle
+- [Weather & Travel](https://allthings.pages.dev/category.html?c=weather-alerts): US weather forecasts and holiday travel updates
+- [Finance & Economy](https://allthings.pages.dev/category.html?c=finance-economy): US rates and high-yield savings guides

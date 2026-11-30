@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Advertise — AllThings US</title>
+  <meta name="description"
+    content="Contact the AllThings US team for editorial tips, sponsorship inquiries, and advertising partnerships." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://allthings.pages.dev/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Contact &amp; Advertise — AllThings US" />
+  <meta property="og:description" content="Contact the AllThings US team for editorial tips and advertising partnerships." />
+  <meta property="og:image" content="https://allthings.pages.dev/assets/img/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "url": "https://allthings.pages.dev/contact.html",
+    "name": "Contact & Advertise — AllThings US",
+    "inLanguage": "en-US",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "AllThings US",
+      "email": "chatgpt.ai.np@gmail.com"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <script src="config.js"></script>
+</head>
+
+<body>
+  <at-header show-search="false"></at-header>
+
+  <main id="main-content" class="container legal-page">
+    <article class="legal-card">
+      <h1 class="serif-title">Contact &amp; Advertising</h1>
+      <p style="color:var(--text-muted);font-size:0.86rem;">We respond to US editorial and sponsorship inquiries within
+        1–2 business days.</p>
+
+      <div class="contact-grid">
+        <div>
+          <h2>Direct Channels</h2>
+          <ul>
+            <li><strong>General &amp; Editorial:</strong> <a
+                href="mailto:chatgpt.ai.np@gmail.com">chatgpt.ai.np@gmail.com</a></li>
+            <li><strong>Sponsorships &amp; Ads:</strong> <a
+                href="mailto:chatgpt.ai.np@gmail.com">chatgpt.ai.np@gmail.com</a></li>
+          </ul>
+          <p>Interested in sponsoring our Daily Brief newsletter or native feed placements? Reach out with your campaign
+            dates and target US audience.</p>
+        </div>
+
+              <form id="contact-form" class="contact-form" action="https://formsubmit.co/chatgpt.ai.np@gmail.com"
+                method="POST">
+                <!-- FormSubmit Configuration -->
+                <input type="hidden" name="_subject" value="AllThings US — New Contact / Ad Inquiry" />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_next" value="https://allthings.pages.dev/thanks.html" />
+                <input type="hidden" name="_autoresponse"
+                  value="Thank you for contacting AllThings US! We have received your message and will reply shortly." />
+                <input type="hidden" name="_blacklist"
+                  value="buy followers, crypto pump, casino bonus, seo backlinks, viagra" />
+                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+                <label>
+                  Your Name
+                  <input type="text" name="name" required placeholder="Jane Doe" />
+                </label>
+                <label>
+                  Email Address
+                  <input type="email" name="email" required placeholder="jane@company.com" />
+                </label>
+                <label>
+                  Topic
+                  <select name="topic">
+                    <option value="Advertising / Sponsorship">Advertising / Sponsorship</option>
+                    <option value="News Tip / Trend Submission">News Tip / Trend Submission</option>
+                    <option value="Affiliate Partnership">Affiliate Partnership</option>
+                    <option value="General Feedback">General Feedback</option>
+                  </select>
+                </label>
+                <label>
+                  Message
+                  <textarea name="message" rows="4" required placeholder="Tell us how we can help..."></textarea>
+                </label>
+                <button type="submit" class="btn-primary">Send Message</button>
+              </form>
+      </div>
+    </article>
+  </main>
+
+  <at-footer></at-footer>
+  <script type="module">
+    import "./assets/js/core/ui.js";
+    import { initMonetization } from "./assets/js/core/monetization.js";
+    initMonetization();
+    const nextInput = document.querySelector('input[name="_next"]');
+    if (nextInput) {
+      nextInput.value = `${window.location.origin}/thanks.html`;
+    }
+  </script>
+</body>
+
+</html>

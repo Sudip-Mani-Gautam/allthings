@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Category Hub — AllThings US</title>
+  <meta name="description" content="Explore US trending posts, blogs, and search breakouts by category on AllThings." />
+  <meta name="robots" content="index, follow" />
+  <meta name="geo.region" content="US" />
+  <meta name="geo.placename" content="United States" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Category Hub — AllThings US" />
+  <meta property="og:description" content="Explore US trending posts, blogs, and search breakouts by category on AllThings." />
+  <meta property="og:image" content="https://allthings.pages.dev/assets/img/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Category Hub — AllThings US" />
+  <meta name="twitter:description" content="Explore US trending posts, blogs, and search breakouts by category on AllThings." />
+  <meta name="twitter:image" content="https://allthings.pages.dev/assets/img/og-cover.svg" />
+  <meta name="google-adsense-account" content="ca-pub-4841042792929065" />
+  <link rel="canonical" href="https://allthings.pages.dev/category.html" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <script src="config.js"></script>
+</head>
+<body>
+  <at-header></at-header>
+
+  <main id="main-content" class="container main-layout">
+    <section id="category-hero" class="category-hero"></section>
+
+    <div class="content-grid">
+      <div>
+        <div id="category-posts-grid" class="posts-grid"></div>
+        <!-- Uncomment when adding manual Category In-Feed AdSense slot ID in config.js
+        <div class="ad-slot ad-infeed-banner" data-ad-slot="inFeedNative">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-placeholder">
+            <span>Category In-Feed Display Ad</span>
+          </div>
+        </div>
+        -->
+      </div>
+
+      <aside class="sidebar-column">
+        <!-- Uncomment when adding manual Sidebar AdSense slot ID in config.js
+        <div class="ad-slot ad-rect" data-ad-slot="sidebarRect">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-placeholder"><span>300 × 250 Sidebar Ad</span></div>
+        </div>
+        -->
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-header">
+            <h3>📈 Top Queries in Category</h3>
+            <span class="badge-soft">US</span>
+          </div>
+          <div id="category-queries"></div>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-header">
+            <h3>🛍️ Trending US Picks</h3>
+            <span class="affiliate-tag">Affiliate</span>
+          </div>
+          <div id="deals-list" class="deals-list"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <at-footer></at-footer>
+  <script type="module" src="assets/js/pages/category.js"></script>
+</body>
+</html>

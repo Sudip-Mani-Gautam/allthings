@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AllThings — All Trending Topics in the US Right Now</title>
+  <meta name="description" content="Real-time US trending topics, search velocity matrix, and category-wise briefings across Sports, Retail & Deals, Tech & Gaming, Entertainment, Weather, and Finance." />
+  <meta name="robots" content="index, follow" />
+  <!-- Paste your Search Console & Bing Webmaster verification codes below -->
+  <!-- <meta name="google-site-verification" content="YOUR_GSC_CODE" /> -->
+  <!-- <meta name="msvalidate.01" content="YOUR_BING_CODE" /> -->
+  <meta name="google-adsense-account" content="ca-pub-4841042792929065" />
+  <meta name="geo.region" content="US" />
+  <meta name="geo.placename" content="United States" />
+  <link rel="canonical" href="https://allthings.pages.dev/" />
+  <link rel="alternate" hreflang="en-US" href="https://allthings.pages.dev/" />
+  <link rel="alternate" hreflang="x-default" href="https://allthings.pages.dev/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="AllThings — What America Is Talking About Right Now" />
+  <meta property="og:description" content="Track every breaking and viral trend across the United States in real time." />
+  <meta property="og:url" content="https://allthings.pages.dev/" />
+  <meta property="og:site_name" content="AllThings" />
+  <meta property="og:image" content="https://allthings.pages.dev/assets/img/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AllThings — What America Is Talking About Right Now" />
+  <meta name="twitter:description" content="Track every breaking and viral trend across the United States in real time." />
+  <meta name="twitter:image" content="https://allthings.pages.dev/assets/img/og-cover.svg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "AllThings US",
+        "url": "https://allthings.pages.dev/",
+        "email": "chatgpt.ai.np@gmail.com",
+        "areaServed": "US"
+      },
+      {
+        "@type": "WebSite",
+        "name": "AllThings",
+        "url": "https://allthings.pages.dev/",
+        "inLanguage": "en-US",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://allthings.pages.dev/index.html?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Cpath d='M16 44L28 20l8 14 6-10 8 20H16z' fill='%23ef4444'/%3E%3Ccircle cx='48' cy='18' r='5' fill='%233b82f6'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <script src="config.js"></script>
+</head>
+<body>
+  <at-header active-category="all"></at-header>
+
+  <div class="ticker-bar" aria-label="Trending US Headlines">
+    <div class="container ticker-inner">
+      <span class="ticker-label">TRENDING NOW</span>
+      <div class="ticker-track-wrap">
+        <div id="ticker-track" class="ticker-track">
+          <span>Loading live US trends...</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Uncomment when adding manual AdSense Leaderboard slot ID in config.js
+  <div class="container ad-top-wrap">
+    <div class="ad-slot ad-leaderboard" data-ad-slot="headerLeaderboard">
+      <span class="ad-label">Advertisement</span>
+      <div class="ad-placeholder">
+        <span>728 × 90 Leaderboard Ad Slot</span>
+        <small>Configure your Google AdSense ID in <code>config.js</code></small>
+      </div>
+    </div>
+  </div>
+  -->
+
+  <main id="main-content" class="container main-layout">
+    <!-- Hero Lead + Rising Stories -->
+    <section id="hero-section" class="hero-section" aria-label="Top US Trending Story"></section>
+
+    <!-- US Search Velocity Matrix -->
+    <section id="matrix-section" class="matrix-section" aria-label="US Search Velocity Matrix">
+      <div class="section-header" style="margin-bottom:0;">
+        <div>
+          <h2 class="section-title">📊 US Search Velocity Matrix</h2>
+          <p class="section-subtitle">Live snapshot of top-searched US queries &amp; 7-day percentage breakouts — click any tile to explore its category hub</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span class="breakout-pill">US Top 50 Pulse</span>
+          <button id="toggle-matrix-btn" class="btn-outline" type="button" style="padding:5px 12px;font-size:0.78rem;">Show All 50 ↓</button>
+        </div>
+      </div>
+      <div id="matrix-grid" class="matrix-grid"></div>
+    </section>
+
+    <div class="content-grid">
+      <!-- Main Editorial Feed -->
+      <div class="feed-column">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Latest US Briefings &amp; Blogs</h2>
+            <p class="section-subtitle" id="feed-count">Loading briefings...</p>
+          </div>
+          <div>
+            <label for="sort-select" class="sr-only">Sort posts</label>
+            <select id="sort-select" class="sort-select">
+              <option value="heat">Hottest First</option>
+              <option value="newest">Most Recent</option>
+              <option value="searches">Highest Search Volume</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="posts-grid" class="posts-grid"></div>
+
+        <!-- Uncomment when adding manual In-Feed AdSense slot ID in config.js
+        <div class="ad-slot ad-infeed-banner" data-ad-slot="inFeedNative">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-placeholder">
+            <span>Responsive In-Feed Display Ad</span>
+            <small>High-visibility placement between editorial cards</small>
+          </div>
+        </div>
+        -->
+
+        <!-- Real-Time Public US Web Pulse -->
+        <section class="live-pulse-section" aria-label="Real-Time US Web Pulse">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title"><span class="live-dot"></span> Real-Time US Web Pulse</h2>
+              <p class="section-subtitle">Live trending articles &amp; tech discussions from public US feeds</p>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span id="live-status" class="live-status-badge">Syncing...</span>
+              <button id="refresh-live-btn" class="btn-outline" type="button" style="padding:5px 10px;font-size:0.78rem;">↻ Refresh</button>
+            </div>
+          </div>
+          <div class="pulse-tabs">
+            <button class="pulse-tab active" data-pulse="wiki" type="button">Wikipedia Most Read (US/EN)</button>
+            <button class="pulse-tab" data-pulse="hn" type="button">Tech &amp; Startup Pulse</button>
+          </div>
+          <div id="live-pulse-list" class="live-pulse-list"></div>
+        </section>
+
+        <!-- AEO Direct-Answer & FAQ Section -->
+        <section class="live-pulse-section" aria-label="About US Trend Tracking FAQ">
+          <h2 class="section-title" style="margin-bottom:12px;">How AllThings Tracks US Trends (FAQ)</h2>
+          <div style="display:flex;flex-direction:column;gap:14px;font-size:0.94rem;">
+            <div>
+              <h3 style="margin:0 0 4px;font-size:1rem;">What is AllThings US?</h3>
+              <p style="margin:0;color:var(--text-muted);">AllThings is an independent United States trend tracker that combines US search interest scores, 7-day breakout percentages, and live public web feeds into concise category briefings.</p>
+            </div>
+            <div>
+              <h3 style="margin:0 0 4px;font-size:1rem;">How are US breakout percentages calculated?</h3>
+              <p style="margin:0;color:var(--text-muted);">Breakout percentages measure the 7-day growth velocity of a search query compared to its previous baseline across the United States, highlighting sudden spikes like NFL matchups or major retail events.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Monetization & Breakouts Sidebar -->
+      <aside class="sidebar-column" aria-label="Breakouts, Newsletter, and Deals">
+        <!-- Uncomment when adding manual Sidebar AdSense slot ID in config.js
+        <div class="ad-slot ad-rect" data-ad-slot="sidebarRect">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-placeholder">
+            <span>300 × 250 Medium Rectangle</span>
+            <small>Primary Sidebar Ad Unit</small>
+          </div>
+        </div>
+        -->
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-header">
+            <h3>🚀 Fastest US Breakouts</h3>
+            <span class="badge-soft">7-Day %</span>
+          </div>
+          <ol id="rising-index-list" class="rising-list"></ol>
+        </div>
+
+        <div class="sidebar-card newsletter-card" id="newsletter-box">
+          <h3>The AllThings Morning Brief</h3>
+          <p>Get the top 5 US trending topics, breakout queries, and deals in your inbox at 7:00 AM ET.</p>
+          <form id="newsletter-form" class="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="you@example.com" required aria-label="Email address" />
+            <button type="submit" class="btn-primary btn-full">Subscribe Free</button>
+          </form>
+          <p id="newsletter-msg" class="form-feedback" aria-live="polite"></p>
+          <small class="privacy-note">No spam. Unsubscribe anytime. <a href="privacy.html">Privacy Policy</a></small>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-header">
+            <h3>🛍️ Trending US Picks</h3>
+            <span class="affiliate-tag">Affiliate</span>
+          </div>
+          <p class="deals-disclaimer">Curated gear &amp; tools trending in the US. <a href="terms.html#affiliate">Disclosure</a></p>
+          <div id="deals-list" class="deals-list"></div>
+        </div>
+
+        <!-- Uncomment when adding manual Sticky Sidebar AdSense slot ID in config.js
+        <div class="ad-slot ad-rect sticky-ad" data-ad-slot="sidebarRect">
+          <span class="ad-label">Advertisement</span>
+          <div class="ad-placeholder">
+            <span>300 × 250 Sticky Ad Unit</span>
+            <small>High-viewability sticky slot</small>
+          </div>
+        </div>
+        -->
+      </aside>
+    </div>
+  </main>
+
+  <at-footer></at-footer>
+
+  <script type="module" src="assets/js/pages/home.js"></script>
+</body>
+</html>
