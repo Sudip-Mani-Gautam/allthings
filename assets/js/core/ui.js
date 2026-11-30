@@ -103,7 +103,7 @@ class AtHeader extends HTMLElement {
 
       <nav class="category-nav" aria-label="Category Hubs">
         <div class="container category-inner">
-          <a href="index.html" class="cat-pill ${activeCat === "all" ? "active" : ""}">All US Trends</a>
+          <a href="index.html" class="cat-pill ${activeCat === "all" ? "active" : ""}">🔥 All US Trends</a>
           ${CATEGORIES.map(
             (c) => `
             <a href="category.html?c=${encodeURIComponent(c.slug)}" class="cat-pill ${activeCat === c.slug ? "active" : ""}">
