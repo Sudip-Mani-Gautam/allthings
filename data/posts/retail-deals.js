@@ -1,5 +1,41 @@
 export const RETAIL_DEALS_POSTS = [
   {
+    slug: "target-cyber-monday-deals-walmart-pokemon-30th-anniversary",
+    category: "retail-deals",
+    focusKeyword: "target cyber monday deals",
+    secondaryKeywords: [
+      "walmart pokemon cyber monday",
+      "pokemon 30th anniversary"
+    ],
+    tags: [
+      "target cyber monday deals",
+      "walmart pokemon cyber monday",
+      "pokemon 30th anniversary",
+      "bank"
+    ],
+    title: "Target Cyber Monday Deals & Walmart Pokemon Cyber Monday Drops Ahead of Pokemon 30th Anniversary",
+    excerpt: "Shoppers are rushing to Target Cyber Monday deals and Walmart Pokemon Cyber Monday collector bundles as hype builds for the Pokemon 30th Anniversary.",
+    bodyParagraphs: [
+      "Cyber Monday momentum is peaking across US retail as 'target cyber monday deals' and 'walmart pokemon cyber monday' climb the shopping charts.",
+      "Trading card collectors and families are tracking limited-run Elite Trainer Boxes, tin bundles, and Switch titles ahead of Pokemon 30th Anniversary celebrations.",
+      "Target Circle and Walmart+ members are using early-access windows to grab discounted toys, electronics, and household essentials before inventory sells out."
+    ],
+    takeaways: [
+      "Target Cyber Monday deals cover electronics, toys, and home essentials.",
+      "Walmart Pokemon Cyber Monday bundles are selling fast among collectors.",
+      "Compare unit prices and check official retailer stock alerts before buying."
+    ],
+    heatScore: 93,
+    searchVolume: "Cyber Monday Surge",
+    searchNumeric: 690000,
+    region: "Nationwide US",
+    readTime: "3 min read",
+    publishedAt: "2026-11-30T08:10:00Z",
+    author: "AllThings Deals Team",
+    sourceUrl: "https://www.target.com/",
+    sponsored: false
+  },
+  {
     slug: "black-friday-cyber-week-us-retail-surge-macys-walmart-target",
     category: "retail-deals",
     title: "US Retail Surge: Macy's (+200%), Black Friday Deals (+180%) & Walmart (+50%) Lead Shopper Searches",

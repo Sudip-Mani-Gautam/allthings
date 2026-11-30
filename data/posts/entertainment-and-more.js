@@ -1,5 +1,33 @@
 export const ENTERTAINMENT_POSTS = [
   {
+    slug: "when-is-spotify-wrapped-coming-out-paul-walker-trends",
+    category: "entertainment",
+    focusKeyword: "when is spotify wrapped coming out",
+    secondaryKeywords: ["spotify wrapped", "paul walker"],
+    tags: ["when is spotify wrapped coming out", "paul walker", "spotify wrapped", "music trends"],
+    title: "When Is Spotify Wrapped Coming Out? Plus Why Paul Walker Is Trending in the US",
+    excerpt: "US listeners are searching when Spotify Wrapped drops this week alongside anniversary tributes to Fast & Furious star Paul Walker.",
+    bodyParagraphs: [
+      "Every late November and early December, 'when is Spotify Wrapped coming out' spikes across the United States as millions of listeners await their personalized year-in-review playlists and top artist cards.",
+      "Spotify typically rolls out Wrapped in the first week of December after finalizing late-autumn listening data, with social media feeds already buzzing with predictions.",
+      "In film culture, fans across the US are also sharing tribute clips and Fast & Furious memories honoring actor Paul Walker on the anniversary of his passing."
+    ],
+    takeaways: [
+      "Spotify Wrapped historically launches in late November or the first week of December.",
+      "Make sure your Spotify mobile app is updated to see the interactive story cards.",
+      "Paul Walker tributes are trending across X, TikTok, and YouTube."
+    ],
+    heatScore: 92,
+    searchVolume: "Breakout Query",
+    searchNumeric: 610000,
+    region: "Nationwide US",
+    readTime: "2 min read",
+    publishedAt: "2026-11-30T08:20:00Z",
+    author: "AllThings Culture Desk",
+    sourceUrl: "https://newsroom.spotify.com/",
+    sponsored: false
+  },
+  {
     slug: "hunger-games-netflix-youtube-us-streaming-buzz",
     category: "entertainment",
     title: "Hunger Games (+10%) & Netflix (+8%) Climb US Entertainment Charts",
@@ -27,6 +55,55 @@ export const ENTERTAINMENT_POSTS = [
 ];
 
 export const WEATHER_VIRAL_POSTS = [
+  {
+    slug: "7-4-earthquake-alaska-aftershock-los-angeles-weather-flight-status",
+    category: "weather-alerts",
+    focusKeyword: "7.4 earthquake alaska",
+    secondaryKeywords: [
+      "aftershock",
+      "weather los angeles",
+      "sunday post thanksgiving flight status",
+      "christchurch weather",
+      "qantas"
+    ],
+    tags: [
+      "7.4 earthquake alaska",
+      "aftershock",
+      "weather los angeles",
+      "sunday post thanksgiving flight status",
+      "christchurch weather",
+      "qantas",
+      "allison saul boulder city",
+      "iran news",
+      "russia news",
+      "spain elections pedro sanchez",
+      "delimitation bill",
+      "housing authority",
+      "housing development",
+      "mohsen rezaei"
+    ],
+    title: "7.4 Earthquake Alaska & Aftershock Alerts, Los Angeles Weather & Sunday Post-Thanksgiving Flight Status",
+    excerpt: "Breaking US seismic and travel updates: 7.4 Alaska earthquake and aftershock tracking, Los Angeles weather forecast, and Sunday post-Thanksgiving airport flight status.",
+    bodyParagraphs: [
+      "Search interest spiked nationwide for '7.4 earthquake alaska' and 'aftershock' as US geological monitors and coastal residents track seismic activity and official USGS advisories.",
+      "On the travel front, millions of Americans returning home searched 'sunday post thanksgiving flight status' alongside 'weather los angeles' and international carrier updates like 'qantas' and 'christchurch weather'.",
+      "Meanwhile, civic and world-news readers in the US are also following 'housing authority', 'housing development', 'allison saul boulder city', 'iran news', 'russia news', 'spain elections pedro sanchez', and 'delimitation bill'."
+    ],
+    takeaways: [
+      "Check USGS.gov for verified magnitude, depth, and aftershock updates for Alaska.",
+      "Verify airline apps directly for Sunday post-Thanksgiving flight status and gate changes.",
+      "Los Angeles weather remains mild compared to winter fronts impacting Midwest hubs."
+    ],
+    heatScore: 96,
+    searchVolume: "Breaking US Alert",
+    searchNumeric: 780000,
+    region: "Alaska, California & US",
+    readTime: "3 min read",
+    publishedAt: "2026-11-30T08:15:00Z",
+    author: "AllThings National Desk",
+    sourceUrl: "https://earthquake.usgs.gov/",
+    sponsored: false
+  },
   {
     slug: "us-weather-100-index-thanksgiving-2026-travel",
     category: "weather-alerts",

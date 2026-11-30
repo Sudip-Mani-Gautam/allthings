@@ -1,5 +1,48 @@
 export const SPORTS_POSTS = [
   {
+    slug: "afc-playoff-standings-49ers-seahawks-nfl-mlb-trends",
+    category: "sports",
+    focusKeyword: "afc playoff standings",
+    secondaryKeywords: [
+      "nfl reddit",
+      "49ers seahawks game gabby williams",
+      "shane steichen",
+      "kenley jansen",
+      "michael soroka",
+      "guadalajara vs guadalajara"
+    ],
+    tags: [
+      "afc playoff standings",
+      "nfl reddit",
+      "49ers seahawks game gabby williams",
+      "shane steichen",
+      "kenley jansen",
+      "michael soroka",
+      "guadalajara vs guadalajara"
+    ],
+    title: "AFC Playoff Standings, 49ers Seahawks Game & Coaching/MLB Moves: Shane Steichen, Kenley Jansen, Michael Soroka",
+    excerpt: "Latest US sports pulse: AFC playoff standings, NFL Reddit discussions, 49ers Seahawks game buzz, Colts coach Shane Steichen, and MLB updates on Kenley Jansen and Michael Soroka.",
+    bodyParagraphs: [
+      "Football fans across the US are closely refreshing 'afc playoff standings' and 'nfl reddit' threads as wild-card tiebreakers tighten heading into December.",
+      "In the NFC West, '49ers seahawks game' searches spiked alongside crossover sports buzz around Gabby Williams, while AFC followers debate Colts head coach Shane Steichen's late-game strategy.",
+      "On the baseball and soccer front, hot-stove watchers are tracking veteran closer Kenley Jansen and pitcher Michael Soroka, while Liga MX fans search Guadalajara vs. Guadalajara."
+    ],
+    takeaways: [
+      "AFC playoff standings are shifting weekly with razor-thin wild-card margins.",
+      "Shane Steichen and NFC West matchups remain top NFL talking points.",
+      "MLB free-agency rumors around Kenley Jansen and Michael Soroka are heating up."
+    ],
+    heatScore: 95,
+    searchVolume: "Trending US Sports",
+    searchNumeric: 730000,
+    region: "Nationwide US",
+    readTime: "3 min read",
+    publishedAt: "2026-11-30T08:12:00Z",
+    author: "AllThings Sports Desk",
+    sourceUrl: "https://www.nfl.com/standings/",
+    sponsored: false
+  },
+  {
     slug: "patriots-vs-chargers-where-to-watch-qb-player-stats",
     category: "sports",
     focusKeyword: "patriots vs chargers",
