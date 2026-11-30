@@ -14,12 +14,17 @@ export function escapeHtml(str) {
 }
 
 export function formatRelativeTime(isoString) {
-  const diffMs = Date.now() - new Date(isoString).getTime();
-  const mins = Math.max(1, Math.floor(diffMs / 60000));
+  const ts = new Date(isoString).getTime();
+  if (Number.isNaN(ts)) return "Today";
+  const diffMs = Date.now() - ts;
+  if (diffMs < 60000) return "Just now";
+  const mins = Math.floor(diffMs / 60000);
   if (mins < 60) return `${mins}m ago`;
   const hrs = Math.floor(mins / 60);
   if (hrs < 24) return `${hrs}h ago`;
-  return `${Math.floor(hrs / 24)}d ago`;
+  const days = Math.floor(hrs / 24);
+  if (days < 7) return `${days}d ago`;
+  return new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric" }).format(ts);
 }
 
 export function renderPostCard(post) {

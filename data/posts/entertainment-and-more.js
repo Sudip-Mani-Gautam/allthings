@@ -19,7 +19,7 @@ export const ENTERTAINMENT_POSTS = [
     searchNumeric: 320000,
     region: "Los Angeles & National",
     readTime: "2 min read",
-    publishedAt: "2026-11-30T09:50:00-05:00",
+    publishedAt: "2026-11-30T04:50:00Z",
     author: "AllThings Culture Desk",
     sourceUrl: "https://www.netflix.com/",
     sponsored: false
@@ -47,7 +47,7 @@ export const WEATHER_VIRAL_POSTS = [
     searchNumeric: 1000000,
     region: "Nationwide US",
     readTime: "3 min read",
-    publishedAt: "2026-11-30T12:00:00-05:00",
+    publishedAt: "2026-11-30T07:00:00Z",
     author: "AllThings National Desk",
     sourceUrl: "https://www.weather.gov/",
     sponsored: false
@@ -75,7 +75,7 @@ export const FINANCE_POSTS = [
     searchNumeric: 100000,
     region: "United States",
     readTime: "2 min read",
-    publishedAt: "2026-11-30T07:00:00-05:00",
+    publishedAt: "2026-11-30T02:00:00Z",
     author: "AllThings Partner Studio",
     sourceUrl: "contact.html",
     sponsored: true

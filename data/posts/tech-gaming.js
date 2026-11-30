@@ -19,7 +19,7 @@ export const TECH_GAMING_POSTS = [
     searchNumeric: 900000,
     region: "Nationwide US",
     readTime: "3 min read",
-    publishedAt: "2026-11-30T11:20:00-05:00",
+    publishedAt: "2026-11-30T06:10:00Z",
     author: "AllThings Tech & Gaming",
     sourceUrl: "https://www.rockstargames.com/",
     sponsored: false
@@ -44,7 +44,7 @@ export const TECH_GAMING_POSTS = [
     searchNumeric: 480000,
     region: "Silicon Valley & US",
     readTime: "3 min read",
-    publishedAt: "2026-11-30T08:40:00-05:00",
+    publishedAt: "2026-11-30T03:40:00Z",
     author: "AllThings Tech Desk",
     sourceUrl: "https://www.apple.com/",
     sponsored: false

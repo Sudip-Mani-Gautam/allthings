@@ -52,7 +52,7 @@ export const SPORTS_POSTS = [
     searchNumeric: 810000,
     region: "New England, Los Angeles & US",
     readTime: "3 min read",
-    publishedAt: "2026-11-30T13:52:00-05:00",
+    publishedAt: "2026-11-30T08:05:00Z",
     author: "AllThings Sports Desk",
     sourceUrl: "https://www.nfl.com/",
     sponsored: false
@@ -116,7 +116,7 @@ export const SPORTS_POSTS = [
     searchNumeric: 820000,
     region: "Cleveland, Las Vegas & US",
     readTime: "3 min read",
-    publishedAt: "2026-11-30T13:45:00-05:00",
+    publishedAt: "2026-11-30T07:45:00Z",
     author: "AllThings Sports Desk",
     sourceUrl: "https://www.nfl.com/",
     sponsored: false
@@ -162,7 +162,7 @@ export const SPORTS_POSTS = [
     searchNumeric: 990000,
     region: "Nationwide US",
     readTime: "3 min read",
-    publishedAt: "2026-11-30T12:45:00-05:00",
+    publishedAt: "2026-11-30T07:15:00Z",
     author: "AllThings Sports Desk",
     sourceUrl: "https://www.espn.com/",
     sponsored: false
@@ -187,7 +187,7 @@ export const SPORTS_POSTS = [
     searchNumeric: 950000,
     region: "Nationwide US",
     readTime: "3 min read",
-    publishedAt: "2026-11-30T12:10:00-05:00",
+    publishedAt: "2026-11-30T06:30:00Z",
     author: "AllThings Sports Desk",
     sourceUrl: "https://www.nfl.com/",
     sponsored: false
@@ -212,7 +212,7 @@ export const SPORTS_POSTS = [
     searchNumeric: 750000,
     region: "United States",
     readTime: "4 min read",
-    publishedAt: "2026-11-30T10:30:00-05:00",
+    publishedAt: "2026-11-30T05:20:00Z",
     author: "AllThings Sports Desk",
     sourceUrl: "https://www.espn.com/nfl/",
     sponsored: false

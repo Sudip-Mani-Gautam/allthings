@@ -19,7 +19,7 @@ export const RETAIL_DEALS_POSTS = [
     searchNumeric: 890000,
     region: "Nationwide US",
     readTime: "3 min read",
-    publishedAt: "2026-11-30T11:45:00-05:00",
+    publishedAt: "2026-11-30T06:50:00Z",
     author: "AllThings Consumer Desk",
     sourceUrl: "https://www.amazon.com/",
     sponsored: false
@@ -44,7 +44,7 @@ export const RETAIL_DEALS_POSTS = [
     searchNumeric: 520000,
     region: "United States",
     readTime: "3 min read",
-    publishedAt: "2026-11-30T09:15:00-05:00",
+    publishedAt: "2026-11-30T04:15:00Z",
     author: "AllThings Deals Team",
     sourceUrl: "https://www.bestbuy.com/",
     sponsored: false
