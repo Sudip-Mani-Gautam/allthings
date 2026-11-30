@@ -1,5 +1,63 @@
 export const SPORTS_POSTS = [
   {
+    slug: "patriots-vs-chargers-where-to-watch-qb-player-stats",
+    category: "sports",
+    focusKeyword: "patriots vs chargers",
+    secondaryKeywords: [
+      "new england patriots vs chargers",
+      "chargers vs patriots",
+      "where to watch new england patriots vs chargers",
+      "new england patriots vs chargers match player stats",
+      "tommy devito",
+      "rhamondre stevenson",
+      "chargers qb",
+      "patriots qb"
+    ],
+    tags: [
+      "patriots vs chargers",
+      "tommy devito",
+      "rhamondre stevenson",
+      "chargers vs patriots",
+      "chargers qb",
+      "new england patriots vs chargers match player stats",
+      "patriots qb",
+      "patriots - chargers",
+      "patriots chargers",
+      "uiagalelei",
+      "jonas gray",
+      "new england patriots vs chargers",
+      "chargers quarterback",
+      "where to watch new england patriots vs chargers",
+      "devito patriots",
+      "tommy cutlets",
+      "chargers patriots",
+      "corey kiner",
+      "pats vs chargers"
+    ],
+    title: "Patriots vs. Chargers: Where to Watch, QB Depth Chart & Match Player Stats",
+    excerpt: "New England Patriots vs. Los Angeles Chargers (Pats vs. Chargers) breakdown: where to watch, Patriots & Chargers QB updates including Tommy DeVito ('Tommy Cutlets'), Rhamondre Stevenson, and player stats.",
+    bodyParagraphs: [
+      "Searches for Patriots vs. Chargers and New England Patriots vs. Chargers surged across the US as fans track quarterback storylines, backfield workloads, and live match player stats.",
+      "Quarterback & Roster Watch: Fans searching Patriots QB and Chargers QB are closely following Tommy DeVito ('Tommy Cutlets' / DeVito Patriots) alongside depth-chart chatter around Matayo/DJ Uiagalelei, Corey Kiner, and throwback comparisons to former Patriots rushers like Jonas Gray.",
+      "Ground Game & Match Player Stats: Running back Rhamondre Stevenson remains a centerpiece of New England's offensive production, while Los Angeles counters with explosive passing efficiency and red-zone execution from its starting Chargers quarterback.",
+      "Where to Watch New England Patriots vs. Chargers: Check your local NFL broadcast listings (CBS/FOX regional coverage), stream in-market via Paramount+ or the NFL app, or watch out-of-market on NFL Sunday Ticket via YouTube TV."
+    ],
+    takeaways: [
+      "Where to Watch: Regional NFL TV broadcast, Paramount+ (local), and NFL Sunday Ticket on YouTube TV.",
+      "Key Players Watched: Tommy DeVito ('Tommy Cutlets'), Rhamondre Stevenson, Chargers QB, and Corey Kiner.",
+      "Matchup Focus: New England's rushing attack vs. Los Angeles' passing efficiency and third-down defense."
+    ],
+    heatScore: 96,
+    searchVolume: "Breakout US Matchup",
+    searchNumeric: 810000,
+    region: "New England, Los Angeles & US",
+    readTime: "3 min read",
+    publishedAt: "2026-11-30T13:52:00-05:00",
+    author: "AllThings Sports Desk",
+    sourceUrl: "https://www.nfl.com/",
+    sponsored: false
+  },
+  {
     slug: "raiders-vs-browns-where-to-watch-cleveland-weather-prediction",
     category: "sports",
     focusKeyword: "raiders vs browns",
