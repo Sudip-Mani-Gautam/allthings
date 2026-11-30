@@ -43,13 +43,13 @@ function renderHero() {
           </a>
         </div>
         <h1 class="hero-title">
-          <a href="post.html?slug=${encodeURIComponent(lead.slug)}">${escapeHtml(lead.title)}</a>
+          <a href="trends/${encodeURIComponent(lead.slug)}.html">${escapeHtml(lead.title)}</a>
         </h1>
         <p class="hero-summary">${escapeHtml(lead.excerpt)}</p>
         <ul style="margin:0 0 18px;padding-left:18px;color:var(--text-muted);font-size:0.92rem;display:flex;flex-direction:column;gap:6px;">
           ${(lead.takeaways || []).map((t) => `<li>${escapeHtml(t)}</li>`).join("")}
         </ul>
-        <a href="post.html?slug=${encodeURIComponent(lead.slug)}" class="btn-primary" style="align-self:flex-start;margin-bottom:14px;">
+        <a href="trends/${encodeURIComponent(lead.slug)}.html" class="btn-primary" style="align-self:flex-start;margin-bottom:14px;">
           Read Full Briefing →
         </a>
       </div>
@@ -67,7 +67,7 @@ function renderHero() {
         .map((p) => {
           const c = getCategoryBySlug(p.category);
           return `
-          <a class="hero-mini-item" href="post.html?slug=${encodeURIComponent(p.slug)}">
+          <a class="hero-mini-item" href="trends/${encodeURIComponent(p.slug)}.html">
             <div class="hero-mini-cat">${c ? `${c.icon} ${escapeHtml(c.name)}` : escapeHtml(p.category)}</div>
             <h4>${escapeHtml(p.title)}</h4>
             <div class="hero-mini-meta">${escapeHtml(p.searchVolume)} · ${p.readTime}</div>

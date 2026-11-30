@@ -30,7 +30,7 @@ export function formatRelativeTime(isoString) {
 export function renderPostCard(post) {
   const cat = getCategoryBySlug(post.category);
   const catLabel = cat ? cat.name : post.category;
-  const url = `post.html?slug=${encodeURIComponent(post.slug)}`;
+  const url = `trends/${encodeURIComponent(post.slug)}.html`;
 
   return `
     <article class="post-card ${post.sponsored ? "sponsored-card" : ""}">
