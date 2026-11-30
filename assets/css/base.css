@@ -10,6 +10,24 @@ html {
   font-size: 16px;
 }
 
+@view-transition {
+  navigation: auto;
+}
+
+at-header {
+  display: block;
+  min-height: 151px;
+}
+
+at-footer {
+  display: block;
+  min-height: 220px;
+}
+
+at-cookie-banner:not(:defined) {
+  display: none;
+}
+
 body {
   margin: 0;
   font-family: var(--font-sans);
