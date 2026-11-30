@@ -5,12 +5,13 @@ import "../core/ui.js";
 import { escapeHtml, renderPostCard } from "../core/ui.js";
 import { initMonetization } from "../core/monetization.js";
 import { getCategoryBySlug } from "../../../data/categories.js";
-import { getPostsByCategory } from "../../../data/posts/index.js";
+import { getPostsByCategory, searchPosts } from "../../../data/posts/index.js";
 import { US_SEARCH_CSV } from "../../../data/us-search-csv.js";
 
 document.addEventListener("DOMContentLoaded", () => {
   const params = new URLSearchParams(window.location.search);
   const slug = params.get("c") || "sports";
+  let activeQuery = params.get("q") || "";
   const cat = getCategoryBySlug(slug);
 
   const headerEl = document.querySelector("at-header");
@@ -62,12 +63,16 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  const posts = getPostsByCategory(slug);
-  if (gridEl) {
+  const renderCategoryPosts = () => {
+    if (!gridEl) return;
+    const filtered = activeQuery ? searchPosts(activeQuery, slug) : getPostsByCategory(slug);
+    const posts = filtered.length ? filtered : getPostsByCategory(slug);
     gridEl.innerHTML = posts.length
       ? posts.map(renderPostCard).join("")
-      : `<div class="sidebar-card" style="grid-column:1/-1;"><p>No posts in this category yet. Check back soon!</p></div>`;
-  }
+      : `<div class="sidebar-card" style="grid-column:1/-1;"><p>No posts in this category yet. Check back soon.</p></div>`;
+  };
+
+  renderCategoryPosts();
 
   const queries = US_SEARCH_CSV.filter((q) => q.category === slug);
   if (queriesEl) {
@@ -75,13 +80,20 @@ document.addEventListener("DOMContentLoaded", () => {
       ? queries
           .map(
             (q) => `
-          <div class="rising-row" style="padding:8px 0;border-bottom:1px solid var(--border);">
+          <button type="button" class="rising-row cat-query-btn" data-query="${escapeHtml(q.query)}" style="width:100%;background:none;border:none;border-bottom:1px solid var(--border);padding:8px 0;cursor:pointer;text-align:left;color:inherit;font-family:inherit;">
             <span class="rising-name">${escapeHtml(q.query)}</span>
             <span class="rising-vol">${escapeHtml(q.delta)} (${q.interest}/100)</span>
-          </div>`
+          </button>`
           )
           .join("")
       : `<p style="color:var(--text-muted);font-size:0.86rem;">Tracking live queries for this vertical.</p>`;
+
+    queriesEl.querySelectorAll(".cat-query-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeQuery = btn.getAttribute("data-query") || "";
+        renderCategoryPosts();
+      });
+    });
   }
 
   initMonetization();

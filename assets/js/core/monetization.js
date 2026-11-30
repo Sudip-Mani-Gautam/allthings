@@ -28,20 +28,23 @@ export function initMonetization() {
     document.querySelectorAll(".ad-slot[data-ad-slot]").forEach((slotEl) => {
       const key = slotEl.getAttribute("data-ad-slot");
       const slotId = cfg.adsenseSlots && cfg.adsenseSlots[key];
-      if (slotId) {
-        slotEl.innerHTML = `
-          <span class="ad-label">Advertisement</span>
-          <ins class="adsbygoogle"
-            style="display:block;width:100%"
-            data-ad-client="${cfg.adsensePublisherId}"
-            data-ad-slot="${slotId}"
-            data-ad-format="auto"
-            data-full-width-responsive="true"></ins>
-        `;
-        try {
-          (window.adsbygoogle = window.adsbygoogle || []).push({});
-        } catch {}
+      if (!slotId) {
+        slotEl.hidden = true;
+        return;
       }
+      slotEl.hidden = false;
+      slotEl.innerHTML = `
+        <span class="ad-label">Advertisement</span>
+        <ins class="adsbygoogle"
+          style="display:block;width:100%"
+          data-ad-client="${cfg.adsensePublisherId}"
+          data-ad-slot="${slotId}"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+      `;
+      try {
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      } catch {}
     });
   }
 

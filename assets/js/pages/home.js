@@ -5,7 +5,7 @@ import "../core/ui.js";
 import { escapeHtml, formatRelativeTime, renderPostCard } from "../core/ui.js";
 import { initMonetization } from "../core/monetization.js";
 import { initLivePulse } from "../core/live-pulse.js";
-import { ALL_POSTS } from "../../../data/posts/index.js";
+import { ALL_POSTS, searchPosts } from "../../../data/posts/index.js";
 import { getCategoryBySlug } from "../../../data/categories.js";
 import { US_SEARCH_CSV, US_BREAKOUT_QUERIES } from "../../../data/us-search-csv.js";
 
@@ -132,16 +132,8 @@ function renderPostsFeed() {
   const countEl = document.getElementById("feed-count");
   if (!grid) return;
 
-  const q = state.search.trim().toLowerCase();
-  let list = ALL_POSTS.filter(
-    (p) =>
-      !q ||
-      p.title.toLowerCase().includes(q) ||
-      p.excerpt.toLowerCase().includes(q) ||
-      p.category.toLowerCase().includes(q) ||
-      (p.focusKeyword && p.focusKeyword.toLowerCase().includes(q)) ||
-      (p.tags && p.tags.some((t) => t.toLowerCase().includes(q)))
-  );
+  const q = state.search.trim();
+  let list = searchPosts(q, "all");
 
   if (state.sort === "heat") list.sort((a, b) => b.heatScore - a.heatScore);
   else if (state.sort === "newest") list.sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
