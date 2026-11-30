@@ -24,7 +24,7 @@ export function formatRelativeTime(isoString) {
 
 export function renderPostCard(post) {
   const cat = getCategoryBySlug(post.category);
-  const catLabel = cat ? `${cat.icon} ${cat.name}` : post.category;
+  const catLabel = cat ? cat.name : post.category;
   const url = `post.html?slug=${encodeURIComponent(post.slug)}`;
 
   return `
@@ -34,7 +34,7 @@ export function renderPostCard(post) {
           <a href="category.html?c=${encodeURIComponent(post.category)}" class="cat-badge ${post.sponsored ? "sponsored-badge" : ""}">
             ${post.sponsored ? "Sponsored" : escapeHtml(catLabel)}
           </a>
-          <span class="heat-pill">${post.sponsored ? "Partner" : `🔥 ${post.heatScore}`}</span>
+          <span class="heat-pill">${post.sponsored ? "Partner" : `Index ${post.heatScore}`}</span>
         </div>
         <h3 class="post-card-title">
           <a href="${url}">${escapeHtml(post.title)}</a>
@@ -213,7 +213,7 @@ class AtFooter extends HTMLElement {
             ${CATEGORIES.slice(4)
               .map((c) => `<a href="category.html?c=${encodeURIComponent(c.slug)}">${c.icon} ${escapeHtml(c.name)}</a>`)
               .join("")}
-            <a href="index.html#matrix-section">📊 US Search Matrix</a>
+            <a href="index.html#matrix-section">US Search Matrix</a>
           </div>
           <div class="footer-links">
             <h4>Company &amp; Trust</h4>

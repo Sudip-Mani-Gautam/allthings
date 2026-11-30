@@ -19,7 +19,7 @@ function renderTicker() {
   if (!el) return;
   const items = ALL_POSTS.filter((p) => !p.sponsored)
     .slice(0, 6)
-    .map((p) => `<a href="post.html?slug=${encodeURIComponent(p.slug)}">🔥 ${escapeHtml(p.title)}</a>`)
+    .map((p) => `<a href="post.html?slug=${encodeURIComponent(p.slug)}">${escapeHtml(p.title)}</a>`)
     .join(" &nbsp;•&nbsp; ");
   el.innerHTML = `${items} &nbsp;•&nbsp; ${items}`;
 }
@@ -54,10 +54,10 @@ function renderHero() {
         </a>
       </div>
       <div class="hero-meta">
-        <span class="heat-pill">🔥 Heat ${lead.heatScore}/100</span>
+        <span class="heat-pill">Heat ${lead.heatScore}/100</span>
         <span>${escapeHtml(lead.searchVolume)}</span>
-        <span>📍 ${escapeHtml(lead.region)}</span>
-        <span>🕒 ${formatRelativeTime(lead.publishedAt)}</span>
+        <span>${escapeHtml(lead.region)}</span>
+        <span>${formatRelativeTime(lead.publishedAt)}</span>
       </div>
     </article>
 

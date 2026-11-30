@@ -87,17 +87,17 @@ document.addEventListener("DOMContentLoaded", () => {
         <span class="cat-badge ${post.sponsored ? "sponsored-badge" : ""}">
           ${post.sponsored ? "Sponsored" : cat ? `${cat.icon} ${escapeHtml(cat.name)}` : escapeHtml(post.category)}
         </span>
-        <span class="heat-pill">🔥 Heat ${post.heatScore}/100</span>
+        <span class="heat-pill">Heat ${post.heatScore}/100</span>
       </div>
 
       <h1 class="article-title">${escapeHtml(post.title)}</h1>
 
       <div class="article-meta">
         <span>By <strong>${escapeHtml(post.author)}</strong></span>
-        <span>📍 ${escapeHtml(post.region)}</span>
-        <span>🕒 ${formatRelativeTime(post.publishedAt)}</span>
-        <span>📖 ${escapeHtml(post.readTime)}</span>
-        <span>📊 ${escapeHtml(post.searchVolume)}</span>
+        <span>${escapeHtml(post.region)}</span>
+        <span>${formatRelativeTime(post.publishedAt)}</span>
+        <span>${escapeHtml(post.readTime)}</span>
+        <span>${escapeHtml(post.searchVolume)}</span>
       </div>
 
       <div class="article-body">
