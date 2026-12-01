@@ -1,33 +1,255 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-11-30T08:52:26.943Z
+ * Last synced: 2026-12-01T00:58:52.850Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "housing-development-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "housing development",
+    "slug": "ted-hurst-us-trend",
+    "category": "sports",
+    "focusKeyword": "ted hurst",
     "secondaryKeywords": [
-      "housing development",
-      "housing development news",
-      "housing development today"
+      "ted hurst",
+      "ted hurst news",
+      "ted hurst today"
     ],
     "tags": [
-      "housing development",
+      "ted hurst",
+      "us trends",
+      "sports",
+      "pewter report"
+    ],
+    "title": "ted hurst: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "What Do The Bucs Really Have In Ted Hurst III?. \"ted hurst\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ted hurst\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Pewter Report and national outlets.",
+      "Top reported coverage includes: \"What Do The Bucs Really Have In Ted Hurst III?\" and \"Ted Hurst III Start or Sit Verdict for Buccaneers vs. Panthers on Monday Night Football\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Pewter Report.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T00:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.pewterreport.com/ted-hurst-iii-what-do-bucs-really-have/",
+    "sponsored": false
+  },
+  {
+    "slug": "charlie-sheen-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "charlie sheen",
+    "secondaryKeywords": [
+      "charlie sheen",
+      "charlie sheen news",
+      "charlie sheen today"
+    ],
+    "tags": [
+      "charlie sheen",
       "us trends",
       "entertainment",
-      "cbs news"
+      "yahoo"
     ],
-    "title": "housing development: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Alderman&apos;s office takes feedback on proposal for 7-story housing development on Clark Street in Lincoln Park. \"housing development\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "charlie sheen: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Charlie Sheen’s Daughter Gets Candid About Thanksgiving Chaos. \"charlie sheen\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"housing development\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS News and national outlets.",
-      "Top reported coverage includes: \"Alderman&apos;s office takes feedback on proposal for 7-story housing development on Clark Street in Lincoln Park\" and \"Lincoln Park Neighbors Worry Proposed 7-Story Site Could Overshadow Greystones\".",
+      "\"charlie sheen\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo and national outlets.",
+      "Top reported coverage includes: \"Charlie Sheen’s Daughter Gets Candid About Thanksgiving Chaos\" and \"Sami Sheen dreading ‘screaming fights’ on Thanksgiving amid tumultuous family relationships\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Yahoo.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T00:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/articles/charlie-sheen-daughter-gets-candid-172050815.html",
+    "sponsored": false
+  },
+  {
+    "slug": "tetairoa-mcmillan-us-trend",
+    "category": "sports",
+    "focusKeyword": "tetairoa mcmillan",
+    "secondaryKeywords": [
+      "tetairoa mcmillan",
+      "tetairoa mcmillan news",
+      "tetairoa mcmillan today"
+    ],
+    "tags": [
+      "tetairoa mcmillan",
+      "us trends",
+      "sports",
+      "panthers.com"
+    ],
+    "title": "tetairoa mcmillan: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Four takeaways from Saturday, including run defense, McMillan status, and more. \"tetairoa mcmillan\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"tetairoa mcmillan\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Panthers.com and national outlets.",
+      "Top reported coverage includes: \"Four takeaways from Saturday, including run defense, McMillan status, and more\" and \"Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Panthers.com.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T00:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.panthers.com/news/four-takeaways-from-saturday-including-run-defense-mcmillan-status-and-more",
+    "sponsored": false
+  },
+  {
+    "slug": "jim-mora-us-trend",
+    "category": "sports",
+    "focusKeyword": "jim mora",
+    "secondaryKeywords": [
+      "jim mora",
+      "jim mora news",
+      "jim mora today"
+    ],
+    "tags": [
+      "jim mora",
+      "us trends",
+      "sports",
+      "the coloradoan"
+    ],
+    "title": "jim mora: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Tumultuous CSU season gives way to question-filled offseason | Opinion. \"jim mora\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"jim mora\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Coloradoan and national outlets.",
+      "Top reported coverage includes: \"Tumultuous CSU season gives way to question-filled offseason | Opinion\" and \"Colorado State places first-year head coach Jim Mora on administrative leave\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: The Coloradoan.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T00:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.coloradoan.com/story/sports/csu/football/2026/11/29/colorado-state-football-enters-question-filled-offseason/92979273007/",
+    "sponsored": false
+  },
+  {
+    "slug": "shane-buechele-us-trend",
+    "category": "sports",
+    "focusKeyword": "shane buechele",
+    "secondaryKeywords": [
+      "shane buechele",
+      "shane buechele news",
+      "shane buechele today"
+    ],
+    "tags": [
+      "shane buechele",
+      "us trends",
+      "sports",
+      "buffalo bills"
+    ],
+    "title": "shane buechele: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Bills sign QB Clayton Tune to the practice squad. \"shane buechele\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"shane buechele\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Buffalo Bills and national outlets.",
+      "Top reported coverage includes: \"Bills sign QB Clayton Tune to the practice squad\" and \"Bills sign quarterback to practice squad to replace Shane Buechele\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Buffalo Bills.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T00:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.buffalobills.com/news/bills-sign-qb-clayton-tune-to-the-practice-squad",
+    "sponsored": false
+  },
+  {
+    "slug": "nocturne-show-us-trend",
+    "category": "sports",
+    "focusKeyword": "nocturne show",
+    "secondaryKeywords": [
+      "nocturne show",
+      "nocturne show news",
+      "nocturne show today"
+    ],
+    "tags": [
+      "nocturne show",
+      "us trends",
+      "sports",
+      "imdb"
+    ],
+    "title": "nocturne show: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "12 12 12 (TV Series 2026) Episode 4 Recap and Ending Explained: Why Did The Russians Kill The Accountant?. \"nocturne show\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nocturne show\" surged across United States search engines today, reaching 500+ searches as readers followed updates from IMDb and national outlets.",
+      "Top reported coverage includes: \"12 12 12 (TV Series 2026) Episode 4 Recap and Ending Explained: Why Did The Russians Kill The Accountant?\" and \"Apple TV Officially Scores a Worldwide No. 1 With Its New Crime Thriller\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: IMDb.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T00:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.imdb.com/news/ni66131726/?ref_=int_nwr_2",
+    "sponsored": false
+  },
+  {
+    "slug": "the-challenge-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "the challenge",
+    "secondaryKeywords": [
+      "the challenge",
+      "the challenge news",
+      "the challenge today"
+    ],
+    "tags": [
+      "the challenge",
+      "us trends",
+      "entertainment",
+      "page six"
+    ],
+    "title": "the challenge: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘The Challenge’ star Tyler Duckworth’s mom makes heartbreaking revelation after son’s cause of death is determined. \"the challenge\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"the challenge\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Page Six and national outlets.",
+      "Top reported coverage includes: \"‘The Challenge’ star Tyler Duckworth’s mom makes heartbreaking revelation after son’s cause of death is determined\" and \"&apos;The Challenge&apos; alum Tyler Duckworth&apos;s cause of death revealed\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: CBS News.",
+      "Primary coverage: Page Six.",
       "Category: entertainment."
     ],
     "heatScore": 85,
@@ -35,184 +257,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-11-30T08:30:00.000Z",
+    "publishedAt": "2026-12-01T00:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cbsnews.com/chicago/news/7-story-housing-development-clark-street-lincoln-park/",
+    "sourceUrl": "https://pagesix.com/2026/11/30/celebrity-news/the-challenge-star-tyler-duckworths-mom-makes-heartbreaking-revelation-after-sons-cause-of-death-is-determined/",
     "sponsored": false
   },
   {
-    "slug": "housing-authority-us-trend",
+    "slug": "rihanna-us-trend",
     "category": "entertainment",
-    "focusKeyword": "housing authority",
+    "focusKeyword": "rihanna",
     "secondaryKeywords": [
-      "housing authority",
-      "housing authority news",
-      "housing authority today"
+      "rihanna",
+      "rihanna news",
+      "rihanna today"
     ],
     "tags": [
-      "housing authority",
+      "rihanna",
       "us trends",
       "entertainment",
-      "mountain xpress"
+      "nbc los angeles"
     ],
-    "title": "housing authority: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "New chapter opens for Asheville’s housing authority. \"housing authority\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "rihanna: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "‘It was terrifying.&apos; Rihanna describes shooting at her Beverly Crest home. \"rihanna\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"housing authority\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Mountain Xpress and national outlets.",
-      "Top reported coverage includes: \"New chapter opens for Asheville’s housing authority\" and \"Valley homeless alliance expands partnership with housing authority\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Mountain Xpress.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-11-30T08:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://mountainx.com/opinion/commentary/new-chapter-opens-for-ashevilles-housing-authority/",
-    "sponsored": false
-  },
-  {
-    "slug": "49ers-seahawks-game-gabby-williams-us-trend",
-    "category": "sports",
-    "focusKeyword": "49ers seahawks game gabby williams",
-    "secondaryKeywords": [
-      "49ers seahawks game gabby williams",
-      "49ers seahawks game gabby williams news",
-      "49ers seahawks game gabby williams today"
-    ],
-    "tags": [
-      "49ers seahawks game gabby williams",
-      "us trends",
-      "sports",
-      "yahoo sports"
-    ],
-    "title": "49ers seahawks game gabby williams: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "MVP Gabby Williams Turns Heads For How She Arrived at the NFL Game Between San Francisco 49ers And Seattle Seahawks. \"49ers seahawks game gabby williams\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"49ers seahawks game gabby williams\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"MVP Gabby Williams Turns Heads For How She Arrived at the NFL Game Between San Francisco 49ers And Seattle Seahawks\" and \"Valkyries Celebrate Historic Title Across the Bay Area\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-11-30T08:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/wnba/articles/mvp-gabby-williams-turns-heads-012739972.html",
-    "sponsored": false
-  },
-  {
-    "slug": "mohsen-rezaei-us-trend",
-    "category": "sports",
-    "focusKeyword": "mohsen rezaei",
-    "secondaryKeywords": [
-      "mohsen rezaei",
-      "mohsen rezaei news",
-      "mohsen rezaei today"
-    ],
-    "tags": [
-      "mohsen rezaei",
-      "us trends",
-      "sports",
-      "cnn"
-    ],
-    "title": "mohsen rezaei: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict. \"mohsen rezaei\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mohsen rezaei\" surged across United States search engines today, reaching 100+ searches as readers followed updates from CNN and national outlets.",
-      "Top reported coverage includes: \"Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict\" and \"Iran&apos;s stark warning to US: AI data centres could be targeted if war resumes\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: CNN.",
-      "Category: sports."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-11-30T08:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
-    "sponsored": false
-  },
-  {
-    "slug": "bank-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "bank",
-    "secondaryKeywords": [
-      "bank",
-      "bank news",
-      "bank today"
-    ],
-    "tags": [
-      "bank",
-      "us trends",
-      "tech-gaming",
-      "the guardian"
-    ],
-    "title": "bank: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024. \"bank\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"bank\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The Guardian and national outlets.",
-      "Top reported coverage includes: \"Regulators seize United Fidelity Bank in biggest US bank failure since 2024\" and \"Failed Bank Information for United Fidelity Bank, fsb, Evansville, IN\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: The Guardian.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-11-30T07:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
-    "sponsored": false
-  },
-  {
-    "slug": "allison-saul-boulder-city-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "allison saul boulder city",
-    "secondaryKeywords": [
-      "allison saul boulder city",
-      "allison saul boulder city news",
-      "allison saul boulder city today"
-    ],
-    "tags": [
-      "allison saul boulder city",
-      "us trends",
-      "entertainment",
-      "ksnv"
-    ],
-    "title": "allison saul boulder city: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Missing woman found dead in AZ after officer-involved shooting in Boulder City. \"allison saul boulder city\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"allison saul boulder city\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from KSNV and national outlets.",
-      "Top reported coverage includes: \"Missing woman found dead in AZ after officer-involved shooting in Boulder City\" and \"Missing woman found dead in Arizona in suspected homicide, Boulder City police say\".",
+      "\"rihanna\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NBC Los Angeles and national outlets.",
+      "Top reported coverage includes: \"‘It was terrifying.&apos; Rihanna describes shooting at her Beverly Crest home\" and \"Rihanna opens up about ‘terrifying’ shooting at LA home\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: KSNV.",
+      "Primary coverage: NBC Los Angeles.",
       "Category: entertainment."
     ],
     "heatScore": 87,
@@ -220,157 +294,83 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-11-30T07:40:00.000Z",
+    "publishedAt": "2026-12-01T00:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://news3lv.com/news/local/missing-woman-found-dead-in-az-after-officer-involved-shooting-in-boulder-city",
+    "sourceUrl": "https://www.nbclosangeles.com/news/local/rihanna-describes-shooting-beverly-crest-home/3976252/",
     "sponsored": false
   },
   {
-    "slug": "boss-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "boss",
+    "slug": "baker-mayfield-us-trend",
+    "category": "sports",
+    "focusKeyword": "baker mayfield",
     "secondaryKeywords": [
-      "boss",
-      "boss news",
-      "boss today"
+      "baker mayfield",
+      "baker mayfield news",
+      "baker mayfield today"
     ],
     "tags": [
-      "boss",
+      "baker mayfield",
       "us trends",
-      "tech-gaming",
-      "the times of india"
+      "sports",
+      "sports illustrated"
     ],
-    "title": "boss: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Bigg Boss 20: Love Gill gets evicted from the reality show; host Salman Khan says, &apos;You should leave the. \"boss\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "baker mayfield: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Baker Mayfield and Wife Emily — All About the Buccaneers QB&apos;s Relationship. \"baker mayfield\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"boss\" surged across United States search engines today, reaching 100+ searches as readers followed updates from The Times of India and national outlets.",
-      "Top reported coverage includes: \"Bigg Boss 20: Love Gill gets evicted from the reality show; host Salman Khan says, &apos;You should leave the\" and \"Bigg Boss 20: Salman Khan Accuses Scout OP Of Damaging Love Gill&apos;s Reputation\".",
+      "\"baker mayfield\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Sports Illustrated and national outlets.",
+      "Top reported coverage includes: \"Baker Mayfield and Wife Emily — All About the Buccaneers QB&apos;s Relationship\" and \"All About NFL Star Baker Mayfield’s Wife & Their Family\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: The Times of India.",
-      "Category: tech-gaming."
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Sports Illustrated.",
+      "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-11-30T07:20:00.000Z",
+    "publishedAt": "2026-12-01T00:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-khan-says-you-should-leave-the-show-with-dignity/articleshow/136273056.cms",
+    "sourceUrl": "https://www.si.com/onsi/athlete-lifestyle/baker-mayfield-wife-emily-all-about-the-buccaneers-qbs-relationship",
     "sponsored": false
   },
   {
-    "slug": "delimitation-bill-us-trend",
+    "slug": "abortion-us-trend",
     "category": "entertainment",
-    "focusKeyword": "delimitation bill",
+    "focusKeyword": "abortion",
     "secondaryKeywords": [
-      "delimitation bill",
-      "delimitation bill news",
-      "delimitation bill today"
+      "abortion",
+      "abortion news",
+      "abortion today"
     ],
     "tags": [
-      "delimitation bill",
+      "abortion",
       "us trends",
       "entertainment",
-      "big news network.com"
+      "reuters"
     ],
-    "title": "delimitation bill: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "NCP (SP) MP Amar Kale says Party stand on Delimitation Bill undecided, calls HM statement on support &apos;shocking&apos;. \"delimitation bill\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "abortion: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Polish president vetoes abortion bills, preserving near-total ban. \"abortion\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"delimitation bill\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Big News Network.com and national outlets.",
-      "Top reported coverage includes: \"NCP (SP) MP Amar Kale says Party stand on Delimitation Bill undecided, calls HM statement on support &apos;shocking&apos;\" and \"India parliament overhaul bill sparks opposition alarm\".",
+      "\"abortion\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Reuters and national outlets.",
+      "Top reported coverage includes: \"Polish president vetoes abortion bills, preserving near-total ban\" and \"Poland’s Nawrocki vetoes two bills on abortion restrictions\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Big News Network.com.",
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Reuters.",
       "Category: entertainment."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-11-30T06:50:00.000Z",
+    "publishedAt": "2026-12-01T00:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bignewsnetwork.com/news/279474302/ncp-sp-mp-amar-kale-says-party-stand-on-delimitation-bill-undecided-calls-hm-statement-on-support-hocking",
-    "sponsored": false
-  },
-  {
-    "slug": "paul-walker-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "paul walker",
-    "secondaryKeywords": [
-      "paul walker",
-      "paul walker news",
-      "paul walker today"
-    ],
-    "tags": [
-      "paul walker",
-      "us trends",
-      "tech-gaming",
-      "prestige online - singapore"
-    ],
-    "title": "paul walker: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "How to find Paul Walker’s Mitsubishi Eclipse in GTA VI. \"paul walker\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"paul walker\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Prestige Online - Singapore and national outlets.",
-      "Top reported coverage includes: \"How to find Paul Walker’s Mitsubishi Eclipse in GTA VI\" and \"Where To Find Paul Walker&apos;s Car From Fast And Furious In GTA 6\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Prestige Online - Singapore.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-11-30T06:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.prestigeonline.com/hk/lifestyle/culture-plus-entertainment/how-to-find-paul-walkers-mitsubishi-eclipse-in-gta-vi/",
-    "sponsored": false
-  },
-  {
-    "slug": "sunday-post-thanksgiving-flight-status-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "sunday post thanksgiving flight status",
-    "secondaryKeywords": [
-      "sunday post thanksgiving flight status",
-      "sunday post thanksgiving flight status news",
-      "sunday post thanksgiving flight status today"
-    ],
-    "tags": [
-      "sunday post thanksgiving flight status",
-      "us trends",
-      "tech-gaming",
-      "cnn"
-    ],
-    "title": "sunday post thanksgiving flight status: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Thanksgiving travelers head home by air and road on one of the year’s busiest travel days. \"sunday post thanksgiving flight status\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"sunday post thanksgiving flight status\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CNN and national outlets.",
-      "Top reported coverage includes: \"Thanksgiving travelers head home by air and road on one of the year’s busiest travel days\" and \"Millions hit the skies for Thanksgiving&apos;s final travel day\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: CNN.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-11-30T06:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnn.com/2026/11/29/us/holiday-travel",
+    "sourceUrl": "https://www.reuters.com/world/polish-president-vetoes-abortion-bills-preserving-near-total-ban-2026-11-30/",
     "sponsored": false
   }
 ];
