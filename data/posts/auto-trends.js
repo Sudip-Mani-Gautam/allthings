@@ -1,329 +1,181 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-01T00:58:52.850Z
+ * Last synced: 2026-12-01T22:13:41.908Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "ted-hurst-us-trend",
-    "category": "sports",
-    "focusKeyword": "ted hurst",
+    "slug": "jason-pinnock-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "jason pinnock",
     "secondaryKeywords": [
-      "ted hurst",
-      "ted hurst news",
-      "ted hurst today"
+      "jason pinnock",
+      "jason pinnock news",
+      "jason pinnock today"
     ],
     "tags": [
-      "ted hurst",
+      "jason pinnock",
       "us trends",
-      "sports",
-      "pewter report"
+      "tech-gaming",
+      "espn"
     ],
-    "title": "ted hurst: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "What Do The Bucs Really Have In Ted Hurst III?. \"ted hurst\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jason pinnock: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Giants waive safety Jason Pinnock after he was healthy scratch Sunday. \"jason pinnock\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"ted hurst\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Pewter Report and national outlets.",
-      "Top reported coverage includes: \"What Do The Bucs Really Have In Ted Hurst III?\" and \"Ted Hurst III Start or Sit Verdict for Buccaneers vs. Panthers on Monday Night Football\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Pewter Report.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.pewterreport.com/ted-hurst-iii-what-do-bucs-really-have/",
-    "sponsored": false
-  },
-  {
-    "slug": "charlie-sheen-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "charlie sheen",
-    "secondaryKeywords": [
-      "charlie sheen",
-      "charlie sheen news",
-      "charlie sheen today"
-    ],
-    "tags": [
-      "charlie sheen",
-      "us trends",
-      "entertainment",
-      "yahoo"
-    ],
-    "title": "charlie sheen: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Charlie Sheen’s Daughter Gets Candid About Thanksgiving Chaos. \"charlie sheen\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"charlie sheen\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"Charlie Sheen’s Daughter Gets Candid About Thanksgiving Chaos\" and \"Sami Sheen dreading ‘screaming fights’ on Thanksgiving amid tumultuous family relationships\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/articles/charlie-sheen-daughter-gets-candid-172050815.html",
-    "sponsored": false
-  },
-  {
-    "slug": "tetairoa-mcmillan-us-trend",
-    "category": "sports",
-    "focusKeyword": "tetairoa mcmillan",
-    "secondaryKeywords": [
-      "tetairoa mcmillan",
-      "tetairoa mcmillan news",
-      "tetairoa mcmillan today"
-    ],
-    "tags": [
-      "tetairoa mcmillan",
-      "us trends",
-      "sports",
-      "panthers.com"
-    ],
-    "title": "tetairoa mcmillan: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Four takeaways from Saturday, including run defense, McMillan status, and more. \"tetairoa mcmillan\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"tetairoa mcmillan\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Panthers.com and national outlets.",
-      "Top reported coverage includes: \"Four takeaways from Saturday, including run defense, McMillan status, and more\" and \"Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Panthers.com.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.panthers.com/news/four-takeaways-from-saturday-including-run-defense-mcmillan-status-and-more",
-    "sponsored": false
-  },
-  {
-    "slug": "jim-mora-us-trend",
-    "category": "sports",
-    "focusKeyword": "jim mora",
-    "secondaryKeywords": [
-      "jim mora",
-      "jim mora news",
-      "jim mora today"
-    ],
-    "tags": [
-      "jim mora",
-      "us trends",
-      "sports",
-      "the coloradoan"
-    ],
-    "title": "jim mora: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Tumultuous CSU season gives way to question-filled offseason | Opinion. \"jim mora\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jim mora\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Coloradoan and national outlets.",
-      "Top reported coverage includes: \"Tumultuous CSU season gives way to question-filled offseason | Opinion\" and \"Colorado State places first-year head coach Jim Mora on administrative leave\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: The Coloradoan.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.coloradoan.com/story/sports/csu/football/2026/11/29/colorado-state-football-enters-question-filled-offseason/92979273007/",
-    "sponsored": false
-  },
-  {
-    "slug": "shane-buechele-us-trend",
-    "category": "sports",
-    "focusKeyword": "shane buechele",
-    "secondaryKeywords": [
-      "shane buechele",
-      "shane buechele news",
-      "shane buechele today"
-    ],
-    "tags": [
-      "shane buechele",
-      "us trends",
-      "sports",
-      "buffalo bills"
-    ],
-    "title": "shane buechele: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Bills sign QB Clayton Tune to the practice squad. \"shane buechele\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"shane buechele\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Buffalo Bills and national outlets.",
-      "Top reported coverage includes: \"Bills sign QB Clayton Tune to the practice squad\" and \"Bills sign quarterback to practice squad to replace Shane Buechele\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Buffalo Bills.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.buffalobills.com/news/bills-sign-qb-clayton-tune-to-the-practice-squad",
-    "sponsored": false
-  },
-  {
-    "slug": "nocturne-show-us-trend",
-    "category": "sports",
-    "focusKeyword": "nocturne show",
-    "secondaryKeywords": [
-      "nocturne show",
-      "nocturne show news",
-      "nocturne show today"
-    ],
-    "tags": [
-      "nocturne show",
-      "us trends",
-      "sports",
-      "imdb"
-    ],
-    "title": "nocturne show: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "12 12 12 (TV Series 2026) Episode 4 Recap and Ending Explained: Why Did The Russians Kill The Accountant?. \"nocturne show\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"nocturne show\" surged across United States search engines today, reaching 500+ searches as readers followed updates from IMDb and national outlets.",
-      "Top reported coverage includes: \"12 12 12 (TV Series 2026) Episode 4 Recap and Ending Explained: Why Did The Russians Kill The Accountant?\" and \"Apple TV Officially Scores a Worldwide No. 1 With Its New Crime Thriller\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: IMDb.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.imdb.com/news/ni66131726/?ref_=int_nwr_2",
-    "sponsored": false
-  },
-  {
-    "slug": "the-challenge-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "the challenge",
-    "secondaryKeywords": [
-      "the challenge",
-      "the challenge news",
-      "the challenge today"
-    ],
-    "tags": [
-      "the challenge",
-      "us trends",
-      "entertainment",
-      "page six"
-    ],
-    "title": "the challenge: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "‘The Challenge’ star Tyler Duckworth’s mom makes heartbreaking revelation after son’s cause of death is determined. \"the challenge\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"the challenge\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Page Six and national outlets.",
-      "Top reported coverage includes: \"‘The Challenge’ star Tyler Duckworth’s mom makes heartbreaking revelation after son’s cause of death is determined\" and \"&apos;The Challenge&apos; alum Tyler Duckworth&apos;s cause of death revealed\".",
+      "\"jason pinnock\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Giants waive safety Jason Pinnock after he was healthy scratch Sunday\" and \"Should the Eagles sign Jason Pinnock?\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Page Six.",
-      "Category: entertainment."
+      "Primary coverage: ESPN.",
+      "Category: tech-gaming."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:30:00.000Z",
+    "publishedAt": "2026-12-01T22:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://pagesix.com/2026/11/30/celebrity-news/the-challenge-star-tyler-duckworths-mom-makes-heartbreaking-revelation-after-sons-cause-of-death-is-determined/",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
     "sponsored": false
   },
   {
-    "slug": "rihanna-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "rihanna",
+    "slug": "boston-college-basketball-us-trend",
+    "category": "sports",
+    "focusKeyword": "boston college basketball",
     "secondaryKeywords": [
-      "rihanna",
-      "rihanna news",
-      "rihanna today"
+      "boston college basketball",
+      "boston college basketball news",
+      "boston college basketball today"
     ],
     "tags": [
-      "rihanna",
+      "boston college basketball",
       "us trends",
-      "entertainment",
-      "nbc los angeles"
+      "sports",
+      "cbs sports"
     ],
-    "title": "rihanna: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "‘It was terrifying.&apos; Rihanna describes shooting at her Beverly Crest home. \"rihanna\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "boston college basketball: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Georgia vs. Boston College prediction, odds, time: 2026 SEC/ACC Challenge picks by proven model. \"boston college basketball\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"rihanna\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NBC Los Angeles and national outlets.",
-      "Top reported coverage includes: \"‘It was terrifying.&apos; Rihanna describes shooting at her Beverly Crest home\" and \"Rihanna opens up about ‘terrifying’ shooting at LA home\".",
+      "\"boston college basketball\" surged across United States search engines today, reaching 500+ searches as readers followed updates from CBS Sports and national outlets.",
+      "Top reported coverage includes: \"Georgia vs. Boston College prediction, odds, time: 2026 SEC/ACC Challenge picks by proven model\" and \"Gamethread: Boston College Men’s Basketball at Georgia\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: NBC Los Angeles.",
-      "Category: entertainment."
+      "Search volume: 500+ US searches.",
+      "Primary coverage: CBS Sports.",
+      "Category: sports."
     ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:30:00.000Z",
+    "publishedAt": "2026-12-01T21:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbclosangeles.com/news/local/rihanna-describes-shooting-beverly-crest-home/3976252/",
+    "sourceUrl": "https://www.cbssports.com/betting/news/georgia-boston-college-prediction-odds-time-2026-sec-acc-challenge-college-basketball-picks-best-bets/",
     "sponsored": false
   },
   {
-    "slug": "baker-mayfield-us-trend",
-    "category": "sports",
-    "focusKeyword": "baker mayfield",
+    "slug": "jose-chameleone-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "jose chameleone",
     "secondaryKeywords": [
-      "baker mayfield",
-      "baker mayfield news",
-      "baker mayfield today"
+      "jose chameleone",
+      "jose chameleone news",
+      "jose chameleone today"
     ],
     "tags": [
-      "baker mayfield",
+      "jose chameleone",
+      "us trends",
+      "entertainment",
+      "ntv uganda"
+    ],
+    "title": "jose chameleone: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Celebrating 25 years of Jose Chameleone’s musical journey. \"jose chameleone\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"jose chameleone\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NTV Uganda and national outlets.",
+      "Top reported coverage includes: \"Celebrating 25 years of Jose Chameleone’s musical journey\" and \"Ugandan music icon Jose Chameleone dies at 47, days before milestone concert\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: NTV Uganda.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T21:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://ntv.co.ug/entertainment/celebrating-25-years-of-jose-chameleones-musical-journey",
+    "sponsored": false
+  },
+  {
+    "slug": "2011-nba-finals-us-trend",
+    "category": "sports",
+    "focusKeyword": "2011 nba finals",
+    "secondaryKeywords": [
+      "2011 nba finals",
+      "2011 nba finals news",
+      "2011 nba finals today"
+    ],
+    "tags": [
+      "2011 nba finals",
       "us trends",
       "sports",
-      "sports illustrated"
+      "the new york times"
     ],
-    "title": "baker mayfield: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Baker Mayfield and Wife Emily — All About the Buccaneers QB&apos;s Relationship. \"baker mayfield\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "2011 nba finals: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "LeBron James admits he ‘wasn’t ready’ for 2011 NBA Finals: ‘I was happy to be there’ - The Athletic. \"2011 nba finals\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"baker mayfield\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Sports Illustrated and national outlets.",
-      "Top reported coverage includes: \"Baker Mayfield and Wife Emily — All About the Buccaneers QB&apos;s Relationship\" and \"All About NFL Star Baker Mayfield’s Wife & Their Family\".",
+      "\"2011 nba finals\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"LeBron James admits he ‘wasn’t ready’ for 2011 NBA Finals: ‘I was happy to be there’ - The Athletic\" and \"LeBron Drops Surprising Quote on Loss to Dirk, Mavs in 2011 NBA Finals with Heat in New Video\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T21:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/athletic/7828275/2026/12/01/lebron-james-podcast-dirk-nowitzki-2011-nba-finals/",
+    "sponsored": false
+  },
+  {
+    "slug": "bobby-wagner-us-trend",
+    "category": "sports",
+    "focusKeyword": "bobby wagner",
+    "secondaryKeywords": [
+      "bobby wagner",
+      "bobby wagner news",
+      "bobby wagner today"
+    ],
+    "tags": [
+      "bobby wagner",
+      "us trends",
+      "sports",
+      "bleacher report"
+    ],
+    "title": "bobby wagner: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Bobby Wagner&apos;s Potential NFL Landing Spot Revealed After Visit Amid 2026 Playoff Race. \"bobby wagner\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"bobby wagner\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Bleacher Report and national outlets.",
+      "Top reported coverage includes: \"Bobby Wagner&apos;s Potential NFL Landing Spot Revealed After Visit Amid 2026 Playoff Race\" and \"Former All-Pro LB Bobby Wagner visiting Lions\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: Sports Illustrated.",
+      "Primary coverage: Bleacher Report.",
       "Category: sports."
     ],
     "heatScore": 88,
@@ -331,46 +183,194 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:20:00.000Z",
+    "publishedAt": "2026-12-01T21:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.si.com/onsi/athlete-lifestyle/baker-mayfield-wife-emily-all-about-the-buccaneers-qbs-relationship",
+    "sourceUrl": "https://bleacherreport.com/articles/25540181-bobby-wagners-potential-nfl-landing-spot-revealed-after-visit-amid-2026-playoff-race",
     "sponsored": false
   },
   {
-    "slug": "abortion-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "abortion",
+    "slug": "prisoner-of-war-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "prisoner of war",
     "secondaryKeywords": [
-      "abortion",
-      "abortion news",
-      "abortion today"
+      "prisoner of war",
+      "prisoner of war news",
+      "prisoner of war today"
     ],
     "tags": [
-      "abortion",
+      "prisoner of war",
       "us trends",
-      "entertainment",
-      "reuters"
+      "tech-gaming",
+      "cbs news"
     ],
-    "title": "abortion: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Polish president vetoes abortion bills, preserving near-total ban. \"abortion\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "prisoner of war: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "U.S. identifies remains of World War II POW who died on Japanese ship sunk by American forces. \"prisoner of war\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"abortion\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Reuters and national outlets.",
-      "Top reported coverage includes: \"Polish president vetoes abortion bills, preserving near-total ban\" and \"Poland’s Nawrocki vetoes two bills on abortion restrictions\".",
+      "\"prisoner of war\" surged across United States search engines today, reaching 500+ searches as readers followed updates from CBS News and national outlets.",
+      "Top reported coverage includes: \"U.S. identifies remains of World War II POW who died on Japanese ship sunk by American forces\" and \"California Airman accounted for from World War II\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Reuters.",
-      "Category: entertainment."
+      "Primary coverage: CBS News.",
+      "Category: tech-gaming."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-01T00:20:00.000Z",
+    "publishedAt": "2026-12-01T21:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.reuters.com/world/polish-president-vetoes-abortion-bills-preserving-near-total-ban-2026-11-30/",
+    "sourceUrl": "https://www.cbsnews.com/news/us-world-war-two-prisoner-of-war-identified-japan-dpaa-dwight-holmes/",
+    "sponsored": false
+  },
+  {
+    "slug": "jonathan-roumie-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "jonathan roumie",
+    "secondaryKeywords": [
+      "jonathan roumie",
+      "jonathan roumie news",
+      "jonathan roumie today"
+    ],
+    "tags": [
+      "jonathan roumie",
+      "us trends",
+      "entertainment",
+      "deseret news"
+    ],
+    "title": "jonathan roumie: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "The weight of portraying Jesus’ final hours in ‘The Chosen’. \"jonathan roumie\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"jonathan roumie\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Deseret News and national outlets.",
+      "Top reported coverage includes: \"The weight of portraying Jesus’ final hours in ‘The Chosen’\" and \"‘The Chosen’ actor: Filming Jesus’ crucifixion was like ‘being at a funeral’\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Deseret News.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T21:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.deseret.com/entertainment/2026/11/29/the-chosen-cast-reflects-on-the-challenge-of-portraying-the-crucifixion/",
+    "sponsored": false
+  },
+  {
+    "slug": "john-wayne-airport-name-change-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "john wayne airport name change",
+    "secondaryKeywords": [
+      "john wayne airport name change",
+      "john wayne airport name change news",
+      "john wayne airport name change today"
+    ],
+    "tags": [
+      "john wayne airport name change",
+      "us trends",
+      "tech-gaming",
+      "the new york times"
+    ],
+    "title": "john wayne airport name change: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "John Wayne’s Name Is Removed From a Southern California Airport. \"john wayne airport name change\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"john wayne airport name change\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"John Wayne’s Name Is Removed From a Southern California Airport\" and \"Name change for John Wayne Airport to be discussed Tuesday by OC Board of Supervisors\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T21:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html",
+    "sponsored": false
+  },
+  {
+    "slug": "yoan-moncada-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "yoan moncada",
+    "secondaryKeywords": [
+      "yoan moncada",
+      "yoan moncada news",
+      "yoan moncada today"
+    ],
+    "tags": [
+      "yoan moncada",
+      "us trends",
+      "retail-deals",
+      "mlb trade rumors"
+    ],
+    "title": "yoan moncada: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Cubs To Sign Yoan Moncada On Minor League Deal. \"yoan moncada\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"yoan moncada\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from MLB Trade Rumors and national outlets.",
+      "Top reported coverage includes: \"Cubs To Sign Yoan Moncada On Minor League Deal\" and \"Cubs to sign former White Sox infielder with 108 career homers to deal worth up to $3.25M\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: MLB Trade Rumors.",
+      "Category: retail-deals."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T21:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+    "sponsored": false
+  },
+  {
+    "slug": "kiyomi-mcmiller-us-trend",
+    "category": "sports",
+    "focusKeyword": "kiyomi mcmiller",
+    "secondaryKeywords": [
+      "kiyomi mcmiller",
+      "kiyomi mcmiller news",
+      "kiyomi mcmiller today"
+    ],
+    "tags": [
+      "kiyomi mcmiller",
+      "us trends",
+      "sports",
+      "the daily collegian"
+    ],
+    "title": "kiyomi mcmiller: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Former Penn State women&apos;s basketball player Kiyomi McMiller suspended after altercation with teammate. \"kiyomi mcmiller\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"kiyomi mcmiller\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Daily Collegian and national outlets.",
+      "Top reported coverage includes: \"Former Penn State women&apos;s basketball player Kiyomi McMiller suspended after altercation with teammate\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: The Daily Collegian.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-01T21:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.psucollegian.com/sports/women_basketball/former-penn-state-womens-basketball-player-kiyomi-mcmiller-suspended-after-altercation-with-teammate/article_fc6f3f1d-8779-4a86-a5ef-8ecaf1b0d0f4.html",
     "sponsored": false
   }
 ];
