@@ -1,5 +1,33 @@
 export const SPORTS_POSTS = [
   {
+    slug: "cfp-bracket-college-football-playoffs-nba-nfl-december-2026",
+    category: "sports",
+    focusKeyword: "college football playoffs",
+    secondaryKeywords: ["cfp bracket", "knicks vs bulls", "lakers vs rockets", "panthers vs buccaneers", "deshaun watson injury", "mlb lockout"],
+    tags: ["college football playoffs", "cfp bracket", "knicks vs bulls", "grizzlies vs 76ers", "pacers vs cavaliers", "hawks vs heat", "lakers vs rockets", "panthers vs buccaneers", "aaron rodgers coaching conversation fallout", "deshaun watson injury", "haloti ngata", "mlb lockout", "usa vs jamaica"],
+    title: "CFP Bracket & College Football Playoffs, Knicks vs. Bulls, Lakers vs. Rockets & NFL/MLB Pulse",
+    excerpt: "Full US sports roundup: CFP bracket projections, NBA matchups (Knicks vs. Bulls, Lakers vs. Rockets, Grizzlies vs. 76ers), Deshaun Watson injury, Aaron Rodgers fallout, and MLB lockout talks.",
+    bodyParagraphs: [
+      "College football fans across the country are dissecting the latest CFP bracket projections and conference championship scenarios ahead of final selection day.",
+      "In the NBA, marquee matchups drove heavy box-score traffic for Knicks vs. Bulls, Lakers vs. Rockets, Grizzlies vs. 76ers, Pacers vs. Cavaliers, Hawks vs. Heat, Raptors vs. Rockets, and Jazz vs. Warriors.",
+      "Meanwhile, NFL watchers are following Panthers vs. Buccaneers, Deshaun Watson injury updates, Aaron Rodgers coaching conversation fallout, and former Ravens great Haloti Ngata, while baseball fans monitor MLB lockout discussions and Jarren Duran."
+    ],
+    takeaways: [
+      "CFP bracket seeding and conference title games dominate college football searches.",
+      "Loaded NBA slate led by Knicks vs. Bulls and Lakers vs. Rockets.",
+      "NFL injury/coaching storylines and MLB lockout talks lead pro sports news."
+    ],
+    heatScore: 98,
+    searchVolume: "1M+ Searches",
+    searchNumeric: 960000,
+    region: "Nationwide US",
+    readTime: "3 min read",
+    publishedAt: "2026-12-02T02:45:00Z",
+    author: "AllThings Sports Desk",
+    sourceUrl: "https://collegefootballplayoff.com/",
+    sponsored: false
+  },
+  {
     slug: "afc-playoff-standings-49ers-seahawks-nfl-mlb-trends",
     category: "sports",
     focusKeyword: "afc playoff standings",

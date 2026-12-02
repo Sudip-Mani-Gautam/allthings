@@ -1,5 +1,33 @@
 export const RETAIL_DEALS_POSTS = [
   {
+    slug: "travel-tuesday-deals-giving-tuesday-2026-cyber-monday",
+    category: "retail-deals",
+    focusKeyword: "travel tuesday deals",
+    secondaryKeywords: ["giving tuesday 2026", "cyber monday deals", "white elephant gift ideas", "burger king snoopy meal", "home alone mcdonalds meal"],
+    tags: ["travel tuesday deals", "giving tuesday", "giving tuesday 2026", "cyber monday deals", "white elephant gift ideas", "burger king snoopy meal", "home alone mcdonalds meal", "starbucks bear cup", "trader joe's mini tote release"],
+    title: "Travel Tuesday Deals, Giving Tuesday 2026 & Viral Holiday Food Drops",
+    excerpt: "Travelers and shoppers are chasing Travel Tuesday flight and hotel deals, Giving Tuesday 2026 campaigns, white elephant gift ideas, and limited-edition Burger King & McDonald's meals.",
+    bodyParagraphs: [
+      "Following Cyber Monday deals, US airlines, cruise lines, and hotel chains launched Travel Tuesday deals with steep discounts on winter and 2027 bookings.",
+      "Nonprofits and donors nationwide are also spotlighting Giving Tuesday 2026 matching campaigns alongside holiday office searches for white elephant gift ideas.",
+      "In fast-food and retail drops, viral items like the Burger King Snoopy meal, Home Alone McDonald's meal, Starbucks bear cup, and Trader Joe's mini tote release are driving heavy social buzz."
+    ],
+    takeaways: [
+      "Travel Tuesday deals focus on airlines, hotels, and vacation packages.",
+      "Check employer matching programs for Giving Tuesday 2026 donations.",
+      "Limited-run fast-food and Trader Joe's collectibles vary by local US store inventory."
+    ],
+    heatScore: 94,
+    searchVolume: "Breakout Tuesday",
+    searchNumeric: 720000,
+    region: "Nationwide US",
+    readTime: "3 min read",
+    publishedAt: "2026-12-02T02:35:00Z",
+    author: "AllThings Deals Team",
+    sourceUrl: "https://www.givingtuesday.org/",
+    sponsored: false
+  },
+  {
     slug: "target-cyber-monday-deals-walmart-pokemon-30th-anniversary",
     category: "retail-deals",
     focusKeyword: "target cyber monday deals",

@@ -1,5 +1,33 @@
 export const TECH_GAMING_POSTS = [
   {
+    slug: "fortnite-infinite-is-fortnite-ending-gta-6-ai-trends",
+    category: "tech-gaming",
+    focusKeyword: "fortnite infinite",
+    secondaryKeywords: ["is fortnite ending", "nintendo switch 2", "mustafa suleyman ai threshold comments", "amazon white collar job cuts"],
+    tags: ["fortnite infinite", "is fortnite ending", "nintendo switch 2", "mustafa suleyman ai threshold comments", "andrej karpathy", "amazon white collar job cuts", "glock 34 gen 6", "wow forever hotfixes"],
+    title: "Fortnite Infinite & 'Is Fortnite Ending?' Rumors, Nintendo Switch 2 & Big Tech AI Updates",
+    excerpt: "Gamers and tech watchers are searching Fortnite Infinite, Nintendo Switch 2, Mustafa Suleyman's AI threshold comments, Andrej Karpathy, and Amazon white collar job cuts.",
+    bodyParagraphs: [
+      "Gamers flooded search engines with 'fortnite infinite' and 'is fortnite ending' following major seasonal finale events and next-chapter roadmap rumors.",
+      "Hardware fans are also tracking Nintendo Switch 2 availability and updates alongside World of Warcraft hotfixes.",
+      "In Silicon Valley and enterprise tech, industry discussions centered on Mustafa Suleyman's AI threshold comments, Andrej Karpathy's engineering insights, and reports on Amazon white-collar job cuts."
+    ],
+    takeaways: [
+      "Fortnite is transitioning between major seasonal chapters rather than shutting down permanently.",
+      "Nintendo Switch 2 and PS5 remain top US gaming hardware searches.",
+      "AI leadership commentary from Mustafa Suleyman and Andrej Karpathy is trending among developers."
+    ],
+    heatScore: 94,
+    searchVolume: "500K+ Searches",
+    searchNumeric: 740000,
+    region: "United States",
+    readTime: "3 min read",
+    publishedAt: "2026-12-02T02:20:00Z",
+    author: "AllThings Tech & Gaming",
+    sourceUrl: "https://www.fortnite.com/",
+    sponsored: false
+  },
+  {
     slug: "gta-6-holds-90-search-interest-us-gaming-ps5-roblox",
     category: "tech-gaming",
     title: "GTA 6 Holds Massive 90/100 US Search Interest as Gamers Track PS5 & Roblox Updates",
