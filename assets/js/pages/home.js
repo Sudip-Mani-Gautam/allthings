@@ -11,7 +11,7 @@ import { US_SEARCH_CSV, US_BREAKOUT_QUERIES } from "../../../data/us-search-csv.
 
 const state = {
   search: "",
-  sort: "heat"
+  sort: "newest"
 };
 
 function renderTicker() {
@@ -27,7 +27,9 @@ function renderTicker() {
 function renderHero() {
   const heroEl = document.getElementById("hero-section");
   if (!heroEl) return;
-  const organic = [...ALL_POSTS].filter((p) => !p.sponsored).sort((a, b) => b.heatScore - a.heatScore);
+  const organic = [...ALL_POSTS]
+    .filter((p) => !p.sponsored)
+    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt) || b.heatScore - a.heatScore);
   const lead = organic[0];
   const side = organic.slice(1, 5);
   const leadCat = getCategoryBySlug(lead.category);

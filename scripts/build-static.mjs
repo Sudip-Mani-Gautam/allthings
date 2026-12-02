@@ -58,7 +58,7 @@ function buildIndexHtml() {
 
   const organic = [...ALL_POSTS]
     .filter((p) => !p.sponsored)
-    .sort((a, b) => b.heatScore - a.heatScore);
+    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt) || b.heatScore - a.heatScore);
   const lead = organic[0];
   const side = organic.slice(1, 5);
   const leadCat = getCategoryBySlug(lead.category);
@@ -121,7 +121,7 @@ function buildIndexHtml() {
     .join("")}</div>`;
 
   const postsHtml = `<div id="posts-grid" class="posts-grid">${[...ALL_POSTS]
-    .sort((a, b) => b.heatScore - a.heatScore)
+    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt) || b.heatScore - a.heatScore)
     .map((post) => {
       const cat = getCategoryBySlug(post.category);
       const catLabel = cat ? cat.name : post.category;
