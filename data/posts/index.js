@@ -36,18 +36,55 @@ export function getRelatedPosts(post, limit = 3) {
   return ALL_POSTS.filter((p) => p.slug !== post.slug && p.category === post.category).slice(0, limit);
 }
 
+function editDistance(a, b) {
+  if (Math.abs(a.length - b.length) > 2) return 3;
+  const dp = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) dp[0][j] = j;
+  for (let i = 1; i <= a.length; i++) {
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+    }
+  }
+  return dp[a.length][b.length];
+}
+
 export function searchPosts(query = "", catSlug = "all") {
   const base = getPostsByCategory(catSlug);
   const q = String(query || "").trim().toLowerCase();
   if (!q) return base;
 
-  return base.filter((p) => {
-    const inTitle = p.title.toLowerCase().includes(q);
-    const inExcerpt = p.excerpt.toLowerCase().includes(q);
-    const inCat = p.category.toLowerCase().includes(q);
-    const inFocus = p.focusKeyword && p.focusKeyword.toLowerCase().includes(q);
-    const inSecondary = p.secondaryKeywords && p.secondaryKeywords.some((k) => k.toLowerCase().includes(q));
-    const inTags = p.tags && p.tags.some((t) => t.toLowerCase().includes(q));
-    return inTitle || inExcerpt || inCat || inFocus || inSecondary || inTags;
-  });
+  const tokens = q.split(/\s+/).filter((w) => w.length >= 2);
+
+  return base
+    .map((p) => {
+      const haystack = [
+        p.title,
+        p.excerpt,
+        p.category,
+        p.focusKeyword || "",
+        ...(p.secondaryKeywords || []),
+        ...(p.tags || [])
+      ]
+        .join(" ")
+        .toLowerCase();
+
+      // Exact phrase match gets highest score
+      if (haystack.includes(q)) return { post: p, score: 100 };
+
+      // Token + fuzzy typo-tolerant matching for extra words or misspellings
+      const hayWords = haystack.split(/[^a-z0-9]+/).filter((w) => w.length >= 2);
+      let hits = 0;
+      for (const tok of tokens) {
+        if (haystack.includes(tok)) {
+          hits += 2;
+        } else if (tok.length >= 4 && hayWords.some((hw) => editDistance(tok, hw) <= (tok.length >= 7 ? 2 : 1))) {
+          hits += 1;
+        }
+      }
+      return { post: p, score: hits };
+    })
+    .filter((entry) => entry.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .map((entry) => entry.post);
 }

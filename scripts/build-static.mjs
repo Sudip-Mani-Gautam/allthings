@@ -146,6 +146,24 @@ function buildIndexHtml() {
     (b) => `<li class="rising-item"><a href="category.html?c=${encodeURIComponent(b.category)}&q=${encodeURIComponent(b.query)}" class="rising-row" style="color:inherit;text-decoration:none;"><span class="rising-name">${escapeHtml(b.query)}</span><span class="rising-vol">${escapeHtml(b.delta)}</span></a></li>`
   ).join("")}</ol>`;
 
+  const sortedForSchema = [...ALL_POSTS].sort(
+    (a, b) => new Date(b.publishedAt) - new Date(a.publishedAt) || b.heatScore - a.heatScore
+  );
+  const itemListLd = `<script type="application/ld+json">${JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "AllThings US Trending Topics & Tiles",
+    numberOfItems: sortedForSchema.length,
+    itemListElement: sortedForSchema.map((p, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      url: `https://allthings.pages.dev/trends/${encodeURIComponent(p.slug)}.html`,
+      name: p.title,
+      ...(p.secondaryKeywords?.length ? { alternateName: p.secondaryKeywords } : {})
+    }))
+  })}</script>`;
+
+  html = replaceBlock(html, "SCHEMA", itemListLd);
   html = replaceBlock(html, "TICKER", tickerHtml);
   html = replaceBlock(html, "HERO", heroHtml);
   html = replaceBlock(html, "MATRIX", matrixHtml);
@@ -196,6 +214,8 @@ function buildTrendPages() {
         {
           "@type": "BlogPosting",
           headline: post.title,
+          ...(post.secondaryKeywords?.length ? { alternativeHeadline: post.secondaryKeywords[0] } : {}),
+          ...(uniqueKeywords.length ? { alternateName: uniqueKeywords.slice(0, 8) } : {}),
           description: post.excerpt,
           datePublished: post.publishedAt,
           dateModified: post.publishedAt,
