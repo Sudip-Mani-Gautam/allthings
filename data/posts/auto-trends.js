@@ -1,144 +1,70 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-02T19:59:37.549Z
+ * Last synced: 2026-12-03T20:31:13.244Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "jk-dobbins-us-trend",
+    "slug": "earthquake-today-los-angeles-5-minutes-ago-just-now-us-trend",
     "category": "entertainment",
-    "focusKeyword": "jk dobbins",
+    "focusKeyword": "earthquake today los angeles 5 minutes ago just now",
     "secondaryKeywords": [
-      "jk dobbins",
-      "jk dobbins news",
-      "jk dobbins today"
+      "earthquake today los angeles 5 minutes ago just now",
+      "earthquake today los angeles 5 minutes ago just now news",
+      "earthquake today los angeles 5 minutes ago just now today"
     ],
     "tags": [
-      "jk dobbins",
+      "earthquake today los angeles 5 minutes ago just now",
       "us trends",
       "entertainment",
-      "9news"
+      "popular science"
     ],
-    "title": "jk dobbins: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Dobbins officially suspended without pay. \"jk dobbins\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "earthquake today los angeles 5 minutes ago just now: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Aquarium of the Pacific shows how fish reacted to 5.0 earthquake. \"earthquake today los angeles 5 minutes ago just now\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"jk dobbins\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from 9News and national outlets.",
-      "Top reported coverage includes: \"Dobbins officially suspended without pay\" and \"Broncos Terminate RB Contract Ahead of JK Dobbins&apos; Return\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: 9News.",
-      "Category: entertainment."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.9news.com/article/sports/nfl/denver-broncos/mike-klis/denver-broncos-jk-dobbins-suspension/73-a77cc08a-687d-4131-b39c-502a36714e66",
-    "sponsored": false
-  },
-  {
-    "slug": "premier-league-schedule-us-trend",
-    "category": "sports",
-    "focusKeyword": "premier league schedule",
-    "secondaryKeywords": [
-      "premier league schedule",
-      "premier league schedule news",
-      "premier league schedule today"
-    ],
-    "tags": [
-      "premier league schedule",
-      "us trends",
-      "sports",
-      "bbc"
-    ],
-    "title": "premier league schedule: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Premier League: Eight matches with Chelsea, Arsenal, Man City & Man Utd in action. \"premier league schedule\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"premier league schedule\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"Premier League: Eight matches with Chelsea, Arsenal, Man City & Man Utd in action\" and \"Ten KEY questions for Matchweek 13&apos;s fixtures\".",
+      "\"earthquake today los angeles 5 minutes ago just now\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Popular Science and national outlets.",
+      "Top reported coverage includes: \"Aquarium of the Pacific shows how fish reacted to 5.0 earthquake\" and \"A preliminary 3.7-magnitude earthquake strikes near Manhattan Beach\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: BBC.",
-      "Category: sports."
+      "Primary coverage: Popular Science.",
+      "Category: entertainment."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:40:00.000Z",
+    "publishedAt": "2026-12-03T20:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt",
+    "sourceUrl": "https://www.popsci.com/environment/fish-react-earthquake-california/",
     "sponsored": false
   },
   {
-    "slug": "arda-g-ler-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "arda güler",
-    "secondaryKeywords": [
-      "arda güler",
-      "arda güler news",
-      "arda güler today"
-    ],
-    "tags": [
-      "arda güler",
-      "us trends",
-      "entertainment",
-      "懂球帝"
-    ],
-    "title": "arda güler: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Konaté, sağ baldırındaki zorlanma nedeniyle Real Sociedad deplasmanında yok. \"arda güler\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"arda güler\" surged across United States search engines today, reaching 500+ searches as readers followed updates from 懂球帝 and national outlets.",
-      "Top reported coverage includes: \"Konaté, sağ baldırındaki zorlanma nedeniyle Real Sociedad deplasmanında yok\" and \"Canlı anlatım: Real Sociedad - Real Madrid maçı (Arda Güler ilk 11&apos;de!)\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: 懂球帝.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://m.dongqiudi.com/tr/news/306168",
-    "sponsored": false
-  },
-  {
-    "slug": "brock-horner-us-trend",
+    "slug": "earthquake-now-near-me-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "brock horner",
+    "focusKeyword": "earthquake now near me",
     "secondaryKeywords": [
-      "brock horner",
-      "brock horner news",
-      "brock horner today"
+      "earthquake now near me",
+      "earthquake now near me news",
+      "earthquake now near me today"
     ],
     "tags": [
-      "brock horner",
+      "earthquake now near me",
       "us trends",
       "tech-gaming",
-      "gulf coast news and weather"
+      "newsweek"
     ],
-    "title": "brock horner: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Breaking News: Charter captain Brock Horner convicted of burglary, assault in viral Peace River boat confrontation. \"brock horner\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "earthquake now near me: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Earthquake Swarm Rocks California. \"earthquake now near me\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"brock horner\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Gulf Coast News and Weather and national outlets.",
-      "Top reported coverage includes: \"Breaking News: Charter captain Brock Horner convicted of burglary, assault in viral Peace River boat confrontation\" and \"Trial begins for Florida captain in viral confrontation with fisherman\".",
+      "\"earthquake now near me\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Newsweek and national outlets.",
+      "Top reported coverage includes: \"Earthquake Swarm Rocks California\" and \"Earthquake rattles Central Coast; fundraiser for SLO teen. Today’s top stories\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Gulf Coast News and Weather.",
+      "Primary coverage: Newsweek.",
       "Category: tech-gaming."
     ],
     "heatScore": 86,
@@ -146,147 +72,147 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:30:00.000Z",
+    "publishedAt": "2026-12-03T20:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.gulfcoastnewsnow.com/article/brock-horner-guilty-peace-river-boat-confrontation/74591362",
+    "sourceUrl": "https://www.newsweek.com/earthquake-swarm-rocks-california-pinnacles-san-andreas-fault-line-12745794",
     "sponsored": false
   },
   {
-    "slug": "newcastle-vs-man-utd-us-trend",
-    "category": "sports",
-    "focusKeyword": "newcastle vs man utd",
+    "slug": "earthquake-today-los-angeles-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "earthquake today los angeles",
     "secondaryKeywords": [
-      "newcastle vs man utd",
-      "newcastle vs man utd news",
-      "newcastle vs man utd today"
+      "earthquake today los angeles",
+      "earthquake today los angeles news",
+      "earthquake today los angeles today"
     ],
     "tags": [
-      "newcastle vs man utd",
+      "earthquake today los angeles",
       "us trends",
-      "sports",
-      "sky sports"
+      "weather-alerts",
+      "ktla"
     ],
-    "title": "newcastle vs man utd: Why It Is Trending in the US Today (10000+ Searches)",
-    "excerpt": "Newcastle vs Man Utd LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream. \"newcastle vs man utd\" reached 10000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "earthquake today los angeles: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Minor earthquake rattles Los Angeles during monster storm. \"earthquake today los angeles\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"newcastle vs man utd\" surged across United States search engines today, reaching 10000+ searches as readers followed updates from Sky Sports and national outlets.",
-      "Top reported coverage includes: \"Newcastle vs Man Utd LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream\" and \"Predictions: Who replaces Maguire at Newcastle?\".",
+      "\"earthquake today los angeles\" surged across United States search engines today, reaching 500+ searches as readers followed updates from KTLA and national outlets.",
+      "Top reported coverage includes: \"Minor earthquake rattles Los Angeles during monster storm\" and \"Update: Earthquake struck region close to Fort Irwin, CA on Dec. 2 - 2.2 magnitude recorded\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 10000+ US searches.",
-      "Primary coverage: Sky Sports.",
-      "Category: sports."
+      "Search volume: 500+ US searches.",
+      "Primary coverage: KTLA.",
+      "Category: weather-alerts."
     ],
-    "heatScore": 90,
-    "searchVolume": "10000+ Searches",
-    "searchNumeric": 10000,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:20:00.000Z",
+    "publishedAt": "2026-12-03T20:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.skysports.com/football/live-blog/13618457/newcastle-vs-man-utd-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+    "sourceUrl": "https://ktla.com/news/earthquakes/minor-earthquake-rattles-los-angeles-during-monster-storm/",
     "sponsored": false
   },
   {
-    "slug": "brentford-vs-arsenal-us-trend",
-    "category": "sports",
-    "focusKeyword": "brentford vs arsenal",
+    "slug": "earthquake-now-los-angeles-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "earthquake now los angeles",
     "secondaryKeywords": [
-      "brentford vs arsenal",
-      "brentford vs arsenal news",
-      "brentford vs arsenal today"
+      "earthquake now los angeles",
+      "earthquake now los angeles news",
+      "earthquake now los angeles today"
     ],
     "tags": [
-      "brentford vs arsenal",
+      "earthquake now los angeles",
       "us trends",
-      "sports",
-      "bbc"
+      "tech-gaming",
+      "yahoo"
     ],
-    "title": "brentford vs arsenal: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Liverpool vs Sunderland: Premier League preview, team news, stats & head-to-head. \"brentford vs arsenal\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "earthquake now los angeles: Why It Is Trending in the US Today (20000+ Searches)",
+    "excerpt": "Over 2 billion gallons of water saved during L.A.&apos;s torrential downpour, officials say. \"earthquake now los angeles\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"brentford vs arsenal\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"Liverpool vs Sunderland: Premier League preview, team news, stats & head-to-head\" and \"Team news: Saliba back in as one of five changes\".",
+      "\"earthquake now los angeles\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from Yahoo and national outlets.",
+      "Top reported coverage includes: \"Over 2 billion gallons of water saved during L.A.&apos;s torrential downpour, officials say\" and \"‘Ready to throw in the towel.&apos; L.A. restaurants face flooding and closures due to powerful storm\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 5000+ US searches.",
-      "Primary coverage: BBC.",
-      "Category: sports."
+      "Search volume: 20000+ US searches.",
+      "Primary coverage: Yahoo.",
+      "Category: tech-gaming."
     ],
-    "heatScore": 89,
-    "searchVolume": "5000+ Searches",
-    "searchNumeric": 5000,
+    "heatScore": 91,
+    "searchVolume": "20000+ Searches",
+    "searchNumeric": 20000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:20:00.000Z",
+    "publishedAt": "2026-12-03T20:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t",
+    "sourceUrl": "https://www.yahoo.com/news/weather-news/articles/over-2-billion-gallons-water-110000364.html",
     "sponsored": false
   },
   {
-    "slug": "aston-villa-vs-everton-us-trend",
-    "category": "sports",
-    "focusKeyword": "aston villa vs everton",
+    "slug": "earthquake-just-now-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "earthquake just now",
     "secondaryKeywords": [
-      "aston villa vs everton",
-      "aston villa vs everton news",
-      "aston villa vs everton today"
+      "earthquake just now",
+      "earthquake just now news",
+      "earthquake just now today"
     ],
     "tags": [
-      "aston villa vs everton",
+      "earthquake just now",
       "us trends",
-      "sports",
-      "bbc"
+      "weather-alerts",
+      "the new york times"
     ],
-    "title": "aston villa vs everton: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Aston Villa vs Everton: Premier League preview, team news, stats & head-to-head. \"aston villa vs everton\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "earthquake just now: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts. \"earthquake just now\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"aston villa vs everton\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"Aston Villa vs Everton: Premier League preview, team news, stats & head-to-head\" and \"Aston Villa vs Everton LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream\".",
+      "\"earthquake just now\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts\" and \"‘People were crashing into each other’: Ocean Shores resident recounts panic as WA apologizes for false tsunami sirens\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: BBC.",
-      "Category: sports."
+      "Primary coverage: The New York Times.",
+      "Category: weather-alerts."
     ],
     "heatScore": 88,
     "searchVolume": "2000+ Searches",
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:20:00.000Z",
+    "publishedAt": "2026-12-03T20:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/sport/football/live/c34gnwqjxje2t",
+    "sourceUrl": "https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html",
     "sponsored": false
   },
   {
-    "slug": "bournemouth-vs-brighton-us-trend",
+    "slug": "real-ja-n-vs-valencia-us-trend",
     "category": "sports",
-    "focusKeyword": "bournemouth vs brighton",
+    "focusKeyword": "real jaén vs valencia",
     "secondaryKeywords": [
-      "bournemouth vs brighton",
-      "bournemouth vs brighton news",
-      "bournemouth vs brighton today"
+      "real jaén vs valencia",
+      "real jaén vs valencia news",
+      "real jaén vs valencia today"
     ],
     "tags": [
-      "bournemouth vs brighton",
+      "real jaén vs valencia",
       "us trends",
       "sports",
-      "bbc"
+      "espn deportes"
     ],
-    "title": "bournemouth vs brighton: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Bournemouth vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head. \"bournemouth vs brighton\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "real jaén vs valencia: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Aguirre advierte sobre el peligro de que Valencia sea eliminado de la Copa. \"real jaén vs valencia\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"bournemouth vs brighton\" surged across United States search engines today, reaching 500+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"Bournemouth vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head\" and \"Bournemouth vs Brighton LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream\".",
+      "\"real jaén vs valencia\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN Deportes and national outlets.",
+      "Top reported coverage includes: \"Aguirre advierte sobre el peligro de que Valencia sea eliminado de la Copa\" and \"El Valencia llega a Jaén con dos horas de retraso por la niebla y altera su planificación antes del duelo de Copa\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: BBC.",
+      "Primary coverage: ESPN Deportes.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -294,36 +220,147 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:20:00.000Z",
+    "publishedAt": "2026-12-03T19:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/sport/football/live/c6x2wjl9m9y0t",
+    "sourceUrl": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17590106/mexico-vasco-aguirre-valencia-eliminado-copa-del-rey",
     "sponsored": false
   },
   {
-    "slug": "arnold-schwarzenegger-heather-milligan-nyc-us-trend",
+    "slug": "newfoundland-us-trend",
     "category": "entertainment",
-    "focusKeyword": "arnold schwarzenegger heather milligan nyc",
+    "focusKeyword": "newfoundland",
     "secondaryKeywords": [
-      "arnold schwarzenegger heather milligan nyc",
-      "arnold schwarzenegger heather milligan nyc news",
-      "arnold schwarzenegger heather milligan nyc today"
+      "newfoundland",
+      "newfoundland news",
+      "newfoundland today"
     ],
     "tags": [
-      "arnold schwarzenegger heather milligan nyc",
+      "newfoundland",
       "us trends",
       "entertainment",
-      "e! news"
+      "tribute archive"
     ],
-    "title": "arnold schwarzenegger heather milligan nyc: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Arnold Schwarzenegger Steps Out for Rare Date Night With Girlfriend Heather Milligan in NYC. \"arnold schwarzenegger heather milligan nyc\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "newfoundland: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Michael James Corbin Obituary | Hoskins Funeral Home | Grand Falls-Windsor, Newfoundland and Labrador. \"newfoundland\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"arnold schwarzenegger heather milligan nyc\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from E! News and national outlets.",
-      "Top reported coverage includes: \"Arnold Schwarzenegger Steps Out for Rare Date Night With Girlfriend Heather Milligan in NYC\" and \"Arnold Schwarzenegger, 79, upstaged by physical therapist girlfriend Heather Milligan, 52, at his big premiere\".",
+      "\"newfoundland\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Tribute Archive and national outlets.",
+      "Top reported coverage includes: \"Michael James Corbin Obituary | Hoskins Funeral Home | Grand Falls-Windsor, Newfoundland and Labrador\" and \"Their mom drank a chemical in N.L. long-term care then died. The family wants accountability\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Tribute Archive.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-03T19:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.tributearchive.com/obituaries/50492527/michael-james-corbin",
+    "sponsored": false
+  },
+  {
+    "slug": "ajax-vs-den-bosch-us-trend",
+    "category": "sports",
+    "focusKeyword": "ajax vs den bosch",
+    "secondaryKeywords": [
+      "ajax vs den bosch",
+      "ajax vs den bosch news",
+      "ajax vs den bosch today"
+    ],
+    "tags": [
+      "ajax vs den bosch",
+      "us trends",
+      "sports",
+      "suaragarut.id"
+    ],
+    "title": "ajax vs den bosch: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Ajax setzt gegen Den Bosch erstmals auf 17-jährigen Abdalla. \"ajax vs den bosch\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ajax vs den bosch\" surged across United States search engines today, reaching 500+ searches as readers followed updates from SuaraGarut.ID and national outlets.",
+      "Top reported coverage includes: \"Ajax setzt gegen Den Bosch erstmals auf 17-jährigen Abdalla\" and \"Ajax empfängt Den Bosch unter Warnung vor antisemitischen Gesängen\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: SuaraGarut.ID.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-03T19:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://suaragarut.id/de/ajax-startet-abdalla-pokalspiel-den-bosch",
+    "sponsored": false
+  },
+  {
+    "slug": "on3-college-football-bowl-projections-us-trend",
+    "category": "sports",
+    "focusKeyword": "on3 college football bowl projections",
+    "secondaryKeywords": [
+      "on3 college football bowl projections",
+      "on3 college football bowl projections news",
+      "on3 college football bowl projections today"
+    ],
+    "tags": [
+      "on3 college football bowl projections",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "on3 college football bowl projections: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "2026-27 Week 13 College Football Playoff, bowl projections. \"on3 college football bowl projections\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"on3 college football bowl projections\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"2026-27 Week 13 College Football Playoff, bowl projections\" and \"Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-03T19:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
+    "sponsored": false
+  },
+  {
+    "slug": "home-alone-meal-mcdonalds-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "home alone meal mcdonalds",
+    "secondaryKeywords": [
+      "home alone meal mcdonalds",
+      "home alone meal mcdonalds news",
+      "home alone meal mcdonalds today"
+    ],
+    "tags": [
+      "home alone meal mcdonalds",
+      "us trends",
+      "entertainment",
+      "forbes"
+    ],
+    "title": "home alone meal mcdonalds: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "McDonald’s ‘Home Alone’ Meal Is Here: Price, Collectible Socks And What’s Included. \"home alone meal mcdonalds\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"home alone meal mcdonalds\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Forbes and national outlets.",
+      "Top reported coverage includes: \"McDonald’s ‘Home Alone’ Meal Is Here: Price, Collectible Socks And What’s Included\" and \"Food review: McDonald’s new ‘Home Alone’ Meal\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: E! News.",
+      "Primary coverage: Forbes.",
       "Category: entertainment."
     ],
     "heatScore": 88,
@@ -331,46 +368,9 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:10:00.000Z",
+    "publishedAt": "2026-12-03T19:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.eonline.com/news/1438551/arnold-schwarzenegger-has-rare-nyc-outing-with-heather-milligan",
-    "sponsored": false
-  },
-  {
-    "slug": "como-vs-cremonese-us-trend",
-    "category": "sports",
-    "focusKeyword": "como vs cremonese",
-    "secondaryKeywords": [
-      "como vs cremonese",
-      "como vs cremonese news",
-      "como vs cremonese today"
-    ],
-    "tags": [
-      "como vs cremonese",
-      "us trends",
-      "sports",
-      "yahoo sports"
-    ],
-    "title": "como vs cremonese: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Coppa Italia Round of 16 Liveblog: Como vs. Cremonese. \"como vs cremonese\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"como vs cremonese\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Coppa Italia Round of 16 Liveblog: Como vs. Cremonese\" and \"THE LAST CROSSROADS. Pecchia&apos;s focus is on the championship, but he doesn&apos;t want to be a walk-on.\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-02T19:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/soccer/articles/coppa-italia-round-16-liveblog-190500592.html",
+    "sourceUrl": "https://www.forbes.com/sites/monicamercuri/2026/12/01/mcdonalds-home-alone-meal-is-here-price-collectible-socks-and-whats-included/",
     "sponsored": false
   }
 ];
