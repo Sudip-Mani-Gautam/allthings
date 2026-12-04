@@ -1,376 +1,376 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-03T20:31:13.244Z
+ * Last synced: 2026-12-04T12:53:27.868Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "earthquake-today-los-angeles-5-minutes-ago-just-now-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "earthquake today los angeles 5 minutes ago just now",
-    "secondaryKeywords": [
-      "earthquake today los angeles 5 minutes ago just now",
-      "earthquake today los angeles 5 minutes ago just now news",
-      "earthquake today los angeles 5 minutes ago just now today"
-    ],
-    "tags": [
-      "earthquake today los angeles 5 minutes ago just now",
-      "us trends",
-      "entertainment",
-      "popular science"
-    ],
-    "title": "earthquake today los angeles 5 minutes ago just now: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Aquarium of the Pacific shows how fish reacted to 5.0 earthquake. \"earthquake today los angeles 5 minutes ago just now\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"earthquake today los angeles 5 minutes ago just now\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Popular Science and national outlets.",
-      "Top reported coverage includes: \"Aquarium of the Pacific shows how fish reacted to 5.0 earthquake\" and \"A preliminary 3.7-magnitude earthquake strikes near Manhattan Beach\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Popular Science.",
-      "Category: entertainment."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-03T20:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.popsci.com/environment/fish-react-earthquake-california/",
-    "sponsored": false
-  },
-  {
-    "slug": "earthquake-now-near-me-us-trend",
+    "slug": "sophie-flay-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "earthquake now near me",
+    "focusKeyword": "sophie flay",
     "secondaryKeywords": [
-      "earthquake now near me",
-      "earthquake now near me news",
-      "earthquake now near me today"
+      "sophie flay",
+      "sophie flay news",
+      "sophie flay today"
     ],
     "tags": [
-      "earthquake now near me",
+      "sophie flay",
       "us trends",
       "tech-gaming",
-      "newsweek"
+      "people.com"
     ],
-    "title": "earthquake now near me: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Earthquake Swarm Rocks California. \"earthquake now near me\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "sophie flay: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Bobby Flay Shares His Father’s ‘Foundational Advice’ That He Passes Down to Daughter Sophie ‘All the Time’. \"sophie flay\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"earthquake now near me\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Newsweek and national outlets.",
-      "Top reported coverage includes: \"Earthquake Swarm Rocks California\" and \"Earthquake rattles Central Coast; fundraiser for SLO teen. Today’s top stories\".",
+      "\"sophie flay\" surged across United States search engines today, reaching 200+ searches as readers followed updates from People.com and national outlets.",
+      "Top reported coverage includes: \"Bobby Flay Shares His Father’s ‘Foundational Advice’ That He Passes Down to Daughter Sophie ‘All the Time’\" and \"Bobby Flay Praises Daughter Sophie’s ‘Smooth Work’ During Her First Time Co-Anchoring Good Morning America\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Newsweek.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: People.com.",
       "Category: tech-gaming."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-03T20:10:00.000Z",
+    "publishedAt": "2026-12-04T12:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.newsweek.com/earthquake-swarm-rocks-california-pinnacles-san-andreas-fault-line-12745794",
+    "sourceUrl": "https://people.com/bobby-flay-shares-the-foundational-advice-his-father-taught-him-that-he-passes-down-to-daughter-sophie-all-the-time-now-12325105",
     "sponsored": false
   },
   {
-    "slug": "earthquake-today-los-angeles-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "earthquake today los angeles",
+    "slug": "crocodile-attack-mexico-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "crocodile attack mexico",
     "secondaryKeywords": [
-      "earthquake today los angeles",
-      "earthquake today los angeles news",
-      "earthquake today los angeles today"
+      "crocodile attack mexico",
+      "crocodile attack mexico news",
+      "crocodile attack mexico today"
     ],
     "tags": [
-      "earthquake today los angeles",
+      "crocodile attack mexico",
       "us trends",
-      "weather-alerts",
-      "ktla"
+      "entertainment",
+      "abc news - breaking news, latest news and videos"
     ],
-    "title": "earthquake today los angeles: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Minor earthquake rattles Los Angeles during monster storm. \"earthquake today los angeles\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "crocodile attack mexico: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Canadian tourist injured in crocodile attack on Mexico beach. \"crocodile attack mexico\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"earthquake today los angeles\" surged across United States search engines today, reaching 500+ searches as readers followed updates from KTLA and national outlets.",
-      "Top reported coverage includes: \"Minor earthquake rattles Los Angeles during monster storm\" and \"Update: Earthquake struck region close to Fort Irwin, CA on Dec. 2 - 2.2 magnitude recorded\".",
+      "\"crocodile attack mexico\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ABC News - Breaking News, Latest News and Videos and national outlets.",
+      "Top reported coverage includes: \"Canadian tourist injured in crocodile attack on Mexico beach\" and \"Swimmer mauled by crocodile at Mexican tourist resort\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: KTLA.",
-      "Category: weather-alerts."
+      "Primary coverage: ABC News - Breaking News, Latest News and Videos.",
+      "Category: entertainment."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-03T20:10:00.000Z",
+    "publishedAt": "2026-12-04T12:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://ktla.com/news/earthquakes/minor-earthquake-rattles-los-angeles-during-monster-storm/",
+    "sourceUrl": "https://abcnews.com/International/tourist-injured-crocodile-attack-mexico-beach/story?id=138640136",
     "sponsored": false
   },
   {
-    "slug": "earthquake-now-los-angeles-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "earthquake now los angeles",
+    "slug": "jodie-foster-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "jodie foster",
     "secondaryKeywords": [
-      "earthquake now los angeles",
-      "earthquake now los angeles news",
-      "earthquake now los angeles today"
+      "jodie foster",
+      "jodie foster news",
+      "jodie foster today"
     ],
     "tags": [
-      "earthquake now los angeles",
+      "jodie foster",
       "us trends",
-      "tech-gaming",
+      "entertainment",
       "yahoo"
     ],
-    "title": "earthquake now los angeles: Why It Is Trending in the US Today (20000+ Searches)",
-    "excerpt": "Over 2 billion gallons of water saved during L.A.&apos;s torrential downpour, officials say. \"earthquake now los angeles\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jodie foster: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Jodie Foster found sleeping on park bench as she makes confession about life before $100 million fame. \"jodie foster\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"earthquake now los angeles\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"Over 2 billion gallons of water saved during L.A.&apos;s torrential downpour, officials say\" and \"‘Ready to throw in the towel.&apos; L.A. restaurants face flooding and closures due to powerful storm\".",
+      "\"jodie foster\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo and national outlets.",
+      "Top reported coverage includes: \"Jodie Foster found sleeping on park bench as she makes confession about life before $100 million fame\" and \"Jodie Foster Reveals Aftermath of Wild Night Out in Hollywood\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 20000+ US searches.",
+      "Search volume: 100+ US searches.",
       "Primary coverage: Yahoo.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-04T12:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jodie-foster-found-sleeping-park-150522413.html",
+    "sponsored": false
+  },
+  {
+    "slug": "bitcoin-crypto-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "bitcoin crypto",
+    "secondaryKeywords": [
+      "bitcoin crypto",
+      "bitcoin crypto news",
+      "bitcoin crypto today"
+    ],
+    "tags": [
+      "bitcoin crypto",
+      "us trends",
+      "tech-gaming",
+      "cnbc"
+    ],
+    "title": "bitcoin crypto: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Bitcoin drops 12% as quantum security worries grow. \"bitcoin crypto\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"bitcoin crypto\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from CNBC and national outlets.",
+      "Top reported coverage includes: \"Bitcoin drops 12% as quantum security worries grow\" and \"Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: CNBC.",
       "Category: tech-gaming."
     ],
-    "heatScore": 91,
-    "searchVolume": "20000+ Searches",
-    "searchNumeric": 20000,
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-03T20:00:00.000Z",
+    "publishedAt": "2026-12-04T12:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/news/weather-news/articles/over-2-billion-gallons-water-110000364.html",
+    "sourceUrl": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
     "sponsored": false
   },
   {
-    "slug": "earthquake-just-now-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "earthquake just now",
+    "slug": "lng-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "lng",
     "secondaryKeywords": [
-      "earthquake just now",
-      "earthquake just now news",
-      "earthquake just now today"
+      "lng",
+      "lng news",
+      "lng today"
     ],
     "tags": [
-      "earthquake just now",
+      "lng",
+      "us trends",
+      "tech-gaming",
+      "marine news magazine"
+    ],
+    "title": "lng: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "MOL Unveils Twin-Sail LNG Carrier For Tokyo Gas. \"lng\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"lng\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Marine News Magazine and national outlets.",
+      "Top reported coverage includes: \"MOL Unveils Twin-Sail LNG Carrier For Tokyo Gas\" and \"Naming ceremony held for first Wind Challenger-equipped LNG carrier serving a Japanese Energy Company\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Marine News Magazine.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-04T12:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.marinelink.com/news/mol-unveils-twinsail-lng-carrier-tokyo-544797",
+    "sponsored": false
+  },
+  {
+    "slug": "t-mobile-shareholder-dividend-payment-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "t-mobile shareholder dividend payment",
+    "secondaryKeywords": [
+      "t-mobile shareholder dividend payment",
+      "t-mobile shareholder dividend payment news",
+      "t-mobile shareholder dividend payment today"
+    ],
+    "tags": [
+      "t-mobile shareholder dividend payment",
+      "us trends",
+      "entertainment",
+      "phonearena"
+    ],
+    "title": "t-mobile shareholder dividend payment: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "T-Mobile plans to share the wealth. \"t-mobile shareholder dividend payment\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"t-mobile shareholder dividend payment\" surged across United States search engines today, reaching 100+ searches as readers followed updates from PhoneArena and national outlets.",
+      "Top reported coverage includes: \"T-Mobile plans to share the wealth\" and \"Meta declares $0.525 quarterly dividend payable Dec. 22\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: PhoneArena.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-04T12:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.phonearena.com/news/t-mobile-hikes-dividend_id185345",
+    "sponsored": false
+  },
+  {
+    "slug": "kentucky-state-police-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "kentucky state police",
+    "secondaryKeywords": [
+      "kentucky state police",
+      "kentucky state police news",
+      "kentucky state police today"
+    ],
+    "tags": [
+      "kentucky state police",
+      "us trends",
+      "entertainment",
+      "wkrn news 2"
+    ],
+    "title": "kentucky state police: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Indiana man arrested for harassing family of fallen Kentucky trooper. \"kentucky state police\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"kentucky state police\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WKRN News 2 and national outlets.",
+      "Top reported coverage includes: \"Indiana man arrested for harassing family of fallen Kentucky trooper\" and \"Indiana man arrested, charged with harassing family of fallen Kentucky State Police Trooper Hayden Phillips\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: WKRN News 2.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-04T12:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.wkrn.com/news/kentucky/indiana-man-arrested-for-harassing-family-of-fallen-kentucky-trooper/",
+    "sponsored": false
+  },
+  {
+    "slug": "fight-us-trend",
+    "category": "sports",
+    "focusKeyword": "fight",
+    "secondaryKeywords": [
+      "fight",
+      "fight news",
+      "fight today"
+    ],
+    "tags": [
+      "fight",
+      "us trends",
+      "sports",
+      "yahoo sports"
+    ],
+    "title": "fight: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "“I Don&apos;t Think I Will Ever Fight Again” – Khabib Nurmagomedov Revisits His Retirement Decision. \"fight\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"fight\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"“I Don&apos;t Think I Will Ever Fight Again” – Khabib Nurmagomedov Revisits His Retirement Decision\" and \"Khabib Nurmagomedov Exposes Major Differences With Dana White in Revealing Conversation About His Mother\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-04T12:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/mma/articles/dont-think-ever-fight-again-070739494.html",
+    "sponsored": false
+  },
+  {
+    "slug": "new-orleans-weather-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "new orleans weather",
+    "secondaryKeywords": [
+      "new orleans weather",
+      "new orleans weather news",
+      "new orleans weather today"
+    ],
+    "tags": [
+      "new orleans weather",
       "us trends",
       "weather-alerts",
-      "the new york times"
+      "wdsu"
     ],
-    "title": "earthquake just now: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts. \"earthquake just now\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "new orleans weather: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Impact Day: Watch for dense fog during your Friday morning commute. \"new orleans weather\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"earthquake just now\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts\" and \"‘People were crashing into each other’: Ocean Shores resident recounts panic as WA apologizes for false tsunami sirens\".",
+      "\"new orleans weather\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WDSU and national outlets.",
+      "Top reported coverage includes: \"Impact Day: Watch for dense fog during your Friday morning commute\" and \"Foggy start to Friday with another FIRST ALERT WEATHER DAY on Saturday\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: The New York Times.",
+      "Search volume: 100+ US searches.",
+      "Primary coverage: WDSU.",
       "Category: weather-alerts."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-03T20:00:00.000Z",
+    "publishedAt": "2026-12-04T12:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html",
+    "sourceUrl": "https://www.wdsu.com/article/impact-day-dense-fog-advisory-in-effect-friday-morning-for-local-lakes-and-coastal-waters/74611213",
     "sponsored": false
   },
   {
-    "slug": "real-ja-n-vs-valencia-us-trend",
-    "category": "sports",
-    "focusKeyword": "real jaén vs valencia",
+    "slug": "when-is-the-fortnite-live-event-us-trend",
+    "category": "finance-economy",
+    "focusKeyword": "when is the fortnite live event",
     "secondaryKeywords": [
-      "real jaén vs valencia",
-      "real jaén vs valencia news",
-      "real jaén vs valencia today"
+      "when is the fortnite live event",
+      "when is the fortnite live event news",
+      "when is the fortnite live event today"
     ],
     "tags": [
-      "real jaén vs valencia",
+      "when is the fortnite live event",
       "us trends",
-      "sports",
-      "espn deportes"
+      "finance-economy",
+      "epic games"
     ],
-    "title": "real jaén vs valencia: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Aguirre advierte sobre el peligro de que Valencia sea eliminado de la Copa. \"real jaén vs valencia\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "when is the fortnite live event: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Out of Time Chapter Finale Event | December 5. \"when is the fortnite live event\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"real jaén vs valencia\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN Deportes and national outlets.",
-      "Top reported coverage includes: \"Aguirre advierte sobre el peligro de que Valencia sea eliminado de la Copa\" and \"El Valencia llega a Jaén con dos horas de retraso por la niebla y altera su planificación antes del duelo de Copa\".",
+      "\"when is the fortnite live event\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Epic Games and national outlets.",
+      "Top reported coverage includes: \"Out of Time Chapter Finale Event | December 5\" and \"Fortnite Pirate Token Has 10x Drop Rate Boost for Final Treasure Hours\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: ESPN Deportes.",
-      "Category: sports."
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Epic Games.",
+      "Category: finance-economy."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-03T19:50:00.000Z",
+    "publishedAt": "2026-12-04T12:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17590106/mexico-vasco-aguirre-valencia-eliminado-copa-del-rey",
-    "sponsored": false
-  },
-  {
-    "slug": "newfoundland-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "newfoundland",
-    "secondaryKeywords": [
-      "newfoundland",
-      "newfoundland news",
-      "newfoundland today"
-    ],
-    "tags": [
-      "newfoundland",
-      "us trends",
-      "entertainment",
-      "tribute archive"
-    ],
-    "title": "newfoundland: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Michael James Corbin Obituary | Hoskins Funeral Home | Grand Falls-Windsor, Newfoundland and Labrador. \"newfoundland\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"newfoundland\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Tribute Archive and national outlets.",
-      "Top reported coverage includes: \"Michael James Corbin Obituary | Hoskins Funeral Home | Grand Falls-Windsor, Newfoundland and Labrador\" and \"Their mom drank a chemical in N.L. long-term care then died. The family wants accountability\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Tribute Archive.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-03T19:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.tributearchive.com/obituaries/50492527/michael-james-corbin",
-    "sponsored": false
-  },
-  {
-    "slug": "ajax-vs-den-bosch-us-trend",
-    "category": "sports",
-    "focusKeyword": "ajax vs den bosch",
-    "secondaryKeywords": [
-      "ajax vs den bosch",
-      "ajax vs den bosch news",
-      "ajax vs den bosch today"
-    ],
-    "tags": [
-      "ajax vs den bosch",
-      "us trends",
-      "sports",
-      "suaragarut.id"
-    ],
-    "title": "ajax vs den bosch: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Ajax setzt gegen Den Bosch erstmals auf 17-jährigen Abdalla. \"ajax vs den bosch\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"ajax vs den bosch\" surged across United States search engines today, reaching 500+ searches as readers followed updates from SuaraGarut.ID and national outlets.",
-      "Top reported coverage includes: \"Ajax setzt gegen Den Bosch erstmals auf 17-jährigen Abdalla\" and \"Ajax empfängt Den Bosch unter Warnung vor antisemitischen Gesängen\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: SuaraGarut.ID.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-03T19:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://suaragarut.id/de/ajax-startet-abdalla-pokalspiel-den-bosch",
-    "sponsored": false
-  },
-  {
-    "slug": "on3-college-football-bowl-projections-us-trend",
-    "category": "sports",
-    "focusKeyword": "on3 college football bowl projections",
-    "secondaryKeywords": [
-      "on3 college football bowl projections",
-      "on3 college football bowl projections news",
-      "on3 college football bowl projections today"
-    ],
-    "tags": [
-      "on3 college football bowl projections",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "on3 college football bowl projections: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "2026-27 Week 13 College Football Playoff, bowl projections. \"on3 college football bowl projections\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"on3 college football bowl projections\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"2026-27 Week 13 College Football Playoff, bowl projections\" and \"Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-03T19:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
-    "sponsored": false
-  },
-  {
-    "slug": "home-alone-meal-mcdonalds-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "home alone meal mcdonalds",
-    "secondaryKeywords": [
-      "home alone meal mcdonalds",
-      "home alone meal mcdonalds news",
-      "home alone meal mcdonalds today"
-    ],
-    "tags": [
-      "home alone meal mcdonalds",
-      "us trends",
-      "entertainment",
-      "forbes"
-    ],
-    "title": "home alone meal mcdonalds: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "McDonald’s ‘Home Alone’ Meal Is Here: Price, Collectible Socks And What’s Included. \"home alone meal mcdonalds\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"home alone meal mcdonalds\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Forbes and national outlets.",
-      "Top reported coverage includes: \"McDonald’s ‘Home Alone’ Meal Is Here: Price, Collectible Socks And What’s Included\" and \"Food review: McDonald’s new ‘Home Alone’ Meal\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Forbes.",
-      "Category: entertainment."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-03T19:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.forbes.com/sites/monicamercuri/2026/12/01/mcdonalds-home-alone-meal-is-here-price-collectible-socks-and-whats-included/",
+    "sourceUrl": "https://store.epicgames.com/news/out-of-time-chapter-finale-event-or-december-5",
     "sponsored": false
   }
 ];
