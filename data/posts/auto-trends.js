@@ -1,70 +1,107 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-04T12:53:27.868Z
+ * Last synced: 2026-12-04T22:58:32.071Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "sophie-flay-us-trend",
+    "slug": "ashley-judd-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "sophie flay",
+    "focusKeyword": "ashley judd",
     "secondaryKeywords": [
-      "sophie flay",
-      "sophie flay news",
-      "sophie flay today"
+      "ashley judd",
+      "ashley judd news",
+      "ashley judd today"
     ],
     "tags": [
-      "sophie flay",
+      "ashley judd",
       "us trends",
       "tech-gaming",
-      "people.com"
+      "christian post"
     ],
-    "title": "sophie flay: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Bobby Flay Shares His Father’s ‘Foundational Advice’ That He Passes Down to Daughter Sophie ‘All the Time’. \"sophie flay\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ashley judd: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "&apos;How is this OK?&apos; Ashley Judd recalls standing up in church over sermon on abortion. \"ashley judd\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"sophie flay\" surged across United States search engines today, reaching 200+ searches as readers followed updates from People.com and national outlets.",
-      "Top reported coverage includes: \"Bobby Flay Shares His Father’s ‘Foundational Advice’ That He Passes Down to Daughter Sophie ‘All the Time’\" and \"Bobby Flay Praises Daughter Sophie’s ‘Smooth Work’ During Her First Time Co-Anchoring Good Morning America\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: People.com.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://people.com/bobby-flay-shares-the-foundational-advice-his-father-taught-him-that-he-passes-down-to-daughter-sophie-all-the-time-now-12325105",
-    "sponsored": false
-  },
-  {
-    "slug": "crocodile-attack-mexico-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "crocodile attack mexico",
-    "secondaryKeywords": [
-      "crocodile attack mexico",
-      "crocodile attack mexico news",
-      "crocodile attack mexico today"
-    ],
-    "tags": [
-      "crocodile attack mexico",
-      "us trends",
-      "entertainment",
-      "abc news - breaking news, latest news and videos"
-    ],
-    "title": "crocodile attack mexico: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Canadian tourist injured in crocodile attack on Mexico beach. \"crocodile attack mexico\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"crocodile attack mexico\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ABC News - Breaking News, Latest News and Videos and national outlets.",
-      "Top reported coverage includes: \"Canadian tourist injured in crocodile attack on Mexico beach\" and \"Swimmer mauled by crocodile at Mexican tourist resort\".",
+      "\"ashley judd\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Christian Post and national outlets.",
+      "Top reported coverage includes: \"&apos;How is this OK?&apos; Ashley Judd recalls standing up in church over sermon on abortion\" and \"Ashley Judd & Katie Holmes Offer Low-Maintenance Hair And Holiday Outfit Inspo\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: ABC News - Breaking News, Latest News and Videos.",
+      "Primary coverage: Christian Post.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-04T22:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.christianpost.com/news/ashley-judd-says-god-is-placeholder-word-for-higher-power.html",
+    "sponsored": false
+  },
+  {
+    "slug": "tornado-warning-columbus-ga-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "tornado warning columbus ga",
+    "secondaryKeywords": [
+      "tornado warning columbus ga",
+      "tornado warning columbus ga news",
+      "tornado warning columbus ga today"
+    ],
+    "tags": [
+      "tornado warning columbus ga",
+      "us trends",
+      "weather-alerts",
+      "cnaw2"
+    ],
+    "title": "tornado warning columbus ga: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "BREAKING: Tornado Warning issued for portions of Muscogee and Chattahoochee counties. \"tornado warning columbus ga\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"tornado warning columbus ga\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from CNAW2 and national outlets.",
+      "Top reported coverage includes: \"BREAKING: Tornado Warning issued for portions of Muscogee and Chattahoochee counties\" and \"Deadly cross-country storms charge east after bringing radar confirmed tornadoes to Alabama, Mississippi\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: CNAW2.",
+      "Category: weather-alerts."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-04T22:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://cnaw2news.com/news/tornado-warning-issued-portions-muscogee-chattahoochee-counties",
+    "sponsored": false
+  },
+  {
+    "slug": "china-space-interception-test-october-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "china space interception test october",
+    "secondaryKeywords": [
+      "china space interception test october",
+      "china space interception test october news",
+      "china space interception test october today"
+    ],
+    "tags": [
+      "china space interception test october",
+      "us trends",
+      "entertainment",
+      "reuters"
+    ],
+    "title": "china space interception test october: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say. \"china space interception test october\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"china space interception test october\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Reuters and national outlets.",
+      "Top reported coverage includes: \"EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say\" and \"Pentagon confirms China tested a space weapon as U.S., China and Russia race to militarize space\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Reuters.",
       "Category: entertainment."
     ],
     "heatScore": 86,
@@ -72,305 +109,268 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:40:00.000Z",
+    "publishedAt": "2026-12-04T22:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://abcnews.com/International/tourist-injured-crocodile-attack-mexico-beach/story?id=138640136",
+    "sourceUrl": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
     "sponsored": false
   },
   {
-    "slug": "jodie-foster-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "jodie foster",
+    "slug": "vladimir-tarasenko-us-trend",
+    "category": "sports",
+    "focusKeyword": "vladimir tarasenko",
     "secondaryKeywords": [
-      "jodie foster",
-      "jodie foster news",
-      "jodie foster today"
+      "vladimir tarasenko",
+      "vladimir tarasenko news",
+      "vladimir tarasenko today"
     ],
     "tags": [
-      "jodie foster",
+      "vladimir tarasenko",
       "us trends",
-      "entertainment",
-      "yahoo"
+      "sports",
+      "yahoo sports"
     ],
-    "title": "jodie foster: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Jodie Foster found sleeping on park bench as she makes confession about life before $100 million fame. \"jodie foster\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "vladimir tarasenko: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Five Potential NHL Landing Spots For Free Agent Vladimir Tarasenko. \"vladimir tarasenko\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"jodie foster\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"Jodie Foster found sleeping on park bench as she makes confession about life before $100 million fame\" and \"Jodie Foster Reveals Aftermath of Wild Night Out in Hollywood\".",
+      "\"vladimir tarasenko\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Five Potential NHL Landing Spots For Free Agent Vladimir Tarasenko\" and \"Injury-plagued Rangers reunite with Vladimir Tarasenko on one-year deal\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Yahoo.",
-      "Category: entertainment."
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:40:00.000Z",
+    "publishedAt": "2026-12-04T22:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jodie-foster-found-sleeping-park-150522413.html",
+    "sourceUrl": "https://sports.yahoo.com/nhl/articles/five-potential-nhl-landing-spots-211934133.html",
     "sponsored": false
   },
   {
-    "slug": "bitcoin-crypto-us-trend",
+    "slug": "cboe-volatility-index-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "bitcoin crypto",
+    "focusKeyword": "cboe volatility index",
     "secondaryKeywords": [
-      "bitcoin crypto",
-      "bitcoin crypto news",
-      "bitcoin crypto today"
+      "cboe volatility index",
+      "cboe volatility index news",
+      "cboe volatility index today"
     ],
     "tags": [
-      "bitcoin crypto",
+      "cboe volatility index",
       "us trends",
       "tech-gaming",
       "cnbc"
     ],
-    "title": "bitcoin crypto: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Bitcoin drops 12% as quantum security worries grow. \"bitcoin crypto\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "cboe volatility index: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "The &apos;VIX&apos; just did something it hasn&apos;t done in 40 years. \"cboe volatility index\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"bitcoin crypto\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from CNBC and national outlets.",
-      "Top reported coverage includes: \"Bitcoin drops 12% as quantum security worries grow\" and \"Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads\".",
+      "\"cboe volatility index\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from CNBC and national outlets.",
+      "Top reported coverage includes: \"The &apos;VIX&apos; just did something it hasn&apos;t done in 40 years\" and \"The “Fear Index” Says Buy. This 8.3% Tech Payer Is Our Pick\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 5000+ US searches.",
+      "Search volume: 1000+ US searches.",
       "Primary coverage: CNBC.",
       "Category: tech-gaming."
     ],
-    "heatScore": 89,
-    "searchVolume": "5000+ Searches",
-    "searchNumeric": 5000,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:30:00.000Z",
+    "publishedAt": "2026-12-04T22:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+    "sourceUrl": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
     "sponsored": false
   },
   {
-    "slug": "lng-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "lng",
+    "slug": "76ers-vs-hawks-us-trend",
+    "category": "sports",
+    "focusKeyword": "76ers vs hawks",
     "secondaryKeywords": [
-      "lng",
-      "lng news",
-      "lng today"
+      "76ers vs hawks",
+      "76ers vs hawks news",
+      "76ers vs hawks today"
     ],
     "tags": [
-      "lng",
+      "76ers vs hawks",
       "us trends",
-      "tech-gaming",
-      "marine news magazine"
+      "sports",
+      "espn"
     ],
-    "title": "lng: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "MOL Unveils Twin-Sail LNG Carrier For Tokyo Gas. \"lng\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "76ers vs hawks: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Fantasy adds, NBA bets to make for Friday: Big night for Wembanyama, Vassell?. \"76ers vs hawks\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"lng\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Marine News Magazine and national outlets.",
-      "Top reported coverage includes: \"MOL Unveils Twin-Sail LNG Carrier For Tokyo Gas\" and \"Naming ceremony held for first Wind Challenger-equipped LNG carrier serving a Japanese Energy Company\".",
+      "\"76ers vs hawks\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Fantasy adds, NBA bets to make for Friday: Big night for Wembanyama, Vassell?\" and \"Philadelphia 76ers vs. Atlanta Hawks Live NBA Cup Updates, Scores and Highlights\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Marine News Magazine.",
-      "Category: tech-gaming."
+      "Primary coverage: ESPN.",
+      "Category: sports."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:30:00.000Z",
+    "publishedAt": "2026-12-04T22:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.marinelink.com/news/mol-unveils-twinsail-lng-carrier-tokyo-544797",
+    "sourceUrl": "https://www.espn.com/fantasy/basketball/story/_/id/50681708/fantasy-basketball-tips-nba-betting-picks-today",
     "sponsored": false
   },
   {
-    "slug": "t-mobile-shareholder-dividend-payment-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "t-mobile shareholder dividend payment",
-    "secondaryKeywords": [
-      "t-mobile shareholder dividend payment",
-      "t-mobile shareholder dividend payment news",
-      "t-mobile shareholder dividend payment today"
-    ],
-    "tags": [
-      "t-mobile shareholder dividend payment",
-      "us trends",
-      "entertainment",
-      "phonearena"
-    ],
-    "title": "t-mobile shareholder dividend payment: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "T-Mobile plans to share the wealth. \"t-mobile shareholder dividend payment\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"t-mobile shareholder dividend payment\" surged across United States search engines today, reaching 100+ searches as readers followed updates from PhoneArena and national outlets.",
-      "Top reported coverage includes: \"T-Mobile plans to share the wealth\" and \"Meta declares $0.525 quarterly dividend payable Dec. 22\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: PhoneArena.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.phonearena.com/news/t-mobile-hikes-dividend_id185345",
-    "sponsored": false
-  },
-  {
-    "slug": "kentucky-state-police-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "kentucky state police",
-    "secondaryKeywords": [
-      "kentucky state police",
-      "kentucky state police news",
-      "kentucky state police today"
-    ],
-    "tags": [
-      "kentucky state police",
-      "us trends",
-      "entertainment",
-      "wkrn news 2"
-    ],
-    "title": "kentucky state police: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Indiana man arrested for harassing family of fallen Kentucky trooper. \"kentucky state police\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"kentucky state police\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WKRN News 2 and national outlets.",
-      "Top reported coverage includes: \"Indiana man arrested for harassing family of fallen Kentucky trooper\" and \"Indiana man arrested, charged with harassing family of fallen Kentucky State Police Trooper Hayden Phillips\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: WKRN News 2.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.wkrn.com/news/kentucky/indiana-man-arrested-for-harassing-family-of-fallen-kentucky-trooper/",
-    "sponsored": false
-  },
-  {
-    "slug": "fight-us-trend",
+    "slug": "jax-state-vs-liberty-us-trend",
     "category": "sports",
-    "focusKeyword": "fight",
+    "focusKeyword": "jax state vs liberty",
     "secondaryKeywords": [
-      "fight",
-      "fight news",
-      "fight today"
+      "jax state vs liberty",
+      "jax state vs liberty news",
+      "jax state vs liberty today"
     ],
     "tags": [
-      "fight",
+      "jax state vs liberty",
       "us trends",
       "sports",
-      "yahoo sports"
+      "sportsline"
     ],
-    "title": "fight: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "“I Don&apos;t Think I Will Ever Fight Again” – Khabib Nurmagomedov Revisits His Retirement Decision. \"fight\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jax state vs liberty: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Liberty vs. Jacksonville State odds: 2026 Conference USA Championship Game picks by proven model. \"jax state vs liberty\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"fight\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"“I Don&apos;t Think I Will Ever Fight Again” – Khabib Nurmagomedov Revisits His Retirement Decision\" and \"Khabib Nurmagomedov Exposes Major Differences With Dana White in Revealing Conversation About His Mother\".",
+      "\"jax state vs liberty\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from SportsLine and national outlets.",
+      "Top reported coverage includes: \"Liberty vs. Jacksonville State odds: 2026 Conference USA Championship Game picks by proven model\" and \"How to watch Jacksonville State vs Liberty: Conference USA Championship, live stream, TV channel\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Yahoo Sports.",
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: SportsLine.",
       "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:30:00.000Z",
+    "publishedAt": "2026-12-04T22:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/mma/articles/dont-think-ever-fight-again-070739494.html",
+    "sourceUrl": "https://www.sportsline.com/insiders/liberty-vs-jacksonville-state-odds-2026-conference-usa-championship-game-picks-by-proven-model/",
     "sponsored": false
   },
   {
-    "slug": "new-orleans-weather-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "new orleans weather",
+    "slug": "tom-holland-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "tom holland",
     "secondaryKeywords": [
-      "new orleans weather",
-      "new orleans weather news",
-      "new orleans weather today"
+      "tom holland",
+      "tom holland news",
+      "tom holland today"
     ],
     "tags": [
-      "new orleans weather",
+      "tom holland",
+      "us trends",
+      "entertainment",
+      "abc news - breaking news, latest news and videos"
+    ],
+    "title": "tom holland: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Zendaya says she fell in love with Tom Holland before &apos;Lip Sync Battle&apos; performance. \"tom holland\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"tom holland\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ABC News - Breaking News, Latest News and Videos and national outlets.",
+      "Top reported coverage includes: \"Zendaya says she fell in love with Tom Holland before &apos;Lip Sync Battle&apos; performance\" and \"“No Longer Than Three Weeks”: Zendaya Just Revealed 1 Crucial Rule In Her Marriage With Tom Holland\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: ABC News - Breaking News, Latest News and Videos.",
+      "Category: entertainment."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-04T22:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://abcnews.com/GMA/Culture/zendaya-fell-love-tom-holland-lip-sync-battle/story?id=138646230",
+    "sponsored": false
+  },
+  {
+    "slug": "hula-bowl-us-trend",
+    "category": "sports",
+    "focusKeyword": "hula bowl",
+    "secondaryKeywords": [
+      "hula bowl",
+      "hula bowl news",
+      "hula bowl today"
+    ],
+    "tags": [
+      "hula bowl",
+      "us trends",
+      "sports",
+      "oregonlive.com"
+    ],
+    "title": "hula bowl: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Oregon State’s Maalik Murphy accepts all-star game invite. \"hula bowl\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"hula bowl\" surged across United States search engines today, reaching 500+ searches as readers followed updates from OregonLive.com and national outlets.",
+      "Top reported coverage includes: \"Oregon State’s Maalik Murphy accepts all-star game invite\" and \"Maalik Murphy accepts invitation to 2027 Hula Bowl All-Star Game\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: OregonLive.com.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-04T22:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.oregonlive.com/beavers/2026/12/oregon-states-maalik-murphy-accepts-all-star-game-invite.html",
+    "sponsored": false
+  },
+  {
+    "slug": "winter-storm-warning-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "winter storm warning",
+    "secondaryKeywords": [
+      "winter storm warning",
+      "winter storm warning news",
+      "winter storm warning today"
+    ],
+    "tags": [
+      "winter storm warning",
       "us trends",
       "weather-alerts",
-      "wdsu"
+      "yahoo"
     ],
-    "title": "new orleans weather: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Impact Day: Watch for dense fog during your Friday morning commute. \"new orleans weather\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "winter storm warning: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Winter Storm Warning: Up to 18 Inches of Heavy Snow Coming This Weekend. \"winter storm warning\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"new orleans weather\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WDSU and national outlets.",
-      "Top reported coverage includes: \"Impact Day: Watch for dense fog during your Friday morning commute\" and \"Foggy start to Friday with another FIRST ALERT WEATHER DAY on Saturday\".",
+      "\"winter storm warning\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo and national outlets.",
+      "Top reported coverage includes: \"Winter Storm Warning: Up to 18 Inches of Heavy Snow Coming This Weekend\" and \"Updated Snow Totals For The Rockies- The DoorBell Is Ringing.\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: WDSU.",
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Yahoo.",
       "Category: weather-alerts."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:30:00.000Z",
+    "publishedAt": "2026-12-04T22:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.wdsu.com/article/impact-day-dense-fog-advisory-in-effect-friday-morning-for-local-lakes-and-coastal-waters/74611213",
-    "sponsored": false
-  },
-  {
-    "slug": "when-is-the-fortnite-live-event-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "when is the fortnite live event",
-    "secondaryKeywords": [
-      "when is the fortnite live event",
-      "when is the fortnite live event news",
-      "when is the fortnite live event today"
-    ],
-    "tags": [
-      "when is the fortnite live event",
-      "us trends",
-      "finance-economy",
-      "epic games"
-    ],
-    "title": "when is the fortnite live event: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Out of Time Chapter Finale Event | December 5. \"when is the fortnite live event\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"when is the fortnite live event\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Epic Games and national outlets.",
-      "Top reported coverage includes: \"Out of Time Chapter Finale Event | December 5\" and \"Fortnite Pirate Token Has 10x Drop Rate Boost for Final Treasure Hours\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Epic Games.",
-      "Category: finance-economy."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-04T12:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://store.epicgames.com/news/out-of-time-chapter-finale-event-or-december-5",
+    "sourceUrl": "https://www.yahoo.com/news/weather-news/articles/winter-storm-warning-18-inches-093740544.html",
     "sponsored": false
   }
 ];
