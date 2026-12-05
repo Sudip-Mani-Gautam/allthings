@@ -1,218 +1,107 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-04T22:58:32.071Z
+ * Last synced: 2026-12-05T05:56:17.746Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "ashley-judd-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "ashley judd",
-    "secondaryKeywords": [
-      "ashley judd",
-      "ashley judd news",
-      "ashley judd today"
-    ],
-    "tags": [
-      "ashley judd",
-      "us trends",
-      "tech-gaming",
-      "christian post"
-    ],
-    "title": "ashley judd: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "&apos;How is this OK?&apos; Ashley Judd recalls standing up in church over sermon on abortion. \"ashley judd\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"ashley judd\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Christian Post and national outlets.",
-      "Top reported coverage includes: \"&apos;How is this OK?&apos; Ashley Judd recalls standing up in church over sermon on abortion\" and \"Ashley Judd & Katie Holmes Offer Low-Maintenance Hair And Holiday Outfit Inspo\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Christian Post.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.christianpost.com/news/ashley-judd-says-god-is-placeholder-word-for-higher-power.html",
-    "sponsored": false
-  },
-  {
-    "slug": "tornado-warning-columbus-ga-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "tornado warning columbus ga",
-    "secondaryKeywords": [
-      "tornado warning columbus ga",
-      "tornado warning columbus ga news",
-      "tornado warning columbus ga today"
-    ],
-    "tags": [
-      "tornado warning columbus ga",
-      "us trends",
-      "weather-alerts",
-      "cnaw2"
-    ],
-    "title": "tornado warning columbus ga: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "BREAKING: Tornado Warning issued for portions of Muscogee and Chattahoochee counties. \"tornado warning columbus ga\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"tornado warning columbus ga\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from CNAW2 and national outlets.",
-      "Top reported coverage includes: \"BREAKING: Tornado Warning issued for portions of Muscogee and Chattahoochee counties\" and \"Deadly cross-country storms charge east after bringing radar confirmed tornadoes to Alabama, Mississippi\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: CNAW2.",
-      "Category: weather-alerts."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://cnaw2news.com/news/tornado-warning-issued-portions-muscogee-chattahoochee-counties",
-    "sponsored": false
-  },
-  {
-    "slug": "china-space-interception-test-october-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "china space interception test october",
-    "secondaryKeywords": [
-      "china space interception test october",
-      "china space interception test october news",
-      "china space interception test october today"
-    ],
-    "tags": [
-      "china space interception test october",
-      "us trends",
-      "entertainment",
-      "reuters"
-    ],
-    "title": "china space interception test october: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say. \"china space interception test october\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"china space interception test october\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Reuters and national outlets.",
-      "Top reported coverage includes: \"EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say\" and \"Pentagon confirms China tested a space weapon as U.S., China and Russia race to militarize space\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Reuters.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
-    "sponsored": false
-  },
-  {
-    "slug": "vladimir-tarasenko-us-trend",
+    "slug": "the-hunger-games-sunrise-on-the-reaping-us-trend",
     "category": "sports",
-    "focusKeyword": "vladimir tarasenko",
+    "focusKeyword": "the hunger games: sunrise on the reaping",
     "secondaryKeywords": [
-      "vladimir tarasenko",
-      "vladimir tarasenko news",
-      "vladimir tarasenko today"
+      "the hunger games: sunrise on the reaping",
+      "the hunger games: sunrise on the reaping news",
+      "the hunger games: sunrise on the reaping today"
     ],
     "tags": [
-      "vladimir tarasenko",
+      "the hunger games: sunrise on the reaping",
       "us trends",
       "sports",
-      "yahoo sports"
+      "deadline"
     ],
-    "title": "vladimir tarasenko: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Five Potential NHL Landing Spots For Free Agent Vladimir Tarasenko. \"vladimir tarasenko\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "the hunger games: sunrise on the reaping: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update. \"the hunger games: sunrise on the reaping\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"vladimir tarasenko\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Five Potential NHL Landing Spots For Free Agent Vladimir Tarasenko\" and \"Injury-plagued Rangers reunite with Vladimir Tarasenko on one-year deal\".",
+      "\"the hunger games: sunrise on the reaping\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Deadline and national outlets.",
+      "Top reported coverage includes: \"‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update\" and \"Weekend Preview: HUNGER GAMES Headed for Three-Peat at #1\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Yahoo Sports.",
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Deadline.",
       "Category: sports."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:20:00.000Z",
+    "publishedAt": "2026-12-05T05:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nhl/articles/five-potential-nhl-landing-spots-211934133.html",
+    "sourceUrl": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
     "sponsored": false
   },
   {
-    "slug": "cboe-volatility-index-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "cboe volatility index",
-    "secondaryKeywords": [
-      "cboe volatility index",
-      "cboe volatility index news",
-      "cboe volatility index today"
-    ],
-    "tags": [
-      "cboe volatility index",
-      "us trends",
-      "tech-gaming",
-      "cnbc"
-    ],
-    "title": "cboe volatility index: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "The &apos;VIX&apos; just did something it hasn&apos;t done in 40 years. \"cboe volatility index\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"cboe volatility index\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from CNBC and national outlets.",
-      "Top reported coverage includes: \"The &apos;VIX&apos; just did something it hasn&apos;t done in 40 years\" and \"The “Fear Index” Says Buy. This 8.3% Tech Payer Is Our Pick\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: CNBC.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-    "sponsored": false
-  },
-  {
-    "slug": "76ers-vs-hawks-us-trend",
+    "slug": "conference-championship-games-us-trend",
     "category": "sports",
-    "focusKeyword": "76ers vs hawks",
+    "focusKeyword": "conference championship games",
     "secondaryKeywords": [
-      "76ers vs hawks",
-      "76ers vs hawks news",
-      "76ers vs hawks today"
+      "conference championship games",
+      "conference championship games news",
+      "conference championship games today"
     ],
     "tags": [
-      "76ers vs hawks",
+      "conference championship games",
       "us trends",
       "sports",
       "espn"
     ],
-    "title": "76ers vs hawks: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Fantasy adds, NBA bets to make for Friday: Big night for Wembanyama, Vassell?. \"76ers vs hawks\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "conference championship games: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Connelly: Breaking down all 10 conference championship games. \"conference championship games\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"76ers vs hawks\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Fantasy adds, NBA bets to make for Friday: Big night for Wembanyama, Vassell?\" and \"Philadelphia 76ers vs. Atlanta Hawks Live NBA Cup Updates, Scores and Highlights\".",
+      "\"conference championship games\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Connelly: Breaking down all 10 conference championship games\" and \"How conference championships will impact the final College Football Playoff rankings\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-05T05:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
+    "sponsored": false
+  },
+  {
+    "slug": "kraken-us-trend",
+    "category": "sports",
+    "focusKeyword": "kraken",
+    "secondaryKeywords": [
+      "kraken",
+      "kraken news",
+      "kraken today"
+    ],
+    "tags": [
+      "kraken",
+      "us trends",
+      "sports",
+      "nhl.com"
+    ],
+    "title": "kraken: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Game Day Guide: Stars at Kraken | Dallas Stars. \"kraken\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"kraken\" surged across United States search engines today, reaching 200+ searches as readers followed updates from NHL.com and national outlets.",
+      "Top reported coverage includes: \"Game Day Guide: Stars at Kraken | Dallas Stars\" and \"Kraken 4-3 Stars (Dec 3, 2026) Game Recap\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
+      "Primary coverage: NHL.com.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -220,110 +109,110 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:20:00.000Z",
+    "publishedAt": "2026-12-05T05:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/fantasy/basketball/story/_/id/50681708/fantasy-basketball-tips-nba-betting-picks-today",
+    "sourceUrl": "https://www.nhl.com/stars/news/game-day-guide-dallas-stars-at-seattle-kraken-12326",
     "sponsored": false
   },
   {
-    "slug": "jax-state-vs-liberty-us-trend",
-    "category": "sports",
-    "focusKeyword": "jax state vs liberty",
-    "secondaryKeywords": [
-      "jax state vs liberty",
-      "jax state vs liberty news",
-      "jax state vs liberty today"
-    ],
-    "tags": [
-      "jax state vs liberty",
-      "us trends",
-      "sports",
-      "sportsline"
-    ],
-    "title": "jax state vs liberty: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Liberty vs. Jacksonville State odds: 2026 Conference USA Championship Game picks by proven model. \"jax state vs liberty\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jax state vs liberty\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from SportsLine and national outlets.",
-      "Top reported coverage includes: \"Liberty vs. Jacksonville State odds: 2026 Conference USA Championship Game picks by proven model\" and \"How to watch Jacksonville State vs Liberty: Conference USA Championship, live stream, TV channel\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: SportsLine.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsline.com/insiders/liberty-vs-jacksonville-state-odds-2026-conference-usa-championship-game-picks-by-proven-model/",
-    "sponsored": false
-  },
-  {
-    "slug": "tom-holland-us-trend",
+    "slug": "gretchen-walsh-us-trend",
     "category": "entertainment",
-    "focusKeyword": "tom holland",
+    "focusKeyword": "gretchen walsh",
     "secondaryKeywords": [
-      "tom holland",
-      "tom holland news",
-      "tom holland today"
+      "gretchen walsh",
+      "gretchen walsh news",
+      "gretchen walsh today"
     ],
     "tags": [
-      "tom holland",
+      "gretchen walsh",
       "us trends",
       "entertainment",
-      "abc news - breaking news, latest news and videos"
+      "swimswam"
     ],
-    "title": "tom holland: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Zendaya says she fell in love with Tom Holland before &apos;Lip Sync Battle&apos; performance. \"tom holland\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "gretchen walsh: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "2026 Short Course World Championships: Day 5 Prelims Live Recap. \"gretchen walsh\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"tom holland\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ABC News - Breaking News, Latest News and Videos and national outlets.",
-      "Top reported coverage includes: \"Zendaya says she fell in love with Tom Holland before &apos;Lip Sync Battle&apos; performance\" and \"“No Longer Than Three Weeks”: Zendaya Just Revealed 1 Crucial Rule In Her Marriage With Tom Holland\".",
+      "\"gretchen walsh\" surged across United States search engines today, reaching 200+ searches as readers followed updates from SwimSwam and national outlets.",
+      "Top reported coverage includes: \"2026 Short Course World Championships: Day 5 Prelims Live Recap\" and \"U.S. sets 4 x 200m mark as more records fall at short-course swimming worlds\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: ABC News - Breaking News, Latest News and Videos.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: SwimSwam.",
       "Category: entertainment."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:10:00.000Z",
+    "publishedAt": "2026-12-05T05:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://abcnews.com/GMA/Culture/zendaya-fell-love-tom-holland-lip-sync-battle/story?id=138646230",
+    "sourceUrl": "https://swimswam.com/2026-short-course-world-championships-day-5-prelims-live-recap/",
     "sponsored": false
   },
   {
-    "slug": "hula-bowl-us-trend",
+    "slug": "islam-dulatov-us-trend",
     "category": "sports",
-    "focusKeyword": "hula bowl",
+    "focusKeyword": "islam dulatov",
     "secondaryKeywords": [
-      "hula bowl",
-      "hula bowl news",
-      "hula bowl today"
+      "islam dulatov",
+      "islam dulatov news",
+      "islam dulatov today"
     ],
     "tags": [
-      "hula bowl",
+      "islam dulatov",
       "us trends",
       "sports",
-      "oregonlive.com"
+      "ufc.com"
     ],
-    "title": "hula bowl: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Oregon State’s Maalik Murphy accepts all-star game invite. \"hula bowl\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "islam dulatov: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Levan Chokheli: &apos;I&apos;m Gonna Teach Him A Lesson&apos; | UFC Saudi Arabia. \"islam dulatov\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"hula bowl\" surged across United States search engines today, reaching 500+ searches as readers followed updates from OregonLive.com and national outlets.",
-      "Top reported coverage includes: \"Oregon State’s Maalik Murphy accepts all-star game invite\" and \"Maalik Murphy accepts invitation to 2027 Hula Bowl All-Star Game\".",
+      "\"islam dulatov\" surged across United States search engines today, reaching 200+ searches as readers followed updates from UFC.com and national outlets.",
+      "Top reported coverage includes: \"Levan Chokheli: &apos;I&apos;m Gonna Teach Him A Lesson&apos; | UFC Saudi Arabia\" and \"Islam Dulatov Returns in Riyadh After July Withdrawal, but Opponent Levan Chokheli Thinks He&apos;s Overhyped\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: UFC.com.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-05T05:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.ufc.com/video/162383",
+    "sponsored": false
+  },
+  {
+    "slug": "malachi-toney-us-trend",
+    "category": "sports",
+    "focusKeyword": "malachi toney",
+    "secondaryKeywords": [
+      "malachi toney",
+      "malachi toney news",
+      "malachi toney today"
+    ],
+    "tags": [
+      "malachi toney",
+      "us trends",
+      "sports",
+      "yahoo sports"
+    ],
+    "title": "malachi toney: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Malachi Toney to return from ankle surgery to play in ACC championship for No. 4 Miami vs. No. 7 Wake Forest. \"malachi toney\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"malachi toney\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Malachi Toney to return from ankle surgery to play in ACC championship for No. 4 Miami vs. No. 7 Wake Forest\" and \"Miami star WR Malachi Toney to return for ACC title game vs. Wake Forest\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: OregonLive.com.",
+      "Primary coverage: Yahoo Sports.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -331,46 +220,157 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:10:00.000Z",
+    "publishedAt": "2026-12-05T05:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.oregonlive.com/beavers/2026/12/oregon-states-maalik-murphy-accepts-all-star-game-invite.html",
+    "sourceUrl": "https://sports.yahoo.com/college-football/breaking-news/article/malachi-toney-to-return-from-ankle-surgery-to-play-in-acc-championship-for-no-4-miami-vs-no-7-wake-forest-212206066.html",
     "sponsored": false
   },
   {
-    "slug": "winter-storm-warning-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "winter storm warning",
+    "slug": "thomas-lee-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "thomas lee",
     "secondaryKeywords": [
-      "winter storm warning",
-      "winter storm warning news",
-      "winter storm warning today"
+      "thomas lee",
+      "thomas lee news",
+      "thomas lee today"
     ],
     "tags": [
-      "winter storm warning",
+      "thomas lee",
       "us trends",
-      "weather-alerts",
-      "yahoo"
+      "tech-gaming",
+      "yahoo finance"
     ],
-    "title": "winter storm warning: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Winter Storm Warning: Up to 18 Inches of Heavy Snow Coming This Weekend. \"winter storm warning\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "thomas lee: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Tom Lee sees ‘incredible’ upside for stocks as history points to 20% gains — but 1 thing may ruin it all. Are you ready?. \"thomas lee\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"winter storm warning\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"Winter Storm Warning: Up to 18 Inches of Heavy Snow Coming This Weekend\" and \"Updated Snow Totals For The Rockies- The DoorBell Is Ringing.\".",
+      "\"thomas lee\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Finance and national outlets.",
+      "Top reported coverage includes: \"Tom Lee sees ‘incredible’ upside for stocks as history points to 20% gains — but 1 thing may ruin it all. Are you ready?\" and \"2027 could be one of the best years for a 20% gain in the S&P 500, says Fundstrat&apos;s Tom Lee\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Yahoo.",
-      "Category: weather-alerts."
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Finance.",
+      "Category: tech-gaming."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-04T22:00:00.000Z",
+    "publishedAt": "2026-12-05T05:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/news/weather-news/articles/winter-storm-warning-18-inches-093740544.html",
+    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-sees-incredible-upside-134500272.html",
+    "sponsored": false
+  },
+  {
+    "slug": "aaron-rodgers-seahawks-us-trend",
+    "category": "sports",
+    "focusKeyword": "aaron rodgers seahawks",
+    "secondaryKeywords": [
+      "aaron rodgers seahawks",
+      "aaron rodgers seahawks news",
+      "aaron rodgers seahawks today"
+    ],
+    "tags": [
+      "aaron rodgers seahawks",
+      "us trends",
+      "sports",
+      "sports illustrated"
+    ],
+    "title": "aaron rodgers seahawks: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Albert Breer on Steelers Without Rodgers, 49ers Comeback Win and Texans Stay Alive. \"aaron rodgers seahawks\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"aaron rodgers seahawks\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Sports Illustrated and national outlets.",
+      "Top reported coverage includes: \"Albert Breer on Steelers Without Rodgers, 49ers Comeback Win and Texans Stay Alive\" and \"NFL Playoff picture risers and fallers: Steelers left in limbo, Seahawks&apos; QB issues, Commanders alive\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Sports Illustrated.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-05T05:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.si.com/nfl/video/albert-breer-on-steelers-without-rodgers-49ers-comeback-win-and-texans-stay-alive-01m8pnmsfcvwr3pzwcj9",
+    "sponsored": false
+  },
+  {
+    "slug": "ucla-vs-indiana-us-trend",
+    "category": "sports",
+    "focusKeyword": "ucla vs indiana",
+    "secondaryKeywords": [
+      "ucla vs indiana",
+      "ucla vs indiana news",
+      "ucla vs indiana today"
+    ],
+    "tags": [
+      "ucla vs indiana",
+      "us trends",
+      "sports",
+      "big ten conference"
+    ],
+    "title": "ucla vs indiana: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "2026 Discover Big Ten Football Championship Game Engages Indianapolis. \"ucla vs indiana\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ucla vs indiana\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Big Ten Conference and national outlets.",
+      "Top reported coverage includes: \"2026 Discover Big Ten Football Championship Game Engages Indianapolis\" and \"Indiana vs. UCLA availability report: Key defensive starters still doubtful for Hoosiers and Bruins\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Big Ten Conference.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-05T05:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.bigten.org/news/2026/12/4/2026-discover-big-ten-football-championship-game-engages-indianapolis.aspx",
+    "sponsored": false
+  },
+  {
+    "slug": "martha-stewart-us-trend",
+    "category": "sports",
+    "focusKeyword": "martha stewart",
+    "secondaryKeywords": [
+      "martha stewart",
+      "martha stewart news",
+      "martha stewart today"
+    ],
+    "tags": [
+      "martha stewart",
+      "us trends",
+      "sports",
+      "demokratis.co.id"
+    ],
+    "title": "martha stewart: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Martha Stewart Shares Her Approach to Friendship and Everyday Living. \"martha stewart\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"martha stewart\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Demokratis.co.id and national outlets.",
+      "Top reported coverage includes: \"Martha Stewart Shares Her Approach to Friendship and Everyday Living\" and \"Quote Of The Day By Martha Stewart: &apos;Most Of My Closest Friends Are At Least...&apos;\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Demokratis.co.id.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-05T05:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://demokratis.co.id/en/martha-stewart-lifestyle-friendship",
     "sponsored": false
   }
 ];
