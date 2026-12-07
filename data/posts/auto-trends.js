@@ -1,181 +1,107 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-06T22:37:20.135Z
+ * Last synced: 2026-12-07T06:06:21.726Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "courtland-sutton-us-trend",
-    "category": "sports",
-    "focusKeyword": "courtland sutton",
+    "slug": "nvidia-stocks-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "nvidia stocks",
     "secondaryKeywords": [
-      "courtland sutton",
-      "courtland sutton news",
-      "courtland sutton today"
+      "nvidia stocks",
+      "nvidia stocks news",
+      "nvidia stocks today"
     ],
     "tags": [
-      "courtland sutton",
+      "nvidia stocks",
+      "us trends",
+      "tech-gaming",
+      "yahoo finance"
+    ],
+    "title": "nvidia stocks: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments. \"nvidia stocks\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nvidia stocks\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Yahoo Finance and national outlets.",
+      "Top reported coverage includes: \"Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments\" and \"Taiwan working with US to investigate transshipment of AI servers to China\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Yahoo Finance.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-07T05:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+    "sponsored": false
+  },
+  {
+    "slug": "dusty-may-us-trend",
+    "category": "sports",
+    "focusKeyword": "dusty may",
+    "secondaryKeywords": [
+      "dusty may",
+      "dusty may news",
+      "dusty may today"
+    ],
+    "tags": [
+      "dusty may",
       "us trends",
       "sports",
-      "denver sports 104.3 the fan"
+      "yahoo sports"
     ],
-    "title": "courtland sutton: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "NFL Draft mock projects Broncos to take QB in 2027 – Denver Sports. \"courtland sutton\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "dusty may: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "What We&apos;ve Learned About Dusty May&apos;s Coaching Style With the Dallas Mavericks. \"dusty may\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"courtland sutton\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Denver Sports 104.3 The Fan and national outlets.",
-      "Top reported coverage includes: \"NFL Draft mock projects Broncos to take QB in 2027 – Denver Sports\" and \"Broncos Predicted to Land 6-Foot-7 Matchup Nightmare for Bo Nix\".",
+      "\"dusty may\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"What We&apos;ve Learned About Dusty May&apos;s Coaching Style With the Dallas Mavericks\" and \"Former 11-Time NBA All-Star Praises Dusty May in First Year as Mavericks Coach\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Denver Sports 104.3 The Fan.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Sports.",
       "Category: sports."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:20:00.000Z",
+    "publishedAt": "2026-12-07T05:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://denversports.com/nfl/denver-broncos/nfl-draft-2027-mock-qb-bo-nix",
+    "sourceUrl": "https://sports.yahoo.com/nba/articles/weve-learned-dusty-mays-coaching-010119133.html",
     "sponsored": false
   },
   {
-    "slug": "china-us-trend",
+    "slug": "taylor-swift-toy-story-5-black-dress-us-trend",
     "category": "entertainment",
-    "focusKeyword": "china",
+    "focusKeyword": "taylor swift toy story 5 black dress",
     "secondaryKeywords": [
-      "china",
-      "china news",
-      "china today"
+      "taylor swift toy story 5 black dress",
+      "taylor swift toy story 5 black dress news",
+      "taylor swift toy story 5 black dress today"
     ],
     "tags": [
-      "china",
+      "taylor swift toy story 5 black dress",
       "us trends",
       "entertainment",
-      "cnn"
+      "people.com"
     ],
-    "title": "china: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Chinese space weapon intercepted a missile in test, US admiral says. \"china\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "taylor swift toy story 5 black dress: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance. \"taylor swift toy story 5 black dress\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"china\" surged across United States search engines today, reaching 500+ searches as readers followed updates from CNN and national outlets.",
-      "Top reported coverage includes: \"Chinese space weapon intercepted a missile in test, US admiral says\" and \"China Tested a Space-Based Weapon, U.S. Official Says\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: CNN.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test",
-    "sponsored": false
-  },
-  {
-    "slug": "mack-hollins-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "mack hollins",
-    "secondaryKeywords": [
-      "mack hollins",
-      "mack hollins news",
-      "mack hollins today"
-    ],
-    "tags": [
-      "mack hollins",
-      "us trends",
-      "entertainment",
-      "the boston globe"
-    ],
-    "title": "mack hollins: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Mack Hollins would be a big loss, and other snap count observations from Patriots-Chargers. \"mack hollins\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mack hollins\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Boston Globe and national outlets.",
-      "Top reported coverage includes: \"Mack Hollins would be a big loss, and other snap count observations from Patriots-Chargers\" and \"Patriots lose another veteran wide receiver in blowout win over Chargers\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: The Boston Globe.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bostonglobe.com/2026/12/01/sports/patriots-chargers-snap-counts/",
-    "sponsored": false
-  },
-  {
-    "slug": "is-there-a-tornado-near-me-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "is there a tornado near me",
-    "secondaryKeywords": [
-      "is there a tornado near me",
-      "is there a tornado near me news",
-      "is there a tornado near me today"
-    ],
-    "tags": [
-      "is there a tornado near me",
-      "us trends",
-      "weather-alerts",
-      "11alive.com"
-    ],
-    "title": "is there a tornado near me: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Tornado Warning issued for multiple north Georgia counties | LIVE UPDATES. \"is there a tornado near me\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"is there a tornado near me\" surged across United States search engines today, reaching 500+ searches as readers followed updates from 11Alive.com and national outlets.",
-      "Top reported coverage includes: \"Tornado Warning issued for multiple north Georgia counties | LIVE UPDATES\" and \"Tornado Watch issued across much of metro Atlanta\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: 11Alive.com.",
-      "Category: weather-alerts."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.11alive.com/article/weather/weather-impact/tornado-warning-issued-multiple-north-georgia-counties-live-updates/85-23018c6f-9897-4d3c-89a6-8f13afa832c7",
-    "sponsored": false
-  },
-  {
-    "slug": "jalen-carter-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "jalen carter",
-    "secondaryKeywords": [
-      "jalen carter",
-      "jalen carter news",
-      "jalen carter today"
-    ],
-    "tags": [
-      "jalen carter",
-      "us trends",
-      "entertainment",
-      "nbc sports"
-    ],
-    "title": "jalen carter: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Jalen Carter pick-six gives Eagles 28-14 lead in second quarter. \"jalen carter\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jalen carter\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from NBC Sports and national outlets.",
-      "Top reported coverage includes: \"Jalen Carter pick-six gives Eagles 28-14 lead in second quarter\".",
+      "\"taylor swift toy story 5 black dress\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from People.com and national outlets.",
+      "Top reported coverage includes: \"Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance\" and \"Taylor Swift stuns in sleek black dress at &apos;Toy Story 5&apos; Q&A – See photos\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: NBC Sports.",
+      "Primary coverage: People.com.",
       "Category: entertainment."
     ],
     "heatScore": 88,
@@ -183,36 +109,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:10:00.000Z",
+    "publishedAt": "2026-12-07T05:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-carter-pick-six-gives-eagles-28-14-lead-in-second-quarter",
+    "sourceUrl": "https://people.com/taylor-swift-wears-black-dress-at-toy-story-5-la-event-12348813",
     "sponsored": false
   },
   {
-    "slug": "the-motley-fool-us-trend",
+    "slug": "ion-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "the motley fool",
+    "focusKeyword": "ion",
     "secondaryKeywords": [
-      "the motley fool",
-      "the motley fool news",
-      "the motley fool today"
+      "ion",
+      "ion news",
+      "ion today"
     ],
     "tags": [
-      "the motley fool",
+      "ion",
       "us trends",
       "tech-gaming",
-      "the economist"
+      "bioengineer.org"
     ],
-    "title": "the motley fool: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Leopold Aschenbrenner’s letter is wacky—and important. \"the motley fool\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ion: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Crosslinking Ions and Simulated Saliva Shape In Vitro Alendronate Film Release. \"ion\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"the motley fool\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Economist and national outlets.",
-      "Top reported coverage includes: \"Leopold Aschenbrenner’s letter is wacky—and important\" and \"Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks\".",
+      "\"ion\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Bioengineer.org and national outlets.",
+      "Top reported coverage includes: \"Crosslinking Ions and Simulated Saliva Shape In Vitro Alendronate Film Release\" and \"Nature Nanotechnology Study Develops Dual-Cation Solvation Electrolytes for Low-Temperature Batteries\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: The Economist.",
+      "Primary coverage: Bioengineer.org.",
       "Category: tech-gaming."
     ],
     "heatScore": 86,
@@ -220,110 +146,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:10:00.000Z",
+    "publishedAt": "2026-12-07T05:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
+    "sourceUrl": "https://bioengineer.org/crosslinking-ions-and-simulated-saliva-shape-in-vitro-alendronate-film-release/",
     "sponsored": false
   },
   {
-    "slug": "gta-6-release-impact-on-steam-us-trend",
-    "category": "sports",
-    "focusKeyword": "gta 6 release impact on steam",
-    "secondaryKeywords": [
-      "gta 6 release impact on steam",
-      "gta 6 release impact on steam news",
-      "gta 6 release impact on steam today"
-    ],
-    "tags": [
-      "gta 6 release impact on steam",
-      "us trends",
-      "sports",
-      "80 level"
-    ],
-    "title": "gta 6 release impact on steam: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Steam&apos;s Discoverability Crisis: 80% of New Releases are Barely Played. \"gta 6 release impact on steam\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"gta 6 release impact on steam\" surged across United States search engines today, reaching 500+ searches as readers followed updates from 80 Level and national outlets.",
-      "Top reported coverage includes: \"Steam&apos;s Discoverability Crisis: 80% of New Releases are Barely Played\" and \"GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it&apos;s still on track for a record-breaking 2026\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: 80 Level.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players",
-    "sponsored": false
-  },
-  {
-    "slug": "jacob-rodriguez-us-trend",
-    "category": "sports",
-    "focusKeyword": "jacob rodriguez",
-    "secondaryKeywords": [
-      "jacob rodriguez",
-      "jacob rodriguez news",
-      "jacob rodriguez today"
-    ],
-    "tags": [
-      "jacob rodriguez",
-      "us trends",
-      "sports",
-      "phin phanatic"
-    ],
-    "title": "jacob rodriguez: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Jacob Rodriguez&apos;s emergence could complicate Jordyn Brooks&apos; future with Dolphins. \"jacob rodriguez\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jacob rodriguez\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Phin Phanatic and national outlets.",
-      "Top reported coverage includes: \"Jacob Rodriguez&apos;s emergence could complicate Jordyn Brooks&apos; future with Dolphins\" and \"Jacob Rodriguez reaches 100 tackles in historic rookie season\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Phin Phanatic.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://phinphanatic.com/jacob-rodriguez-s-emergence-could-complicate-jordyn-brooks-future-with-dolphins-01m91d0fr0wy",
-    "sponsored": false
-  },
-  {
-    "slug": "states-raising-minimum-wage-2027-us-trend",
+    "slug": "uv-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "states raising minimum wage 2027",
+    "focusKeyword": "uv",
     "secondaryKeywords": [
-      "states raising minimum wage 2027",
-      "states raising minimum wage 2027 news",
-      "states raising minimum wage 2027 today"
+      "uv",
+      "uv news",
+      "uv today"
     ],
     "tags": [
-      "states raising minimum wage 2027",
+      "uv",
       "us trends",
       "tech-gaming",
-      "al.com"
+      "cwibc.co.id"
     ],
-    "title": "states raising minimum wage 2027: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "6.6 million American workers getting a raise Jan. 1: Here are minimum wage changes. \"states raising minimum wage 2027\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "uv: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Researchers Advance UV Protection and Chip Based Light Technology. \"uv\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"states raising minimum wage 2027\" surged across United States search engines today, reaching 200+ searches as readers followed updates from AL.com and national outlets.",
-      "Top reported coverage includes: \"6.6 million American workers getting a raise Jan. 1: Here are minimum wage changes\" and \"16 states and dozens of communities will raise their minimum wage in 2027. See where.\".",
+      "\"uv\" surged across United States search engines today, reaching 200+ searches as readers followed updates from cwibc.co.id and national outlets.",
+      "Top reported coverage includes: \"Researchers Advance UV Protection and Chip Based Light Technology\" and \"Rainforest leaves may hold clues to better sun protection\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: AL.com.",
+      "Primary coverage: cwibc.co.id.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -331,46 +183,194 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:10:00.000Z",
+    "publishedAt": "2026-12-07T05:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.al.com/news/2026/12/66-million-american-workers-getting-a-raise-jan-1-here-are-minimum-wage-changes.html",
+    "sourceUrl": "https://cwibc.co.id/en/uv-protection-photonic-chip-advances",
     "sponsored": false
   },
   {
-    "slug": "eli-stowers-us-trend",
+    "slug": "cai-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "eli stowers",
+    "focusKeyword": "cai",
     "secondaryKeywords": [
-      "eli stowers",
-      "eli stowers news",
-      "eli stowers today"
+      "cai",
+      "cai news",
+      "cai today"
     ],
     "tags": [
-      "eli stowers",
+      "cai",
       "us trends",
       "tech-gaming",
-      "nj.com"
+      "the new york times"
     ],
-    "title": "eli stowers: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Eagles rookie gaining confidence, playing ‘more free’ after feeling like a ‘shell of [himself]’. \"eli stowers\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "cai: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Man Dies After Brooklyn Subway Attack: What We Know. \"cai\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"eli stowers\" surged across United States search engines today, reaching 200+ searches as readers followed updates from NJ.com and national outlets.",
-      "Top reported coverage includes: \"Eagles rookie gaining confidence, playing ‘more free’ after feeling like a ‘shell of [himself]’\".",
+      "\"cai\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"Man Dies After Brooklyn Subway Attack: What We Know\" and \"Mamdani says visas approved for son of chef killed in Brooklyn, families of building collapse\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-07T05:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
+    "sponsored": false
+  },
+  {
+    "slug": "scarlett-johansson-ray-gunn-netflix-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "scarlett johansson ray gunn netflix",
+    "secondaryKeywords": [
+      "scarlett johansson ray gunn netflix",
+      "scarlett johansson ray gunn netflix news",
+      "scarlett johansson ray gunn netflix today"
+    ],
+    "tags": [
+      "scarlett johansson ray gunn netflix",
+      "us trends",
+      "entertainment",
+      "wsj"
+    ],
+    "title": "scarlett johansson ray gunn netflix: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘Ray Gunn’ Review: Brad Bird’s Retrofuturist Film Noir. \"scarlett johansson ray gunn netflix\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"scarlett johansson ray gunn netflix\" surged across United States search engines today, reaching 200+ searches as readers followed updates from WSJ and national outlets.",
+      "Top reported coverage includes: \"‘Ray Gunn’ Review: Brad Bird’s Retrofuturist Film Noir\" and \"Watch ‘Ray Gunn’s First 7 Minutes & New Featurettes from Netflix\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: NJ.com.",
-      "Category: tech-gaming."
+      "Primary coverage: WSJ.",
+      "Category: entertainment."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-06T22:10:00.000Z",
+    "publishedAt": "2026-12-07T05:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nj.com/eagles/2026/12/eagles-rookie-feeling-confident-more-free-after-being-shell-of-himself-to-start-year.html",
+    "sourceUrl": "https://www.wsj.com/arts-culture/film/ray-gunn-review-brad-birds-retrofuturist-film-noir-c2af0c86",
+    "sponsored": false
+  },
+  {
+    "slug": "iger-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "iger",
+    "secondaryKeywords": [
+      "iger",
+      "iger news",
+      "iger today"
+    ],
+    "tags": [
+      "iger",
+      "us trends",
+      "retail-deals",
+      "the hollywood reporter"
+    ],
+    "title": "iger: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "How Bob Iger Pulled Off the Biggest Deal of His Career: “There Was Some Pretty Weird Sh*t Going on There”. \"iger\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"iger\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The Hollywood Reporter and national outlets.",
+      "Top reported coverage includes: \"How Bob Iger Pulled Off the Biggest Deal of His Career: “There Was Some Pretty Weird Sh*t Going on There”\" and \"Bob Iger’s Notes on Joss Whedon’s ‘Avengers’ Script Revealed: Fewer Jokes, More Flirting\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: The Hollywood Reporter.",
+      "Category: retail-deals."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.hollywoodreporter.com/business/business-news/bob-iger-rupert-murdoch-excerpt-house-of-mouse-1236769506/",
+    "sponsored": false
+  },
+  {
+    "slug": "galileo-broadway-review-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "galileo broadway review",
+    "secondaryKeywords": [
+      "galileo broadway review",
+      "galileo broadway review news",
+      "galileo broadway review today"
+    ],
+    "tags": [
+      "galileo broadway review",
+      "us trends",
+      "entertainment",
+      "the new york times"
+    ],
+    "title": "galileo broadway review: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?. \"galileo broadway review\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"galileo broadway review\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?\" and \"Review: Raúl Esparza Brings Sexy Back to Broadway in Galileo\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
+    "sponsored": false
+  },
+  {
+    "slug": "steven-spielberg-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "steven spielberg",
+    "secondaryKeywords": [
+      "steven spielberg",
+      "steven spielberg news",
+      "steven spielberg today"
+    ],
+    "tags": [
+      "steven spielberg",
+      "us trends",
+      "entertainment",
+      "collider"
+    ],
+    "title": "steven spielberg: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Steven Spielberg’s War Masterpiece Officially Finds a New Streaming Home 15 Years Later. \"steven spielberg\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"steven spielberg\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Collider and national outlets.",
+      "Top reported coverage includes: \"Steven Spielberg’s War Masterpiece Officially Finds a New Streaming Home 15 Years Later\" and \"Spielberg Brings War Horse to Peacock as Jaws UFO Debate Resurfaces\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Collider.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://collider.com/steven-spielberg-war-horse-movie-streaming-peacock-december-2026/",
     "sponsored": false
   }
 ];
