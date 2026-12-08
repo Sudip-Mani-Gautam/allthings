@@ -1,329 +1,366 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-07T21:23:22.804Z
+ * Last synced: 2026-12-08T09:45:04.363Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "reddit-age-verification-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "reddit age verification",
+    "slug": "jobs-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "jobs",
     "secondaryKeywords": [
-      "reddit age verification",
-      "reddit age verification news",
-      "reddit age verification today"
+      "jobs",
+      "jobs news",
+      "jobs today"
     ],
     "tags": [
-      "reddit age verification",
+      "jobs",
       "us trends",
-      "entertainment",
-      "reddit inc homepage"
+      "tech-gaming",
+      "cnbc"
     ],
-    "title": "reddit age verification: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Expanding Safeguards for Teens on Reddit. \"reddit age verification\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jobs: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "AI is changing the labor market — even if it’s not killing jobs. \"jobs\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"reddit age verification\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Reddit Inc Homepage and national outlets.",
-      "Top reported coverage includes: \"Expanding Safeguards for Teens on Reddit\" and \"Reddit is now using age prediction globally\".",
+      "\"jobs\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CNBC and national outlets.",
+      "Top reported coverage includes: \"AI is changing the labor market — even if it’s not killing jobs\" and \"Goldman Sachs is seeing the first signs of AI taking American jobs\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Reddit Inc Homepage.",
-      "Category: entertainment."
+      "Primary coverage: CNBC.",
+      "Category: tech-gaming."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:50:00.000Z",
+    "publishedAt": "2026-12-08T09:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+    "sourceUrl": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
     "sponsored": false
   },
   {
-    "slug": "payroll-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "payroll",
+    "slug": "weather-philadelphia-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "weather philadelphia",
     "secondaryKeywords": [
-      "payroll",
-      "payroll news",
-      "payroll today"
+      "weather philadelphia",
+      "weather philadelphia news",
+      "weather philadelphia today"
     ],
     "tags": [
-      "payroll",
+      "weather philadelphia",
       "us trends",
-      "entertainment",
-      "sports illustrated"
+      "tech-gaming",
+      "fox 29 philadelphia"
     ],
-    "title": "payroll: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Twins&apos; Salary Floor Debate Depends on Which Payroll Number You Use. \"payroll\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "weather philadelphia: Why It Is Trending in the US Today (20000+ Searches)",
+    "excerpt": "Strong winds, colder air to move in after Monday morning rain. \"weather philadelphia\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"payroll\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Sports Illustrated and national outlets.",
-      "Top reported coverage includes: \"Twins&apos; Salary Floor Debate Depends on Which Payroll Number You Use\" and \"US CONFERENCE BOARD EMPLOYMENT TRENDS INDEX JUMPS 0.9% IN NOV. FROM OCT., UP 3.9% FROM NOV. 2025; SUGGESTS BETTER OUTLOOK FOR PAYROLL GROWTH AHEAD\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Sports Illustrated.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.si.com/mlb/twins/onsi/twins-salary-floor-debate-depends-on-which-payroll-number-you-use",
-    "sponsored": false
-  },
-  {
-    "slug": "will-smith-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "will smith",
-    "secondaryKeywords": [
-      "will smith",
-      "will smith news",
-      "will smith today"
-    ],
-    "tags": [
-      "will smith",
-      "us trends",
-      "entertainment",
-      "people.com"
-    ],
-    "title": "will smith: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Will Smith Says He’s a ‘Proud Dad’ After Son Jaden Wins Fashion Award. \"will smith\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"will smith\" surged across United States search engines today, reaching 500+ searches as readers followed updates from People.com and national outlets.",
-      "Top reported coverage includes: \"Will Smith Says He’s a ‘Proud Dad’ After Son Jaden Wins Fashion Award\" and \"The Best Shoes on the 2026 FNAAs Red Carpet [PHOTOS]\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: People.com.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://people.com/will-smith-praises-son-jaden-after-receiving-fashion-award-12352018",
-    "sponsored": false
-  },
-  {
-    "slug": "farm-bill-snap-funding-delay-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "farm bill snap funding delay",
-    "secondaryKeywords": [
-      "farm bill snap funding delay",
-      "farm bill snap funding delay news",
-      "farm bill snap funding delay today"
-    ],
-    "tags": [
-      "farm bill snap funding delay",
-      "us trends",
-      "retail-deals",
-      "senate committee on agriculture, nutrition & forestry (.gov)"
-    ],
-    "title": "farm bill snap funding delay: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Senate and House Ag Committee Leaders Release Negotiated Farm Bill, Call on Congress to Act. \"farm bill snap funding delay\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"farm bill snap funding delay\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Senate Committee On Agriculture, Nutrition & Forestry (.gov) and national outlets.",
-      "Top reported coverage includes: \"Senate and House Ag Committee Leaders Release Negotiated Farm Bill, Call on Congress to Act\" and \"Farm bill deal would delay increased state cost-share for nutrition assistance\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Senate Committee On Agriculture, Nutrition & Forestry (.gov).",
-      "Category: retail-deals."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.agriculture.senate.gov/newsroom/rep/press/release/senate-and-house-ag-committee-leaders-release-negotiated-farm-bill-call-on-congress-to-act",
-    "sponsored": false
-  },
-  {
-    "slug": "prisoner-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "prisoner",
-    "secondaryKeywords": [
-      "prisoner",
-      "prisoner news",
-      "prisoner today"
-    ],
-    "tags": [
-      "prisoner",
-      "us trends",
-      "entertainment",
-      "asbury park press"
-    ],
-    "title": "prisoner: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "December 6, 1941; the day before infamy: From Asbury Park Press archives. \"prisoner\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"prisoner\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Asbury Park Press and national outlets.",
-      "Top reported coverage includes: \"December 6, 1941; the day before infamy: From Asbury Park Press archives\" and \"Today in History: Notre Dame Cathedral reopened\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Asbury Park Press.",
-      "Category: entertainment."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.app.com/story/news/history/erik-larsen/2026/12/06/asbury-park-press-nj-archives-for-december-6/92700734007/",
-    "sponsored": false
-  },
-  {
-    "slug": "c-n-n-news-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "c n n news",
-    "secondaryKeywords": [
-      "c n n news",
-      "c n n news news",
-      "c n n news today"
-    ],
-    "tags": [
-      "c n n news",
-      "us trends",
-      "entertainment",
-      "nasa science (.gov)"
-    ],
-    "title": "c n n news: Why It Is Trending in the US Today (20000+ Searches)",
-    "excerpt": "Roman&apos;s First Images. \"c n n news\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"c n n news\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from NASA Science (.gov) and national outlets.",
-      "Top reported coverage includes: \"Roman&apos;s First Images\" and \"NASA releases Roman telescope’s first images of the ‘invisible universe’\".",
+      "\"weather philadelphia\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from FOX 29 Philadelphia and national outlets.",
+      "Top reported coverage includes: \"Strong winds, colder air to move in after Monday morning rain\" and \"Heavy rain in Philadelphia region Sunday night into Monday, wind advisory issued. Here&apos;s the weather forecast.\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 20000+ US searches.",
-      "Primary coverage: NASA Science (.gov).",
-      "Category: entertainment."
+      "Primary coverage: FOX 29 Philadelphia.",
+      "Category: tech-gaming."
     ],
     "heatScore": 91,
     "searchVolume": "20000+ Searches",
     "searchNumeric": 20000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:20:00.000Z",
+    "publishedAt": "2026-12-08T09:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+    "sourceUrl": "https://www.fox29.com/news/strong-winds-colder-air-move-after-monday-morning-rain",
     "sponsored": false
   },
   {
-    "slug": "andy-garcia-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "andy garcia",
-    "secondaryKeywords": [
-      "andy garcia",
-      "andy garcia news",
-      "andy garcia today"
-    ],
-    "tags": [
-      "andy garcia",
-      "us trends",
-      "entertainment",
-      "the new york times"
-    ],
-    "title": "andy garcia: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social. \"andy garcia\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"andy garcia\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"Trump Posts Renderings of a Transformed Kennedy Center to Truth Social\" and \"Trump will attend Kennedy Center Honors, White House confirms\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: The New York Times.",
-      "Category: entertainment."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-    "sponsored": false
-  },
-  {
-    "slug": "austin-mack-us-trend",
-    "category": "sports",
-    "focusKeyword": "austin mack",
-    "secondaryKeywords": [
-      "austin mack",
-      "austin mack news",
-      "austin mack today"
-    ],
-    "tags": [
-      "austin mack",
-      "us trends",
-      "sports",
-      "247sports"
-    ],
-    "title": "austin mack: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Alabama quarterback Austin Mack to enter transfer portal. \"austin mack\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"austin mack\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from 247Sports and national outlets.",
-      "Top reported coverage includes: \"Alabama quarterback Austin Mack to enter transfer portal\" and \"Alabama QB entering transfer portal, per ESPN\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: 247Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://247sports.com/college/alabama/article/alabama-quarterback-austin-mack-enter-transfer-portal-294068347/",
-    "sponsored": false
-  },
-  {
-    "slug": "dow-chemical-us-trend",
+    "slug": "iren-stock-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "dow chemical",
+    "focusKeyword": "iren stock",
     "secondaryKeywords": [
-      "dow chemical",
-      "dow chemical news",
-      "dow chemical today"
+      "iren stock",
+      "iren stock news",
+      "iren stock today"
     ],
     "tags": [
-      "dow chemical",
+      "iren stock",
       "us trends",
       "tech-gaming",
-      "mother jones"
+      "tipranks"
     ],
-    "title": "dow chemical: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "\"This is huge\": Dow released 40 tons of a nasty toxin into the air and Mississippi River in 2024. \"dow chemical\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "iren stock: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "IREN Stock Sinks, but Still Offers 281% Upside — Here’s Why. \"iren stock\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"dow chemical\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Mother Jones and national outlets.",
-      "Top reported coverage includes: \"\"This is huge\": Dow released 40 tons of a nasty toxin into the air and Mississippi River in 2024\" and \"Dow dumped record amount of toxic chemical into Mississippi River: Report\".",
+      "\"iren stock\" surged across United States search engines today, reaching 100+ searches as readers followed updates from TipRanks and national outlets.",
+      "Top reported coverage includes: \"IREN Stock Sinks, but Still Offers 281% Upside — Here’s Why\" and \"Why Is IREN Stock Sinking Monday?\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: TipRanks.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T09:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.tipranks.com/news/iren-stock-sinks-but-still-offers-281-upside-heres-why",
+    "sponsored": false
+  },
+  {
+    "slug": "sc-lottery-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "sc lottery",
+    "secondaryKeywords": [
+      "sc lottery",
+      "sc lottery news",
+      "sc lottery today"
+    ],
+    "tags": [
+      "sc lottery",
+      "us trends",
+      "tech-gaming",
+      "wric abc 8news"
+    ],
+    "title": "sc lottery: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "VCPG warns of risks in gifting lottery tickets to children. \"sc lottery\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"sc lottery\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WRIC ABC 8News and national outlets.",
+      "Top reported coverage includes: \"VCPG warns of risks in gifting lottery tickets to children\" and \"No, No, No Gifting Lottery Tickets to Minors This Season Children Should Not Play Scratch-Offs\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: WRIC ABC 8News.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T09:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.wric.com/news/virginia-news/vcpg-warns-of-risks-in-gifting-lottery-tickets-to-children/",
+    "sponsored": false
+  },
+  {
+    "slug": "schd-us-trend",
+    "category": "sports",
+    "focusKeyword": "schd",
+    "secondaryKeywords": [
+      "schd",
+      "schd news",
+      "schd today"
+    ],
+    "tags": [
+      "schd",
+      "us trends",
+      "sports",
+      "yahoo finance"
+    ],
+    "title": "schd: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "SCHD Yields 2.95%, but Its Payout Grew Just 2% Over the Past Year. \"schd\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"schd\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Finance and national outlets.",
+      "Top reported coverage includes: \"SCHD Yields 2.95%, but Its Payout Grew Just 2% Over the Past Year\" and \"The 1 Dividend ETF I&apos;m Buying in 2027 and Holding for Decades\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Yahoo Finance.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T09:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/schd-yields-2-95-payout-202002816.html",
+    "sponsored": false
+  },
+  {
+    "slug": "caitlin-clark-indiana-fever-contract-us-trend",
+    "category": "sports",
+    "focusKeyword": "caitlin clark indiana fever contract",
+    "secondaryKeywords": [
+      "caitlin clark indiana fever contract",
+      "caitlin clark indiana fever contract news",
+      "caitlin clark indiana fever contract today"
+    ],
+    "tags": [
+      "caitlin clark indiana fever contract",
+      "us trends",
+      "sports",
+      "aol.com"
+    ],
+    "title": "caitlin clark indiana fever contract: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "‘A Better Way to Build Around Caitlin (Clark)’ — WNBA Commentator Lays Out Blueprint for Fever To Strengthen Roster Around Star Guard. \"caitlin clark indiana fever contract\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"caitlin clark indiana fever contract\" surged across United States search engines today, reaching 100+ searches as readers followed updates from AOL.com and national outlets.",
+      "Top reported coverage includes: \"‘A Better Way to Build Around Caitlin (Clark)’ — WNBA Commentator Lays Out Blueprint for Fever To Strengthen Roster Around Star Guard\" and \"YES,I&apos;M MOVING TO EUROPE! Caitlin Clark Confirms She Is OUT Of The WNBA Today TO Europe!\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: AOL.com.",
+      "Category: sports."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.aol.com/articles/better-way-build-around-caitlin-185020000.html",
+    "sponsored": false
+  },
+  {
+    "slug": "aaron-taylor-johnson-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "aaron taylor johnson",
+    "secondaryKeywords": [
+      "aaron taylor johnson",
+      "aaron taylor johnson news",
+      "aaron taylor johnson today"
+    ],
+    "tags": [
+      "aaron taylor johnson",
+      "us trends",
+      "entertainment",
+      "deadline"
+    ],
+    "title": "aaron taylor johnson: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "&apos;Love Story&apos;s Sarah Pidgeon On &apos;Enigma Variations&apos;. \"aaron taylor johnson\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"aaron taylor johnson\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Deadline and national outlets.",
+      "Top reported coverage includes: \"&apos;Love Story&apos;s Sarah Pidgeon On &apos;Enigma Variations&apos;\" and \"Love Story’s Sarah Pidgeon Reacts to Co-Star’s Golden Globes Snub\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Deadline.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://deadline.com/2026/12/love-story-sarah-pidgeon-enigma-variations-1237242855/",
+    "sponsored": false
+  },
+  {
+    "slug": "james-taylor-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "james taylor",
+    "secondaryKeywords": [
+      "james taylor",
+      "james taylor news",
+      "james taylor today"
+    ],
+    "tags": [
+      "james taylor",
+      "us trends",
+      "entertainment",
+      "berkshire eagle"
+    ],
+    "title": "james taylor: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Structure fire leaves home on James Taylor&apos;s property a &apos;total loss&apos;. \"james taylor\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"james taylor\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Berkshire Eagle and national outlets.",
+      "Top reported coverage includes: \"Structure fire leaves home on James Taylor&apos;s property a &apos;total loss&apos;\" and \"Legendary singer James Taylor&apos;s Massachusetts estate ravaged by massive fire\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Berkshire Eagle.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.berkshireeagle.com/breaking/structure-fire-leaves-home-on-james-taylors-berkshire-property-a-total-loss/5693421",
+    "sponsored": false
+  },
+  {
+    "slug": "amc-stock-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "amc stock",
+    "secondaryKeywords": [
+      "amc stock",
+      "amc stock news",
+      "amc stock today"
+    ],
+    "tags": [
+      "amc stock",
+      "us trends",
+      "tech-gaming",
+      "the cryptonomist"
+    ],
+    "title": "amc stock: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "AMC Entertainment stock Analysis at $3.28, down 0.3%. \"amc stock\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"amc stock\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Cryptonomist and national outlets.",
+      "Top reported coverage includes: \"AMC Entertainment stock Analysis at $3.28, down 0.3%\" and \"Inside AMC Entertainment’s (NYSE:AMC) Friday Climb While Big Tech Buckled\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The Cryptonomist.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://en.cryptonomist.ch/2026/12/07/amc-entertainment-stock-analysis-above-3-21-pivot/",
+    "sponsored": false
+  },
+  {
+    "slug": "radio-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "radio",
+    "secondaryKeywords": [
+      "radio",
+      "radio news",
+      "radio today"
+    ],
+    "tags": [
+      "radio",
+      "us trends",
+      "tech-gaming",
+      "the guardian"
+    ],
+    "title": "radio: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Royal radio: Meghan’s Perfect Christmas Playlist warmed the airwaves with (mostly) good tunes. \"radio\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"radio\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The Guardian and national outlets.",
+      "Top reported coverage includes: \"Royal radio: Meghan’s Perfect Christmas Playlist warmed the airwaves with (mostly) good tunes\" and \"Meghan Markle Sees Radio Show Gig as an ‘Achievement,’ Expert Says\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: Mother Jones.",
+      "Primary coverage: The Guardian.",
       "Category: tech-gaming."
     ],
     "heatScore": 87,
@@ -331,46 +368,9 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:20:00.000Z",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.motherjones.com/environment/2026/12/dow-dumped-40-tons-carcinogen-cancer-causing-chemical-air-mississippi-river/",
-    "sponsored": false
-  },
-  {
-    "slug": "federal-government-shutdown-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "federal government shutdown",
-    "secondaryKeywords": [
-      "federal government shutdown",
-      "federal government shutdown news",
-      "federal government shutdown today"
-    ],
-    "tags": [
-      "federal government shutdown",
-      "us trends",
-      "retail-deals",
-      "politico"
-    ],
-    "title": "federal government shutdown: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "House GOP leaders prepare to advance bare-bones funding bill. \"federal government shutdown\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"federal government shutdown\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Politico and national outlets.",
-      "Top reported coverage includes: \"House GOP leaders prepare to advance bare-bones funding bill\" and \"Congress is running out of time for a deal to avoid a government shutdown\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Politico.",
-      "Category: retail-deals."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-07T20:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.politico.com/live-updates/2026/12/07/congress/house-gop-cr-plan-01195859",
+    "sourceUrl": "https://www.theguardian.com/tv-and-radio/2026/dec/07/royal-radio-meghans-perfect-christmas-playlist-warmed-the-airwaves-with-mostly-good-tunes",
     "sponsored": false
   }
 ];
