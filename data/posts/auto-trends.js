@@ -1,329 +1,292 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-08T09:45:04.363Z
+ * Last synced: 2026-12-08T23:04:21.393Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "jobs-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "jobs",
+    "slug": "cloudflare-stock-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "cloudflare stock",
     "secondaryKeywords": [
-      "jobs",
-      "jobs news",
-      "jobs today"
+      "cloudflare stock",
+      "cloudflare stock news",
+      "cloudflare stock today"
     ],
     "tags": [
-      "jobs",
+      "cloudflare stock",
       "us trends",
-      "tech-gaming",
-      "cnbc"
+      "retail-deals",
+      "tikr.com"
     ],
-    "title": "jobs: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "AI is changing the labor market — even if it’s not killing jobs. \"jobs\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "cloudflare stock: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Cloudflare Slips 6% From a Record High as Its Gross Margin Falls to 72.4%. \"cloudflare stock\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"jobs\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CNBC and national outlets.",
-      "Top reported coverage includes: \"AI is changing the labor market — even if it’s not killing jobs\" and \"Goldman Sachs is seeing the first signs of AI taking American jobs\".",
+      "\"cloudflare stock\" surged across United States search engines today, reaching 200+ searches as readers followed updates from TIKR.com and national outlets.",
+      "Top reported coverage includes: \"Cloudflare Slips 6% From a Record High as Its Gross Margin Falls to 72.4%\" and \"Cloudflare&apos;s backlog trails its sales, at 50x\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: CNBC.",
-      "Category: tech-gaming."
+      "Primary coverage: TIKR.com.",
+      "Category: retail-deals."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:20:00.000Z",
+    "publishedAt": "2026-12-08T22:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+    "sourceUrl": "https://www.tikr.com/blog/cloudflare-slips-6-from-a-record-high-as-its-gross-margin-falls-to-72-4",
     "sponsored": false
   },
   {
-    "slug": "weather-philadelphia-us-trend",
+    "slug": "tax-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "weather philadelphia",
+    "focusKeyword": "tax",
     "secondaryKeywords": [
-      "weather philadelphia",
-      "weather philadelphia news",
-      "weather philadelphia today"
+      "tax",
+      "tax news",
+      "tax today"
     ],
     "tags": [
-      "weather philadelphia",
+      "tax",
       "us trends",
       "tech-gaming",
-      "fox 29 philadelphia"
-    ],
-    "title": "weather philadelphia: Why It Is Trending in the US Today (20000+ Searches)",
-    "excerpt": "Strong winds, colder air to move in after Monday morning rain. \"weather philadelphia\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"weather philadelphia\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from FOX 29 Philadelphia and national outlets.",
-      "Top reported coverage includes: \"Strong winds, colder air to move in after Monday morning rain\" and \"Heavy rain in Philadelphia region Sunday night into Monday, wind advisory issued. Here&apos;s the weather forecast.\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 20000+ US searches.",
-      "Primary coverage: FOX 29 Philadelphia.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 91,
-    "searchVolume": "20000+ Searches",
-    "searchNumeric": 20000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.fox29.com/news/strong-winds-colder-air-move-after-monday-morning-rain",
-    "sponsored": false
-  },
-  {
-    "slug": "iren-stock-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "iren stock",
-    "secondaryKeywords": [
-      "iren stock",
-      "iren stock news",
-      "iren stock today"
-    ],
-    "tags": [
-      "iren stock",
-      "us trends",
-      "tech-gaming",
-      "tipranks"
-    ],
-    "title": "iren stock: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "IREN Stock Sinks, but Still Offers 281% Upside — Here’s Why. \"iren stock\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"iren stock\" surged across United States search engines today, reaching 100+ searches as readers followed updates from TipRanks and national outlets.",
-      "Top reported coverage includes: \"IREN Stock Sinks, but Still Offers 281% Upside — Here’s Why\" and \"Why Is IREN Stock Sinking Monday?\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: TipRanks.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.tipranks.com/news/iren-stock-sinks-but-still-offers-281-upside-heres-why",
-    "sponsored": false
-  },
-  {
-    "slug": "sc-lottery-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "sc lottery",
-    "secondaryKeywords": [
-      "sc lottery",
-      "sc lottery news",
-      "sc lottery today"
-    ],
-    "tags": [
-      "sc lottery",
-      "us trends",
-      "tech-gaming",
-      "wric abc 8news"
-    ],
-    "title": "sc lottery: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "VCPG warns of risks in gifting lottery tickets to children. \"sc lottery\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"sc lottery\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WRIC ABC 8News and national outlets.",
-      "Top reported coverage includes: \"VCPG warns of risks in gifting lottery tickets to children\" and \"No, No, No Gifting Lottery Tickets to Minors This Season Children Should Not Play Scratch-Offs\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: WRIC ABC 8News.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.wric.com/news/virginia-news/vcpg-warns-of-risks-in-gifting-lottery-tickets-to-children/",
-    "sponsored": false
-  },
-  {
-    "slug": "schd-us-trend",
-    "category": "sports",
-    "focusKeyword": "schd",
-    "secondaryKeywords": [
-      "schd",
-      "schd news",
-      "schd today"
-    ],
-    "tags": [
-      "schd",
-      "us trends",
-      "sports",
       "yahoo finance"
     ],
-    "title": "schd: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "SCHD Yields 2.95%, but Its Payout Grew Just 2% Over the Past Year. \"schd\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "tax: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich. \"tax\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"schd\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Finance and national outlets.",
-      "Top reported coverage includes: \"SCHD Yields 2.95%, but Its Payout Grew Just 2% Over the Past Year\" and \"The 1 Dividend ETF I&apos;m Buying in 2027 and Holding for Decades\".",
+      "\"tax\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo Finance and national outlets.",
+      "Top reported coverage includes: \"Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich\" and \"Hochul wants to raise taxes. Mamdani’s allies say she isn’t going far enough.\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Yahoo Finance.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T22:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/mamdani-seeks-8-billion-tax-090000871.html",
+    "sponsored": false
+  },
+  {
+    "slug": "star-wars-starfighter-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "star wars: starfighter",
+    "secondaryKeywords": [
+      "star wars: starfighter",
+      "star wars: starfighter news",
+      "star wars: starfighter today"
+    ],
+    "tags": [
+      "star wars: starfighter",
+      "us trends",
+      "entertainment",
+      "deadline"
+    ],
+    "title": "star wars: starfighter: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "&apos;Star Wars&apos; To Scorsese: Cannes Film Festival Speculation List. \"star wars: starfighter\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"star wars: starfighter\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Deadline and national outlets.",
+      "Top reported coverage includes: \"&apos;Star Wars&apos; To Scorsese: Cannes Film Festival Speculation List\" and \"Cannes 2027: ‘Star Wars’ & ‘Ocean’s’ Prequel Unlikely To Attend; New Films From Ruben Östlund & Bong Joon Ho In The Mix [Report]\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo Finance.",
-      "Category: sports."
+      "Primary coverage: Deadline.",
+      "Category: entertainment."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:10:00.000Z",
+    "publishedAt": "2026-12-08T22:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/schd-yields-2-95-payout-202002816.html",
+    "sourceUrl": "https://deadline.com/2026/12/star-wars-scorsese-cannes-film-festival-speculation-1237235677/",
     "sponsored": false
   },
   {
-    "slug": "caitlin-clark-indiana-fever-contract-us-trend",
+    "slug": "houston-basketball-us-trend",
     "category": "sports",
-    "focusKeyword": "caitlin clark indiana fever contract",
+    "focusKeyword": "houston basketball",
     "secondaryKeywords": [
-      "caitlin clark indiana fever contract",
-      "caitlin clark indiana fever contract news",
-      "caitlin clark indiana fever contract today"
+      "houston basketball",
+      "houston basketball news",
+      "houston basketball today"
     ],
     "tags": [
-      "caitlin clark indiana fever contract",
+      "houston basketball",
       "us trends",
       "sports",
-      "aol.com"
+      "espn"
     ],
-    "title": "caitlin clark indiana fever contract: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "‘A Better Way to Build Around Caitlin (Clark)’ — WNBA Commentator Lays Out Blueprint for Fever To Strengthen Roster Around Star Guard. \"caitlin clark indiana fever contract\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "houston basketball: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke. \"houston basketball\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"caitlin clark indiana fever contract\" surged across United States search engines today, reaching 100+ searches as readers followed updates from AOL.com and national outlets.",
-      "Top reported coverage includes: \"‘A Better Way to Build Around Caitlin (Clark)’ — WNBA Commentator Lays Out Blueprint for Fever To Strengthen Roster Around Star Guard\" and \"YES,I&apos;M MOVING TO EUROPE! Caitlin Clark Confirms She Is OUT Of The WNBA Today TO Europe!\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: AOL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.aol.com/articles/better-way-build-around-caitlin-185020000.html",
-    "sponsored": false
-  },
-  {
-    "slug": "aaron-taylor-johnson-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "aaron taylor johnson",
-    "secondaryKeywords": [
-      "aaron taylor johnson",
-      "aaron taylor johnson news",
-      "aaron taylor johnson today"
-    ],
-    "tags": [
-      "aaron taylor johnson",
-      "us trends",
-      "entertainment",
-      "deadline"
-    ],
-    "title": "aaron taylor johnson: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "&apos;Love Story&apos;s Sarah Pidgeon On &apos;Enigma Variations&apos;. \"aaron taylor johnson\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"aaron taylor johnson\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Deadline and national outlets.",
-      "Top reported coverage includes: \"&apos;Love Story&apos;s Sarah Pidgeon On &apos;Enigma Variations&apos;\" and \"Love Story’s Sarah Pidgeon Reacts to Co-Star’s Golden Globes Snub\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Deadline.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://deadline.com/2026/12/love-story-sarah-pidgeon-enigma-variations-1237242855/",
-    "sponsored": false
-  },
-  {
-    "slug": "james-taylor-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "james taylor",
-    "secondaryKeywords": [
-      "james taylor",
-      "james taylor news",
-      "james taylor today"
-    ],
-    "tags": [
-      "james taylor",
-      "us trends",
-      "entertainment",
-      "berkshire eagle"
-    ],
-    "title": "james taylor: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Structure fire leaves home on James Taylor&apos;s property a &apos;total loss&apos;. \"james taylor\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"james taylor\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Berkshire Eagle and national outlets.",
-      "Top reported coverage includes: \"Structure fire leaves home on James Taylor&apos;s property a &apos;total loss&apos;\" and \"Legendary singer James Taylor&apos;s Massachusetts estate ravaged by massive fire\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Berkshire Eagle.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.berkshireeagle.com/breaking/structure-fire-leaves-home-on-james-taylors-berkshire-property-a-total-loss/5693421",
-    "sponsored": false
-  },
-  {
-    "slug": "amc-stock-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "amc stock",
-    "secondaryKeywords": [
-      "amc stock",
-      "amc stock news",
-      "amc stock today"
-    ],
-    "tags": [
-      "amc stock",
-      "us trends",
-      "tech-gaming",
-      "the cryptonomist"
-    ],
-    "title": "amc stock: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "AMC Entertainment stock Analysis at $3.28, down 0.3%. \"amc stock\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"amc stock\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Cryptonomist and national outlets.",
-      "Top reported coverage includes: \"AMC Entertainment stock Analysis at $3.28, down 0.3%\" and \"Inside AMC Entertainment’s (NYSE:AMC) Friday Climb While Big Tech Buckled\".",
+      "\"houston basketball\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke\" and \"‘Jimmy V Classic,&apos; Louisville-Kentucky and marquee ranked matchups headline ESPN men’s college basketball programming, Dec. 8-13\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: The Cryptonomist.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T22:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
+    "sponsored": false
+  },
+  {
+    "slug": "universitario-alianza-lima-us-trend",
+    "category": "sports",
+    "focusKeyword": "universitario - alianza lima",
+    "secondaryKeywords": [
+      "universitario - alianza lima",
+      "universitario - alianza lima news",
+      "universitario - alianza lima today"
+    ],
+    "tags": [
+      "universitario - alianza lima",
+      "us trends",
+      "sports",
+      "espn deportes"
+    ],
+    "title": "universitario - alianza lima: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Universitario vs. Alianza Lima: ¿Quién tiene más presión en la final de la Liga1 2026?. \"universitario - alianza lima\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"universitario - alianza lima\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN Deportes and national outlets.",
+      "Top reported coverage includes: \"Universitario vs. Alianza Lima: ¿Quién tiene más presión en la final de la Liga1 2026?\" and \"Sin bajas: Alianza Lima presentó su lista de convocados de cara a la final ida en el Monumental\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: ESPN Deportes.",
+      "Category: sports."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T22:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://espndeportes.espn.com/futbol/peru/nota/_/id/17614353/alianza-lima-universitario-final-liga1-de-peru-quien-tiene-mas-presion",
+    "sponsored": false
+  },
+  {
+    "slug": "wwe-star-bronson-reed-passes-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "wwe star bronson reed passes",
+    "secondaryKeywords": [
+      "wwe star bronson reed passes",
+      "wwe star bronson reed passes news",
+      "wwe star bronson reed passes today"
+    ],
+    "tags": [
+      "wwe star bronson reed passes",
+      "us trends",
+      "entertainment",
+      "page six"
+    ],
+    "title": "wwe star bronson reed passes: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "WWE star Bronson Reed’s cause of death at 38 revealed after suffering brutal injuries in overseas wrestling event. \"wwe star bronson reed passes\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"wwe star bronson reed passes\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Page Six and national outlets.",
+      "Top reported coverage includes: \"WWE star Bronson Reed’s cause of death at 38 revealed after suffering brutal injuries in overseas wrestling event\" and \"WWE star dead at 38; Cause of death revealed\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Page Six.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T22:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://pagesix.com/2026/12/08/celebrity-news/wwe-star-bronson-reeds-cause-of-death-at-38-revealed-after-suffering-brutal-injuries-in-overseas-wrestling-event/",
+    "sponsored": false
+  },
+  {
+    "slug": "tony-stewart-racing-jegs-partnership-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "tony stewart racing jegs partnership",
+    "secondaryKeywords": [
+      "tony stewart racing jegs partnership",
+      "tony stewart racing jegs partnership news",
+      "tony stewart racing jegs partnership today"
+    ],
+    "tags": [
+      "tony stewart racing jegs partnership",
+      "us trends",
+      "tech-gaming",
+      "nhra"
+    ],
+    "title": "tony stewart racing jegs partnership: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Tony Stewart Racing Nitro announces strategic partnership with JEGS. \"tony stewart racing jegs partnership\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"tony stewart racing jegs partnership\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NHRA and national outlets.",
+      "Top reported coverage includes: \"Tony Stewart Racing Nitro announces strategic partnership with JEGS\" and \"JHG EXTENDS PARTNERSHIP WITH ELITE MOTORSPORTS, ADDS ADAIR FAMILY WINES TO TEAM ROSTER\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: NHRA.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T22:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nhra.com/news/2026/tony-stewart-racing-nitro-announces-strategic-partnership-jegs-performance",
+    "sponsored": false
+  },
+  {
+    "slug": "kenny-dillingham-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "kenny dillingham",
+    "secondaryKeywords": [
+      "kenny dillingham",
+      "kenny dillingham news",
+      "kenny dillingham today"
+    ],
+    "tags": [
+      "kenny dillingham",
+      "us trends",
+      "tech-gaming",
+      "yahoo sports"
+    ],
+    "title": "kenny dillingham: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Dark-Horse Candidate Emerges for Michigan Job Amid Kalen DeBoer Uncertainty. \"kenny dillingham\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"kenny dillingham\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Dark-Horse Candidate Emerges for Michigan Job Amid Kalen DeBoer Uncertainty\" and \"Kenny Dillingham Michigan speculation resurfaces amid candidates report\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Sports.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -331,46 +294,83 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "publishedAt": "2026-12-08T22:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://en.cryptonomist.ch/2026/12/07/amc-entertainment-stock-analysis-above-3-21-pivot/",
+    "sourceUrl": "https://sports.yahoo.com/college-football/articles/dark-horse-candidate-emerges-michigan-015745782.html",
     "sponsored": false
   },
   {
-    "slug": "radio-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "radio",
+    "slug": "spurs-vs-grizzlies-us-trend",
+    "category": "sports",
+    "focusKeyword": "spurs vs grizzlies",
     "secondaryKeywords": [
-      "radio",
-      "radio news",
-      "radio today"
+      "spurs vs grizzlies",
+      "spurs vs grizzlies news",
+      "spurs vs grizzlies today"
     ],
     "tags": [
-      "radio",
+      "spurs vs grizzlies",
       "us trends",
-      "tech-gaming",
-      "the guardian"
+      "sports",
+      "nba.com"
     ],
-    "title": "radio: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Royal radio: Meghan’s Perfect Christmas Playlist warmed the airwaves with (mostly) good tunes. \"radio\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "spurs vs grizzlies: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Game Summary. \"spurs vs grizzlies\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"radio\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The Guardian and national outlets.",
-      "Top reported coverage includes: \"Royal radio: Meghan’s Perfect Christmas Playlist warmed the airwaves with (mostly) good tunes\" and \"Meghan Markle Sees Radio Show Gig as an ‘Achievement,’ Expert Says\".",
+      "\"spurs vs grizzlies\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NBA.com and national outlets.",
+      "Top reported coverage includes: \"San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Game Summary\" and \"Fanatics Sportsbook promo code CBSFAN26: Get up to $1,000 FanCash for Celtics-Hawks, Duke-Georgia on Tuesday\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: The Guardian.",
-      "Category: tech-gaming."
+      "Primary coverage: NBA.com.",
+      "Category: sports."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "publishedAt": "2026-12-08T22:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.theguardian.com/tv-and-radio/2026/dec/07/royal-radio-meghans-perfect-christmas-playlist-warmed-the-airwaves-with-mostly-good-tunes",
+    "sourceUrl": "https://www.nba.com/game/sas-vs-mem-0022601230",
+    "sponsored": false
+  },
+  {
+    "slug": "como-1907-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "como 1907",
+    "secondaryKeywords": [
+      "como 1907",
+      "como 1907 news",
+      "como 1907 today"
+    ],
+    "tags": [
+      "como 1907",
+      "us trends",
+      "entertainment",
+      "espn deportes"
+    ],
+    "title": "como 1907: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Cesc Fàbregas elogia a Pellegrini: \"Es espectacular todo lo que ha conseguido\". \"como 1907\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"como 1907\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN Deportes and national outlets.",
+      "Top reported coverage includes: \"Cesc Fàbregas elogia a Pellegrini: \"Es espectacular todo lo que ha conseguido\"\" and \"Pellegrini se pronuncia sobre el futuro de Abde: “La cláusula es la única solución”\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: ESPN Deportes.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-08T22:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17617554/cesc-fabregas-elogios-pellegrini-betis-vs-como-champions",
     "sponsored": false
   }
 ];
