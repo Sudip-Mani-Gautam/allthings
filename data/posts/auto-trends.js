@@ -1,28 +1,65 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-10T02:22:17.183Z
+ * Last synced: 2026-12-10T19:13:24.243Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "lance-taylor-us-trend",
+    "slug": "ufc-fight-rigging-indictment-us-trend",
     "category": "sports",
-    "focusKeyword": "lance taylor",
+    "focusKeyword": "ufc fight rigging indictment",
     "secondaryKeywords": [
-      "lance taylor",
-      "lance taylor news",
-      "lance taylor today"
+      "ufc fight rigging indictment",
+      "ufc fight rigging indictment news",
+      "ufc fight rigging indictment today"
     ],
     "tags": [
-      "lance taylor",
+      "ufc fight rigging indictment",
       "us trends",
       "sports",
       "espn"
     ],
-    "title": "lance taylor: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Terps to hire Scot Loeffler as new OC, sources say. \"lance taylor\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ufc fight rigging indictment: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Ex-UFC fighters, trainer indicted, accused of rigging fights. \"ufc fight rigging indictment\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"lance taylor\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Terps to hire Scot Loeffler as new OC, sources say\" and \"Former Auburn offensive coordinator reportedly secures Big Ten job\".",
+      "\"ufc fight rigging indictment\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Ex-UFC fighters, trainer indicted, accused of rigging fights\" and \"Former UFC fighters and coach charged in fight fixing case\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
+    "sponsored": false
+  },
+  {
+    "slug": "chris-henry-jr-ohio-state-us-trend",
+    "category": "sports",
+    "focusKeyword": "chris henry jr ohio state",
+    "secondaryKeywords": [
+      "chris henry jr ohio state",
+      "chris henry jr ohio state news",
+      "chris henry jr ohio state today"
+    ],
+    "tags": [
+      "chris henry jr ohio state",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "chris henry jr ohio state: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Ohio State QB Tavien St. Clair plans to enter transfer portal. \"chris henry jr ohio state\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"chris henry jr ohio state\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Ohio State QB Tavien St. Clair plans to enter transfer portal\" and \"James Madison Has Link to 5-Star QB in Transfer Portal\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
@@ -35,36 +72,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T02:00:00.000Z",
+    "publishedAt": "2026-12-10T18:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50723608/terps-hire-scot-loeffler-new-oc-sources-say",
+    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
     "sponsored": false
   },
   {
-    "slug": "principal-outage-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "principal outage",
+    "slug": "smu-volleyball-us-trend",
+    "category": "sports",
+    "focusKeyword": "smu volleyball",
     "secondaryKeywords": [
-      "principal outage",
-      "principal outage news",
-      "principal outage today"
+      "smu volleyball",
+      "smu volleyball news",
+      "smu volleyball today"
     ],
     "tags": [
-      "principal outage",
+      "smu volleyball",
+      "us trends",
+      "sports",
+      "ncaa.com"
+    ],
+    "title": "smu volleyball: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "2026 DI women’s volleyball championship: Bracket, schedule, scores. \"smu volleyball\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"smu volleyball\" surged across United States search engines today, reaching 200+ searches as readers followed updates from NCAA.com and national outlets.",
+      "Top reported coverage includes: \"2026 DI women’s volleyball championship: Bracket, schedule, scores\" and \"NCAA women’s volleyball tournament: Live updates, bracket, scores for regionals\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: NCAA.com.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-10T18:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.ncaa.com/news/volleyball-women/article/2026-12-10/2026-di-womens-volleyball-championship-bracket-schedule-scores",
+    "sponsored": false
+  },
+  {
+    "slug": "3x3-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "3x3",
+    "secondaryKeywords": [
+      "3x3",
+      "3x3 news",
+      "3x3 today"
+    ],
+    "tags": [
+      "3x3",
       "us trends",
       "entertainment",
-      "cnbc"
+      "usa basketball"
     ],
-    "title": "principal outage: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Principal outage: What to know as some customers can&apos;t access funds. \"principal outage\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "3x3: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Team Miami Set to Close Out Season at Rio 3x3 World Tour Final. \"3x3\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"principal outage\" surged across United States search engines today, reaching 500+ searches as readers followed updates from CNBC and national outlets.",
-      "Top reported coverage includes: \"Principal outage: What to know as some customers can&apos;t access funds\" and \"401(k) provider outage leaves retirement savers locked out of accounts. What to know.\".",
+      "\"3x3\" surged across United States search engines today, reaching 500+ searches as readers followed updates from USA Basketball and national outlets.",
+      "Top reported coverage includes: \"Team Miami Set to Close Out Season at Rio 3x3 World Tour Final\" and \"More than a trophy: What&apos;s at stake for 10 stars at the FIBA 3x3 World Tour Final\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: CNBC.",
+      "Primary coverage: USA Basketball.",
       "Category: entertainment."
     ],
     "heatScore": 86,
@@ -72,305 +146,231 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T02:00:00.000Z",
+    "publishedAt": "2026-12-10T18:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+    "sourceUrl": "https://www.usab.com/news/2026/12/team-miami-set-to-close-out-season-at-rio-3x3-world-tour-final",
     "sponsored": false
   },
   {
-    "slug": "amazing-race-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "amazing race",
+    "slug": "dylan-stewart-us-trend",
+    "category": "sports",
+    "focusKeyword": "dylan stewart",
     "secondaryKeywords": [
-      "amazing race",
-      "amazing race news",
-      "amazing race today"
+      "dylan stewart",
+      "dylan stewart news",
+      "dylan stewart today"
     ],
     "tags": [
-      "amazing race",
+      "dylan stewart",
       "us trends",
-      "tech-gaming",
-      "usa today"
+      "sports",
+      "espn"
     ],
-    "title": "amazing race: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "How to watch, live stream The Amazing Race season finale tonight for free. \"amazing race\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "dylan stewart: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft. \"dylan stewart\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"amazing race\" surged across United States search engines today, reaching 200+ searches as readers followed updates from USA Today and national outlets.",
-      "Top reported coverage includes: \"How to watch, live stream The Amazing Race season finale tonight for free\" and \"Who Will Win &apos;The Amazing Race 39&apos;? After Watching Every Episode, Here Are Our Predictions\".",
+      "\"dylan stewart\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"South Carolina star edge rusher Dylan Stewart declaring for NFL draft\" and \"Dylan Stewart declares for 2027 NFL Draft\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: USA Today.",
-      "Category: tech-gaming."
+      "Primary coverage: ESPN.",
+      "Category: sports."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T02:00:00.000Z",
+    "publishedAt": "2026-12-10T18:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.usatoday.com/story/shopping/sports/streaming/2026/12/09/amazing-race-free-live-stream-season-finale-how-to-watch/93159386007/",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50743012/south-carolina-star-dylan-stewart-declaring-nfl-draft",
     "sponsored": false
   },
   {
-    "slug": "kelsey-grammer-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "kelsey grammer",
+    "slug": "compromised-amazon-accounts-theft-ring-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "compromised amazon accounts theft ring",
     "secondaryKeywords": [
-      "kelsey grammer",
-      "kelsey grammer news",
-      "kelsey grammer today"
+      "compromised amazon accounts theft ring",
+      "compromised amazon accounts theft ring news",
+      "compromised amazon accounts theft ring today"
     ],
     "tags": [
-      "kelsey grammer",
+      "compromised amazon accounts theft ring",
       "us trends",
-      "tech-gaming",
-      "fox news"
+      "retail-deals",
+      "abc news - breaking news, latest news and videos"
     ],
-    "title": "kelsey grammer: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "‘Frasier’ star says cast staged ‘heartbreaking’ intervention for Kelsey Grammer at height of sitcom fame. \"kelsey grammer\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "compromised amazon accounts theft ring: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts. \"compromised amazon accounts theft ring\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"kelsey grammer\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Fox News and national outlets.",
-      "Top reported coverage includes: \"‘Frasier’ star says cast staged ‘heartbreaking’ intervention for Kelsey Grammer at height of sitcom fame\" and \"&apos;Frasier&apos; star details Kelsey Grammer intervention. See details\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Fox News.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-10T01:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.foxnews.com/entertainment/frasier-star-says-cast-staged-heartbreaking-intervention-kelsey-grammer-height-sitcom-fame",
-    "sponsored": false
-  },
-  {
-    "slug": "kennesaw-state-basketball-us-trend",
-    "category": "sports",
-    "focusKeyword": "kennesaw state basketball",
-    "secondaryKeywords": [
-      "kennesaw state basketball",
-      "kennesaw state basketball news",
-      "kennesaw state basketball today"
-    ],
-    "tags": [
-      "kennesaw state basketball",
-      "us trends",
-      "sports",
-      "sportsgambler"
-    ],
-    "title": "kennesaw state basketball: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Kennesaw State vs Georgia State Prediction, Picks & Odds | 09 Dec 2026. \"kennesaw state basketball\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"kennesaw state basketball\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Sportsgambler and national outlets.",
-      "Top reported coverage includes: \"Kennesaw State vs Georgia State Prediction, Picks & Odds | 09 Dec 2026\" and \"CUSA Basketball Predictions, Computer Picks and Best Bets | December 9\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Sportsgambler.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-10T01:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/kennesaw-state-owls-vs-georgia-state-panthers-prediction-odds-2026-12-09/",
-    "sponsored": false
-  },
-  {
-    "slug": "south-florida-basketball-us-trend",
-    "category": "sports",
-    "focusKeyword": "south florida basketball",
-    "secondaryKeywords": [
-      "south florida basketball",
-      "south florida basketball news",
-      "south florida basketball today"
-    ],
-    "tags": [
-      "south florida basketball",
-      "us trends",
-      "sports",
-      "sportsgambler"
-    ],
-    "title": "south florida basketball: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Jacksonville vs South Florida Prediction, Picks & Odds | 09 Dec 2026. \"south florida basketball\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"south florida basketball\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Sportsgambler and national outlets.",
-      "Top reported coverage includes: \"Jacksonville vs South Florida Prediction, Picks & Odds | 09 Dec 2026\" and \"AAC Basketball Predictions, Computer Picks and Best Bets | December 10\".",
+      "\"compromised amazon accounts theft ring\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ABC News - Breaking News, Latest News and Videos and national outlets.",
+      "Top reported coverage includes: \"5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts\" and \"Amazon fraud: Wisconsin woman helps bust nearly $1M scheme\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: Sportsgambler.",
-      "Category: sports."
+      "Primary coverage: ABC News - Breaking News, Latest News and Videos.",
+      "Category: retail-deals."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T01:50:00.000Z",
+    "publishedAt": "2026-12-10T18:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/jacksonville-dolphins-vs-south-florida-bulls-prediction-odds-2026-12-09/",
+    "sourceUrl": "https://abcnews.com/US/5-arrested-1m-retail-theft-ring-involving-hacked/story?id=138814625",
     "sponsored": false
   },
   {
-    "slug": "devin-survivor-51-us-trend",
+    "slug": "trabzonspor-us-trend",
     "category": "entertainment",
-    "focusKeyword": "devin survivor 51",
+    "focusKeyword": "trabzonspor",
     "secondaryKeywords": [
-      "devin survivor 51",
-      "devin survivor 51 news",
-      "devin survivor 51 today"
+      "trabzonspor",
+      "trabzonspor news",
+      "trabzonspor today"
     ],
     "tags": [
-      "devin survivor 51",
+      "trabzonspor",
       "us trends",
       "entertainment",
-      "us news"
+      "61saat"
     ],
-    "title": "devin survivor 51: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Why devin survivor 51 is trending across the United States today. \"devin survivor 51\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "trabzonspor: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Thomas Reis’ten Salah itirafı! “Daha fazla dinlendirmek isterdim ama…”. \"trabzonspor\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"devin survivor 51\" surged across United States search engines today, reaching 200+ searches as readers followed updates from US News and national outlets.",
-      "Search activity for \"devin survivor 51\" accelerated rapidly across multiple US states over the past 24 hours.",
+      "\"trabzonspor\" surged across United States search engines today, reaching 500+ searches as readers followed updates from 61SAAT and national outlets.",
+      "Top reported coverage includes: \"Thomas Reis’ten Salah itirafı! “Daha fazla dinlendirmek isterdim ama…”\" and \"Trabzonspor’da Jablonec maçı 11’inde 5 değişiklik\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: US News.",
+      "Search volume: 500+ US searches.",
+      "Primary coverage: 61SAAT.",
       "Category: entertainment."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T01:50:00.000Z",
+    "publishedAt": "2026-12-10T18:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://trends.google.com/trends/explore?geo=US&q=devin%20survivor%2051",
+    "sourceUrl": "https://www.61saat.com/thomas-reisten-salah-itirafi-daha-fazla-dinlendirmek-isterdim-ama",
     "sponsored": false
   },
   {
-    "slug": "mjf-us-trend",
+    "slug": "pse-power-outage-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "mjf",
+    "focusKeyword": "pse power outage",
     "secondaryKeywords": [
-      "mjf",
-      "mjf news",
-      "mjf today"
+      "pse power outage",
+      "pse power outage news",
+      "pse power outage today"
     ],
     "tags": [
-      "mjf",
+      "pse power outage",
       "us trends",
       "tech-gaming",
-      "yahoo sports"
+      "king5.com"
     ],
-    "title": "mjf: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Ric Flair Says Holding WrestleMania in Saudi Arabia Will Alienate American Fans. \"mjf\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "pse power outage: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "LIVE MAP: Over 30,000 power outages reported as heavy rain, gusty winds hit Puget Sound. \"pse power outage\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"mjf\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Ric Flair Says Holding WrestleMania in Saudi Arabia Will Alienate American Fans\" and \"The Pressure is Rising For WWE to Book an Unforgettable WrestleMania 43 Card\".",
+      "\"pse power outage\" surged across United States search engines today, reaching 500+ searches as readers followed updates from KING5.com and national outlets.",
+      "Top reported coverage includes: \"LIVE MAP: Over 30,000 power outages reported as heavy rain, gusty winds hit Puget Sound\" and \"WEATHER, TRAFFIC, TRANSIT: Tuesday begins, as wind alert continues (update: thunder too)\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: KING5.com.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-10T18:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.king5.com/article/weather/severe-weather/live-map-power-outages-puget-sound-washington-december-10/281-d9de6b7d-9225-4cca-ba07-b92e226ab57c",
+    "sponsored": false
+  },
+  {
+    "slug": "ghazl-el-mahalla-vs-al-ahly-us-trend",
+    "category": "sports",
+    "focusKeyword": "ghazl el mahalla vs al ahly",
+    "secondaryKeywords": [
+      "ghazl el mahalla vs al ahly",
+      "ghazl el mahalla vs al ahly news",
+      "ghazl el mahalla vs al ahly today"
+    ],
+    "tags": [
+      "ghazl el mahalla vs al ahly",
+      "us trends",
+      "sports",
+      "demokratis.co.id"
+    ],
+    "title": "ghazl el mahalla vs al ahly: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Ghazl El-Mehalla Sits 13th After Nine League Matches. \"ghazl el mahalla vs al ahly\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ghazl el mahalla vs al ahly\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Demokratis.co.id and national outlets.",
+      "Top reported coverage includes: \"Ghazl El-Mehalla Sits 13th After Nine League Matches\" and \"Ghazl El Mahallah vs El Ahly Cairo odds & lines\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: tech-gaming."
+      "Primary coverage: Demokratis.co.id.",
+      "Category: sports."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T01:50:00.000Z",
+    "publishedAt": "2026-12-10T18:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/wrestling/articles/ric-flair-says-holding-wrestlemania-140048007.html",
+    "sourceUrl": "https://demokratis.co.id/en/ghazl-el-mehalla-league-position",
     "sponsored": false
   },
   {
-    "slug": "mi-state-vs-maryland-us-trend",
+    "slug": "europa-league-us-trend",
     "category": "sports",
-    "focusKeyword": "mi state vs maryland",
+    "focusKeyword": "europa league",
     "secondaryKeywords": [
-      "mi state vs maryland",
-      "mi state vs maryland news",
-      "mi state vs maryland today"
+      "europa league",
+      "europa league news",
+      "europa league today"
     ],
     "tags": [
-      "mi state vs maryland",
+      "europa league",
       "us trends",
       "sports",
-      "testudo times"
+      "bbc"
     ],
-    "title": "mi state vs maryland: Why It Is Trending in the US Today (10000+ Searches)",
-    "excerpt": "Maryland men’s basketball vs. No. 4 Michigan State preview. \"mi state vs maryland\" reached 10000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "europa league: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "AC Milan vs Sunderland: UEFA Europa League stats & head-to-head. \"europa league\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"mi state vs maryland\" surged across United States search engines today, reaching 10000+ searches as readers followed updates from Testudo Times and national outlets.",
-      "Top reported coverage includes: \"Maryland men’s basketball vs. No. 4 Michigan State preview\" and \"Maryland men’s basketball vs. No. 4 Michigan State game thread: updates, highlights & more\".",
+      "\"europa league\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from BBC and national outlets.",
+      "Top reported coverage includes: \"AC Milan vs Sunderland: UEFA Europa League stats & head-to-head\" and \"Milan v Sunderland, Bournemouth v Viktoria Plzen, and more: Europa League – live\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 10000+ US searches.",
-      "Primary coverage: Testudo Times.",
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: BBC.",
       "Category: sports."
     ],
-    "heatScore": 90,
-    "searchVolume": "10000+ Searches",
-    "searchNumeric": 10000,
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T01:40:00.000Z",
+    "publishedAt": "2026-12-10T18:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.testudotimes.com/maryland-terps-basketball/96682/maryland-mens-basketball-vs-no-4-michigan-state-preview",
-    "sponsored": false
-  },
-  {
-    "slug": "sharks-vs-kings-us-trend",
-    "category": "sports",
-    "focusKeyword": "sharks vs kings",
-    "secondaryKeywords": [
-      "sharks vs kings",
-      "sharks vs kings news",
-      "sharks vs kings today"
-    ],
-    "tags": [
-      "sharks vs kings",
-      "us trends",
-      "sports",
-      "la kings insider"
-    ],
-    "title": "sharks vs kings: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "12/9 Preview - No Lineup Changes Expected + .500 On The Line, Dumoulin&apos;s Play, PK Improvements, Toffoli 1K. \"sharks vs kings\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"sharks vs kings\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from LA Kings Insider and national outlets.",
-      "Top reported coverage includes: \"12/9 Preview - No Lineup Changes Expected + .500 On The Line, Dumoulin&apos;s Play, PK Improvements, Toffoli 1K\" and \"Sharks at Kings projected lineups\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: LA Kings Insider.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-10T01:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://lakingsinsider.com/2026/12/09/12-9-preview-no-lineup-changes-expected-500-on-the-line-dumoulins-play-pk-improvements-toffoli-1k/",
+    "sourceUrl": "https://www.bbc.com/sport/football/live/c6074j2ng5npt",
     "sponsored": false
   }
 ];
