@@ -1,376 +1,376 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-10T19:13:24.243Z
+ * Last synced: 2026-12-11T09:58:09.123Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "ufc-fight-rigging-indictment-us-trend",
-    "category": "sports",
-    "focusKeyword": "ufc fight rigging indictment",
-    "secondaryKeywords": [
-      "ufc fight rigging indictment",
-      "ufc fight rigging indictment news",
-      "ufc fight rigging indictment today"
-    ],
-    "tags": [
-      "ufc fight rigging indictment",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "ufc fight rigging indictment: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Ex-UFC fighters, trainer indicted, accused of rigging fights. \"ufc fight rigging indictment\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"ufc fight rigging indictment\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Ex-UFC fighters, trainer indicted, accused of rigging fights\" and \"Former UFC fighters and coach charged in fight fixing case\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-10T19:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
-    "sponsored": false
-  },
-  {
-    "slug": "chris-henry-jr-ohio-state-us-trend",
-    "category": "sports",
-    "focusKeyword": "chris henry jr ohio state",
-    "secondaryKeywords": [
-      "chris henry jr ohio state",
-      "chris henry jr ohio state news",
-      "chris henry jr ohio state today"
-    ],
-    "tags": [
-      "chris henry jr ohio state",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "chris henry jr ohio state: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Ohio State QB Tavien St. Clair plans to enter transfer portal. \"chris henry jr ohio state\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"chris henry jr ohio state\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Ohio State QB Tavien St. Clair plans to enter transfer portal\" and \"James Madison Has Link to 5-Star QB in Transfer Portal\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-10T18:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50734814/ohio-state-qb-tavien-st-clair-plans-enter-transfer-portal",
-    "sponsored": false
-  },
-  {
-    "slug": "smu-volleyball-us-trend",
-    "category": "sports",
-    "focusKeyword": "smu volleyball",
-    "secondaryKeywords": [
-      "smu volleyball",
-      "smu volleyball news",
-      "smu volleyball today"
-    ],
-    "tags": [
-      "smu volleyball",
-      "us trends",
-      "sports",
-      "ncaa.com"
-    ],
-    "title": "smu volleyball: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "2026 DI women’s volleyball championship: Bracket, schedule, scores. \"smu volleyball\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"smu volleyball\" surged across United States search engines today, reaching 200+ searches as readers followed updates from NCAA.com and national outlets.",
-      "Top reported coverage includes: \"2026 DI women’s volleyball championship: Bracket, schedule, scores\" and \"NCAA women’s volleyball tournament: Live updates, bracket, scores for regionals\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: NCAA.com.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-10T18:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.ncaa.com/news/volleyball-women/article/2026-12-10/2026-di-womens-volleyball-championship-bracket-schedule-scores",
-    "sponsored": false
-  },
-  {
-    "slug": "3x3-us-trend",
+    "slug": "jelly-roll-us-trend",
     "category": "entertainment",
-    "focusKeyword": "3x3",
+    "focusKeyword": "jelly roll",
     "secondaryKeywords": [
-      "3x3",
-      "3x3 news",
-      "3x3 today"
+      "jelly roll",
+      "jelly roll news",
+      "jelly roll today"
     ],
     "tags": [
-      "3x3",
+      "jelly roll",
       "us trends",
       "entertainment",
-      "usa basketball"
+      "billboard"
     ],
-    "title": "3x3: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Team Miami Set to Close Out Season at Rio 3x3 World Tour Final. \"3x3\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jelly roll: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Jelly Roll Is ‘Absolutely Disgusted’ With Himself and Asks for Fans’ Support. \"jelly roll\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"3x3\" surged across United States search engines today, reaching 500+ searches as readers followed updates from USA Basketball and national outlets.",
-      "Top reported coverage includes: \"Team Miami Set to Close Out Season at Rio 3x3 World Tour Final\" and \"More than a trophy: What&apos;s at stake for 10 stars at the FIBA 3x3 World Tour Final\".",
+      "\"jelly roll\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Billboard and national outlets.",
+      "Top reported coverage includes: \"Jelly Roll Is ‘Absolutely Disgusted’ With Himself and Asks for Fans’ Support\" and \"Jelly Roll Weight Loss Update: Watch Singer Share Setback\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: USA Basketball.",
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Billboard.",
       "Category: entertainment."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T18:50:00.000Z",
+    "publishedAt": "2026-12-11T09:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.usab.com/news/2026/12/team-miami-set-to-close-out-season-at-rio-3x3-world-tour-final",
+    "sourceUrl": "https://www.billboard.com/music/country/jelly-roll-weight-gain-fans-help-1236402825/",
     "sponsored": false
   },
   {
-    "slug": "dylan-stewart-us-trend",
-    "category": "sports",
-    "focusKeyword": "dylan stewart",
+    "slug": "and-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "and",
     "secondaryKeywords": [
-      "dylan stewart",
-      "dylan stewart news",
-      "dylan stewart today"
+      "and",
+      "and news",
+      "and today"
     ],
     "tags": [
-      "dylan stewart",
+      "and",
       "us trends",
-      "sports",
-      "espn"
+      "tech-gaming",
+      "npr"
     ],
-    "title": "dylan stewart: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft. \"dylan stewart\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "and: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "&apos;Morning Edition&apos; hosts on the most memorable author and artist interviews of 2026. \"and\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"dylan stewart\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"South Carolina star edge rusher Dylan Stewart declaring for NFL draft\" and \"Dylan Stewart declares for 2027 NFL Draft\".",
+      "\"and\" surged across United States search engines today, reaching 100+ searches as readers followed updates from NPR and national outlets.",
+      "Top reported coverage includes: \"&apos;Morning Edition&apos; hosts on the most memorable author and artist interviews of 2026\" and \"Former Sens. Casey, Toomey to be honored at this year’s Pa. Society soiree in NYC\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
+      "Search volume: 100+ US searches.",
+      "Primary coverage: NPR.",
+      "Category: tech-gaming."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T18:50:00.000Z",
+    "publishedAt": "2026-12-11T09:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50743012/south-carolina-star-dylan-stewart-declaring-nfl-draft",
+    "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6032784/morning-edition-hosts-on-the-most-memorable-author-and-artist-interviews-of-2026",
     "sponsored": false
   },
   {
-    "slug": "compromised-amazon-accounts-theft-ring-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "compromised amazon accounts theft ring",
+    "slug": "padres-player-joins-new-york-yankees-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "padres player joins new york yankees",
     "secondaryKeywords": [
-      "compromised amazon accounts theft ring",
-      "compromised amazon accounts theft ring news",
-      "compromised amazon accounts theft ring today"
+      "padres player joins new york yankees",
+      "padres player joins new york yankees news",
+      "padres player joins new york yankees today"
     ],
     "tags": [
-      "compromised amazon accounts theft ring",
+      "padres player joins new york yankees",
       "us trends",
-      "retail-deals",
-      "abc news - breaking news, latest news and videos"
+      "entertainment",
+      "yahoo sports"
     ],
-    "title": "compromised amazon accounts theft ring: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts. \"compromised amazon accounts theft ring\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "padres player joins new york yankees: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "San Diego Padres 2-Year Star Signs With New York Yankees. \"padres player joins new york yankees\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"compromised amazon accounts theft ring\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ABC News - Breaking News, Latest News and Videos and national outlets.",
-      "Top reported coverage includes: \"5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts\" and \"Amazon fraud: Wisconsin woman helps bust nearly $1M scheme\".",
+      "\"padres player joins new york yankees\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"San Diego Padres 2-Year Star Signs With New York Yankees\" and \"Phillies &apos;dodged a bullet&apos; after Yankees sign $45 million All-Star\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-11T09:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/mlb/articles/san-diego-padres-2-star-202329976.html",
+    "sponsored": false
+  },
+  {
+    "slug": "terence-crawford-us-trend",
+    "category": "sports",
+    "focusKeyword": "terence crawford",
+    "secondaryKeywords": [
+      "terence crawford",
+      "terence crawford news",
+      "terence crawford today"
+    ],
+    "tags": [
+      "terence crawford",
+      "us trends",
+      "sports",
+      "bleacher report"
+    ],
+    "title": "terence crawford: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Watch Terence Crawford, Eddie Hearn Confrontation in Viral Video at Fury-Joshua Weigh-In. \"terence crawford\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"terence crawford\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Bleacher Report and national outlets.",
+      "Top reported coverage includes: \"Watch Terence Crawford, Eddie Hearn Confrontation in Viral Video at Fury-Joshua Weigh-In\" and \"Terence Crawford Catches Eddie Hearn Off Guard at Tyson Fury vs. Anthony Joshua Weigh-In\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Bleacher Report.",
+      "Category: sports."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-11T09:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://bleacherreport.com/articles/25543730-watch-terence-crawford-eddie-hearn-confrontation-viral-video-fury-joshua-weigh",
+    "sponsored": false
+  },
+  {
+    "slug": "weather-today-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "weather today",
+    "secondaryKeywords": [
+      "weather today",
+      "weather today news",
+      "weather today today"
+    ],
+    "tags": [
+      "weather today",
+      "us trends",
+      "tech-gaming",
+      "wink news - southwest florida"
+    ],
+    "title": "weather today: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Chilly Weekend Ahead, Beach Hazards and Potentially Soaking Rain Next Week. \"weather today\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"weather today\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from WINK News - Southwest Florida and national outlets.",
+      "Top reported coverage includes: \"Chilly Weekend Ahead, Beach Hazards and Potentially Soaking Rain Next Week\" and \"High pressure brings sunshine and cool temperatures Friday\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: ABC News - Breaking News, Latest News and Videos.",
-      "Category: retail-deals."
+      "Primary coverage: WINK News - Southwest Florida.",
+      "Category: tech-gaming."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T18:40:00.000Z",
+    "publishedAt": "2026-12-11T09:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://abcnews.com/US/5-arrested-1m-retail-theft-ring-involving-hacked/story?id=138814625",
+    "sourceUrl": "https://www.winknews.com/weather/chilly-weekend-ahead-beach-hazards-and-potentially-soaking-rain-next-week/article_b4efee50-ea45-4b6a-8ff1-5e44fc93a3b4.html",
     "sponsored": false
   },
   {
-    "slug": "trabzonspor-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "trabzonspor",
-    "secondaryKeywords": [
-      "trabzonspor",
-      "trabzonspor news",
-      "trabzonspor today"
-    ],
-    "tags": [
-      "trabzonspor",
-      "us trends",
-      "entertainment",
-      "61saat"
-    ],
-    "title": "trabzonspor: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Thomas Reis’ten Salah itirafı! “Daha fazla dinlendirmek isterdim ama…”. \"trabzonspor\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"trabzonspor\" surged across United States search engines today, reaching 500+ searches as readers followed updates from 61SAAT and national outlets.",
-      "Top reported coverage includes: \"Thomas Reis’ten Salah itirafı! “Daha fazla dinlendirmek isterdim ama…”\" and \"Trabzonspor’da Jablonec maçı 11’inde 5 değişiklik\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: 61SAAT.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-10T18:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.61saat.com/thomas-reisten-salah-itirafi-daha-fazla-dinlendirmek-isterdim-ama",
-    "sponsored": false
-  },
-  {
-    "slug": "pse-power-outage-us-trend",
+    "slug": "singapore-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "pse power outage",
+    "focusKeyword": "singapore",
     "secondaryKeywords": [
-      "pse power outage",
-      "pse power outage news",
-      "pse power outage today"
+      "singapore",
+      "singapore news",
+      "singapore today"
     ],
     "tags": [
-      "pse power outage",
+      "singapore",
       "us trends",
       "tech-gaming",
-      "king5.com"
+      "fodors travel guide"
     ],
-    "title": "pse power outage: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "LIVE MAP: Over 30,000 power outages reported as heavy rain, gusty winds hit Puget Sound. \"pse power outage\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "singapore: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "If You’ve Recently Traveled Through This Airport, Hackers May Have Your Passport. \"singapore\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"pse power outage\" surged across United States search engines today, reaching 500+ searches as readers followed updates from KING5.com and national outlets.",
-      "Top reported coverage includes: \"LIVE MAP: Over 30,000 power outages reported as heavy rain, gusty winds hit Puget Sound\" and \"WEATHER, TRAFFIC, TRANSIT: Tuesday begins, as wind alert continues (update: thunder too)\".",
+      "\"singapore\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Fodors Travel Guide and national outlets.",
+      "Top reported coverage includes: \"If You’ve Recently Traveled Through This Airport, Hackers May Have Your Passport\" and \"Data of 1.7 million passengers stolen in Singapore Changi airport hack\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: KING5.com.",
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Fodors Travel Guide.",
       "Category: tech-gaming."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T18:30:00.000Z",
+    "publishedAt": "2026-12-11T09:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.king5.com/article/weather/severe-weather/live-map-power-outages-puget-sound-washington-december-10/281-d9de6b7d-9225-4cca-ba07-b92e226ab57c",
+    "sourceUrl": "https://www.fodors.com/news/photos/if-youve-recently-traveled-through-this-airport-hackers-may-have-your-passport",
     "sponsored": false
   },
   {
-    "slug": "ghazl-el-mahalla-vs-al-ahly-us-trend",
-    "category": "sports",
-    "focusKeyword": "ghazl el mahalla vs al ahly",
+    "slug": "punch-the-monkey-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "punch the monkey",
     "secondaryKeywords": [
-      "ghazl el mahalla vs al ahly",
-      "ghazl el mahalla vs al ahly news",
-      "ghazl el mahalla vs al ahly today"
+      "punch the monkey",
+      "punch the monkey news",
+      "punch the monkey today"
     ],
     "tags": [
-      "ghazl el mahalla vs al ahly",
+      "punch the monkey",
       "us trends",
-      "sports",
-      "demokratis.co.id"
+      "entertainment",
+      "reuters"
     ],
-    "title": "ghazl el mahalla vs al ahly: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Ghazl El-Mehalla Sits 13th After Nine League Matches. \"ghazl el mahalla vs al ahly\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "punch the monkey: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Punch the monkey dies, Japan&apos;s Ichikawa zoo says. \"punch the monkey\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"ghazl el mahalla vs al ahly\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Demokratis.co.id and national outlets.",
-      "Top reported coverage includes: \"Ghazl El-Mehalla Sits 13th After Nine League Matches\" and \"Ghazl El Mahallah vs El Ahly Cairo odds & lines\".",
+      "\"punch the monkey\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Reuters and national outlets.",
+      "Top reported coverage includes: \"Punch the monkey dies, Japan&apos;s Ichikawa zoo says\" and \"Punch, the Lonely Monkey Who Won Global Fame, Has Died\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Demokratis.co.id.",
-      "Category: sports."
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Reuters.",
+      "Category: entertainment."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T18:30:00.000Z",
+    "publishedAt": "2026-12-11T08:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://demokratis.co.id/en/ghazl-el-mehalla-league-position",
+    "sourceUrl": "https://www.reuters.com/world/punch-monkey-dies-japans-ichikawa-zoo-says-2026-12-11/",
     "sponsored": false
   },
   {
-    "slug": "europa-league-us-trend",
-    "category": "sports",
-    "focusKeyword": "europa league",
+    "slug": "congress-government-shutdown-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "congress government shutdown",
     "secondaryKeywords": [
-      "europa league",
-      "europa league news",
-      "europa league today"
+      "congress government shutdown",
+      "congress government shutdown news",
+      "congress government shutdown today"
     ],
     "tags": [
-      "europa league",
+      "congress government shutdown",
       "us trends",
-      "sports",
-      "bbc"
+      "entertainment",
+      "ap news"
     ],
-    "title": "europa league: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "AC Milan vs Sunderland: UEFA Europa League stats & head-to-head. \"europa league\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "congress government shutdown: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline. \"congress government shutdown\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"europa league\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"AC Milan vs Sunderland: UEFA Europa League stats & head-to-head\" and \"Milan v Sunderland, Bournemouth v Viktoria Plzen, and more: Europa League – live\".",
+      "\"congress government shutdown\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from AP News and national outlets.",
+      "Top reported coverage includes: \"Senate poised to pass bill to avoid shutdown before midnight Friday deadline\" and \"Will the US government shut down? Here’s what to know\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 5000+ US searches.",
-      "Primary coverage: BBC.",
-      "Category: sports."
+      "Primary coverage: AP News.",
+      "Category: entertainment."
     ],
     "heatScore": 89,
     "searchVolume": "5000+ Searches",
     "searchNumeric": 5000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-10T18:20:00.000Z",
+    "publishedAt": "2026-12-11T08:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/sport/football/live/c6074j2ng5npt",
+    "sourceUrl": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
+    "sponsored": false
+  },
+  {
+    "slug": "dafne-keen-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "dafne keen",
+    "secondaryKeywords": [
+      "dafne keen",
+      "dafne keen news",
+      "dafne keen today"
+    ],
+    "tags": [
+      "dafne keen",
+      "us trends",
+      "retail-deals",
+      "dark horizons"
+    ],
+    "title": "dafne keen: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Keen Reflects On \"The Acolyte\" Backlash. \"dafne keen\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"dafne keen\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Dark Horizons and national outlets.",
+      "Top reported coverage includes: \"Keen Reflects On \"The Acolyte\" Backlash\" and \"The Acolyte Cast Mocked Star Wars Backlash in Private &apos;Woke-alyte&apos; Group Chats\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Dark Horizons.",
+      "Category: retail-deals."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-11T08:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.darkhorizons.com/keen-reflects-on-the-acolyte-backlash/",
+    "sponsored": false
+  },
+  {
+    "slug": "ozempic-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "ozempic",
+    "secondaryKeywords": [
+      "ozempic",
+      "ozempic news",
+      "ozempic today"
+    ],
+    "tags": [
+      "ozempic",
+      "us trends",
+      "entertainment",
+      "wsj"
+    ],
+    "title": "ozempic: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Novo Nordisk, NIH to Study GLP-1 Drug as Treatment for Long Covid. \"ozempic\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ozempic\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WSJ and national outlets.",
+      "Top reported coverage includes: \"Novo Nordisk, NIH to Study GLP-1 Drug as Treatment for Long Covid\" and \"Novo Nordisk and US NIH to study semaglutide for long COVID\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: WSJ.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-11T08:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.wsj.com/health/pharma/novo-nordisk-nih-to-study-glp-1-drug-as-treatment-for-long-covid-2bf6b95a",
     "sponsored": false
   }
 ];
