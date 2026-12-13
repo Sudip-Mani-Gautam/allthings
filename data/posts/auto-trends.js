@@ -1,376 +1,376 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-12T23:40:36.569Z
+ * Last synced: 2026-12-13T11:36:24.889Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "ncaa-basketball-rankings-us-trend",
+    "slug": "psv-vs-telstar-us-trend",
     "category": "sports",
-    "focusKeyword": "ncaa basketball rankings",
+    "focusKeyword": "psv vs telstar",
     "secondaryKeywords": [
-      "ncaa basketball rankings",
-      "ncaa basketball rankings news",
-      "ncaa basketball rankings today"
+      "psv vs telstar",
+      "psv vs telstar news",
+      "psv vs telstar today"
     ],
     "tags": [
-      "ncaa basketball rankings",
+      "psv vs telstar",
       "us trends",
       "sports",
-      "espn"
+      "bbc"
     ],
-    "title": "ncaa basketball rankings: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Ranking the AP top 12 by their likelihood to win the national championship. \"ncaa basketball rankings\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "psv vs telstar: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "PSV vs Telstar: Dutch Eredivisie stats & head-to-head. \"psv vs telstar\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"ncaa basketball rankings\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Ranking the AP top 12 by their likelihood to win the national championship\" and \"Men’s College Basketball Power Rankings: Illinois vs. Houston is a real debate for No. 1\".",
+      "\"psv vs telstar\" surged across United States search engines today, reaching 200+ searches as readers followed updates from BBC and national outlets.",
+      "Top reported coverage includes: \"PSV vs Telstar: Dutch Eredivisie stats & head-to-head\" and \"PSV vs Telstar Prediction, Betting Tips, Lineups & Odds | 13 Dec 2026\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: ESPN.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: BBC.",
       "Category: sports."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:20:00.000Z",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
+    "sourceUrl": "https://www.bbc.com/sport/football/live/c9n70p6z2eydt",
     "sponsored": false
   },
   {
-    "slug": "havana-syndrome-us-trend",
+    "slug": "alarm-us-trend",
     "category": "entertainment",
-    "focusKeyword": "havana syndrome",
+    "focusKeyword": "alarm",
     "secondaryKeywords": [
-      "havana syndrome",
-      "havana syndrome news",
-      "havana syndrome today"
+      "alarm",
+      "alarm news",
+      "alarm today"
     ],
     "tags": [
-      "havana syndrome",
+      "alarm",
       "us trends",
       "entertainment",
-      "ars technica"
+      "wcvb"
     ],
-    "title": "havana syndrome: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "NIH director says \"Havana syndrome\" research was manipulated, unethical. \"havana syndrome\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "alarm: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Two-alarm fire in Methuen. \"alarm\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"havana syndrome\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Ars Technica and national outlets.",
-      "Top reported coverage includes: \"NIH director says \"Havana syndrome\" research was manipulated, unethical\" and \"CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds\".",
+      "\"alarm\" surged across United States search engines today, reaching 200+ searches as readers followed updates from WCVB and national outlets.",
+      "Top reported coverage includes: \"Two-alarm fire in Methuen\" and \"Boston 25 News. . Dramatic drone video shows the devastating aftermath of a massive gas explosion that ripped apart a home in Methuen, Massachusetts.\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Ars Technica.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: WCVB.",
       "Category: entertainment."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:20:00.000Z",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+    "sourceUrl": "https://www.wcvb.com/article/two-alarm-fire-in-methuen/74686646",
     "sponsored": false
   },
   {
-    "slug": "marcus-spears-jr-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "marcus spears jr",
+    "slug": "c-rtel-de-sinaloa-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "cártel de sinaloa",
     "secondaryKeywords": [
-      "marcus spears jr",
-      "marcus spears jr news",
-      "marcus spears jr today"
+      "cártel de sinaloa",
+      "cártel de sinaloa news",
+      "cártel de sinaloa today"
     ],
     "tags": [
-      "marcus spears jr",
+      "cártel de sinaloa",
+      "us trends",
+      "entertainment",
+      "infobae"
+    ],
+    "title": "cártel de sinaloa: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Vinculan a “El Chapo Félix” de Los Mayos, entre sus cómplices había un menor de edad. \"cártel de sinaloa\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"cártel de sinaloa\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Infobae and national outlets.",
+      "Top reported coverage includes: \"Vinculan a “El Chapo Félix” de Los Mayos, entre sus cómplices había un menor de edad\" and \"Vinculan a proceso a “El Chapo Félix”, presunto jefe de sicarios de La Mayiza\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Infobae.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.infobae.com/mexico/2026/12/11/vinculan-a-el-chapo-felix-de-los-mayos-entre-sus-complices-habia-un-menor-de-edad/",
+    "sponsored": false
+  },
+  {
+    "slug": "powerball-winner-us-trend",
+    "category": "sports",
+    "focusKeyword": "powerball winner",
+    "secondaryKeywords": [
+      "powerball winner",
+      "powerball winner news",
+      "powerball winner today"
+    ],
+    "tags": [
+      "powerball winner",
+      "us trends",
+      "sports",
+      "democrat and chronicle"
+    ],
+    "title": "powerball winner: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Powerball winning numbers for Saturday, Dec. 12, 2026. \"powerball winner\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"powerball winner\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Democrat and Chronicle and national outlets.",
+      "Top reported coverage includes: \"Powerball winning numbers for Saturday, Dec. 12, 2026\" and \"Lucky Powerball winner scores $128M jackpot. Where the ticket was sold\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Democrat and Chronicle.",
+      "Category: sports."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.democratandchronicle.com/story/news/2026/12/12/powerball-winning-numbers-saturday-dec-12-2026/93205538007/",
+    "sponsored": false
+  },
+  {
+    "slug": "melania-trump-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "melania trump",
+    "secondaryKeywords": [
+      "melania trump",
+      "melania trump news",
+      "melania trump today"
+    ],
+    "tags": [
+      "melania trump",
+      "us trends",
+      "entertainment",
+      "business insider"
+    ],
+    "title": "melania trump: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Trump Calls Melania Trump a &apos;Difficult Woman&apos; at White House Event. \"melania trump\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"melania trump\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Business Insider and national outlets.",
+      "Top reported coverage includes: \"Trump Calls Melania Trump a &apos;Difficult Woman&apos; at White House Event\" and \"This Is the Truth About Melania’s Bizarre Speech: Author\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Business Insider.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.businessinsider.com/donald-trump-melania-trump-difficult-woman-white-house-event-2026-12",
+    "sponsored": false
+  },
+  {
+    "slug": "tesla-stock-price-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "tesla stock price",
+    "secondaryKeywords": [
+      "tesla stock price",
+      "tesla stock price news",
+      "tesla stock price today"
+    ],
+    "tags": [
+      "tesla stock price",
+      "us trends",
+      "retail-deals",
+      "barron&apos;s"
+    ],
+    "title": "tesla stock price: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Tesla Stock Is Having a Terrible Week but It’s Worth Buying at This Level. \"tesla stock price\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"tesla stock price\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Barron&apos;s and national outlets.",
+      "Top reported coverage includes: \"Tesla Stock Is Having a Terrible Week but It’s Worth Buying at This Level\" and \"TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here&apos;s Why\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Barron&apos;s.",
+      "Category: retail-deals."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.barrons.com/articles/tesla-stock-price-buy-3882644c",
+    "sponsored": false
+  },
+  {
+    "slug": "canelo-lvarez-us-trend",
+    "category": "sports",
+    "focusKeyword": "canelo álvarez",
+    "secondaryKeywords": [
+      "canelo álvarez",
+      "canelo álvarez news",
+      "canelo álvarez today"
+    ],
+    "tags": [
+      "canelo álvarez",
+      "us trends",
+      "sports",
+      "espn deportes"
+    ],
+    "title": "canelo álvarez: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Canelo Álvarez y Turki Alalshikh preparan sorpresa para su regreso en 2027. \"canelo álvarez\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"canelo álvarez\" surged across United States search engines today, reaching 100+ searches as readers followed updates from ESPN Deportes and national outlets.",
+      "Top reported coverage includes: \"Canelo Álvarez y Turki Alalshikh preparan sorpresa para su regreso en 2027\" and \"Canelo vs. Charlo en Japón y Benavidez vs. Usyk en México, los planes de Turki Alalshikh para 2027\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: ESPN Deportes.",
+      "Category: sports."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://espndeportes.espn.com/boxeo/nota/_/id/17625887/canelo-prepara-sorpresa-alalshikh",
+    "sponsored": false
+  },
+  {
+    "slug": "walmart-stock-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "walmart stock",
+    "secondaryKeywords": [
+      "walmart stock",
+      "walmart stock news",
+      "walmart stock today"
+    ],
+    "tags": [
+      "walmart stock",
+      "us trends",
+      "retail-deals",
+      "yahoo finance"
+    ],
+    "title": "walmart stock: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Walmart (WMT) Just Gave Investors Something To Think About. \"walmart stock\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"walmart stock\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo Finance and national outlets.",
+      "Top reported coverage includes: \"Walmart (WMT) Just Gave Investors Something To Think About\" and \"Walmart (WMT) Stock Looks Reasonable On Fresh Automation Expansion News\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Yahoo Finance.",
+      "Category: retail-deals."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html",
+    "sponsored": false
+  },
+  {
+    "slug": "hawks-vs-wizards-us-trend",
+    "category": "sports",
+    "focusKeyword": "hawks vs wizards",
+    "secondaryKeywords": [
+      "hawks vs wizards",
+      "hawks vs wizards news",
+      "hawks vs wizards today"
+    ],
+    "tags": [
+      "hawks vs wizards",
+      "us trends",
+      "sports",
+      "bleacher report"
+    ],
+    "title": "hawks vs wizards: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "New Anthony Davis Trade Rumors Reveal Mystery Teams &apos;Lurking&apos; in Wizards Talks amid Hawks Buzz. \"hawks vs wizards\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"hawks vs wizards\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Bleacher Report and national outlets.",
+      "Top reported coverage includes: \"New Anthony Davis Trade Rumors Reveal Mystery Teams &apos;Lurking&apos; in Wizards Talks amid Hawks Buzz\" and \"Windhorst/MacMahon’s Latest: Davis, Herro, Randle, Sabonis, Powell\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Bleacher Report.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://bleacherreport.com/articles/25543987-new-anthony-davis-trade-rumors-reveal-mystery-teams-lurking-wizards-talks-amid-hawks-buzz",
+    "sponsored": false
+  },
+  {
+    "slug": "sndk-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "sndk",
+    "secondaryKeywords": [
+      "sndk",
+      "sndk news",
+      "sndk today"
+    ],
+    "tags": [
+      "sndk",
       "us trends",
       "tech-gaming",
-      "yahoo sports"
+      "yahoo finance"
     ],
-    "title": "marcus spears jr: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "“Standard is the Standard No Matter the Opponent”: Marcus Spears Reacts to Son Marcus Spears Jr’s Criticism About Texas’ Win Over Jackson State. \"marcus spears jr\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "sndk: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Here&apos;s What $1,000 Invested in Sandisk Could Be Worth by the End of 2030. \"sndk\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"marcus spears jr\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"“Standard is the Standard No Matter the Opponent”: Marcus Spears Reacts to Son Marcus Spears Jr’s Criticism About Texas’ Win Over Jackson State\" and \"Sean Miller Striving For More From His Longhorns\".",
+      "\"sndk\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo Finance and national outlets.",
+      "Top reported coverage includes: \"Here&apos;s What $1,000 Invested in Sandisk Could Be Worth by the End of 2030\" and \"Is Sandisk a Millionaire-Maker Stock for 2027?\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Yahoo Finance.",
       "Category: tech-gaming."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:20:00.000Z",
+    "publishedAt": "2026-12-13T11:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/college-football/articles/standard-standard-no-matter-opponent-141153565.html",
-    "sponsored": false
-  },
-  {
-    "slug": "panthers-vs-red-wings-us-trend",
-    "category": "sports",
-    "focusKeyword": "panthers vs red wings",
-    "secondaryKeywords": [
-      "panthers vs red wings",
-      "panthers vs red wings news",
-      "panthers vs red wings today"
-    ],
-    "tags": [
-      "panthers vs red wings",
-      "us trends",
-      "sports",
-      "nhl.com"
-    ],
-    "title": "panthers vs red wings: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "PREVIEW: Red Wings finish off back-to-back set at Little Caesars Arena on Saturday versus Panthers. \"panthers vs red wings\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"panthers vs red wings\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from NHL.com and national outlets.",
-      "Top reported coverage includes: \"PREVIEW: Red Wings finish off back-to-back set at Little Caesars Arena on Saturday versus Panthers\" and \"Florida Panthers vs Detroit Red Wings Prediction, Picks & Odds | 12 Dec 2026\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: NHL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nhl.com/redwings/news/preview-red-wings-finish-off-back-to-back-set-at-little-caesars-arena-on-saturday-versus-panthers",
-    "sponsored": false
-  },
-  {
-    "slug": "mammoth-vs-blackhawks-us-trend",
-    "category": "sports",
-    "focusKeyword": "mammoth vs blackhawks",
-    "secondaryKeywords": [
-      "mammoth vs blackhawks",
-      "mammoth vs blackhawks news",
-      "mammoth vs blackhawks today"
-    ],
-    "tags": [
-      "mammoth vs blackhawks",
-      "us trends",
-      "sports",
-      "nhl.com"
-    ],
-    "title": "mammoth vs blackhawks: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Mammoth at Blackhawks projected lineups. \"mammoth vs blackhawks\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mammoth vs blackhawks\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NHL.com and national outlets.",
-      "Top reported coverage includes: \"Mammoth at Blackhawks projected lineups\" and \"Utah Mammoth vs Chicago Blackhawks Prediction, Picks & Odds | 12 Dec 2026\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: NHL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nhl.com/news/utah-mammoth-chicago-blackhawks-game-preview-december-12-2026",
-    "sponsored": false
-  },
-  {
-    "slug": "golden-knights-vs-maple-leafs-us-trend",
-    "category": "sports",
-    "focusKeyword": "golden knights vs maple leafs",
-    "secondaryKeywords": [
-      "golden knights vs maple leafs",
-      "golden knights vs maple leafs news",
-      "golden knights vs maple leafs today"
-    ],
-    "tags": [
-      "golden knights vs maple leafs",
-      "us trends",
-      "sports",
-      "nhl.com"
-    ],
-    "title": "golden knights vs maple leafs: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Golden Knights at Maple Leafs projected lineups. \"golden knights vs maple leafs\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"golden knights vs maple leafs\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NHL.com and national outlets.",
-      "Top reported coverage includes: \"Golden Knights at Maple Leafs projected lineups\" and \"Preview: Leafs host Vegas\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: NHL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nhl.com/news/vegas-golden-knights-toronto-maple-leafs-december-12-2026",
-    "sponsored": false
-  },
-  {
-    "slug": "ducks-vs-sabres-us-trend",
-    "category": "sports",
-    "focusKeyword": "ducks vs sabres",
-    "secondaryKeywords": [
-      "ducks vs sabres",
-      "ducks vs sabres news",
-      "ducks vs sabres today"
-    ],
-    "tags": [
-      "ducks vs sabres",
-      "us trends",
-      "sports",
-      "nhl.com"
-    ],
-    "title": "ducks vs sabres: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Sabres vs. Ducks | How to watch, lineup notes, and storylines. \"ducks vs sabres\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"ducks vs sabres\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NHL.com and national outlets.",
-      "Top reported coverage includes: \"Sabres vs. Ducks | How to watch, lineup notes, and storylines\" and \"Buffalo Sabres vs. Anaheim Ducks - Lineups, Injury Updates, And Game Notes\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: NHL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-anaheim-ducks-lineup-schneider",
-    "sponsored": false
-  },
-  {
-    "slug": "oilers-vs-senators-us-trend",
-    "category": "sports",
-    "focusKeyword": "oilers vs senators",
-    "secondaryKeywords": [
-      "oilers vs senators",
-      "oilers vs senators news",
-      "oilers vs senators today"
-    ],
-    "tags": [
-      "oilers vs senators",
-      "us trends",
-      "sports",
-      "nhl.com"
-    ],
-    "title": "oilers vs senators: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "NHL On Tap: Oilers, Senators put winning streaks on line. \"oilers vs senators\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"oilers vs senators\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NHL.com and national outlets.",
-      "Top reported coverage includes: \"NHL On Tap: Oilers, Senators put winning streaks on line\" and \"Edmonton Oilers vs Ottawa Senators Prediction, Picks & Odds | 12 Dec 2026\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: NHL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-12-2026",
-    "sponsored": false
-  },
-  {
-    "slug": "principal-financial-group-ceo-update-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "principal financial group ceo update",
-    "secondaryKeywords": [
-      "principal financial group ceo update",
-      "principal financial group ceo update news",
-      "principal financial group ceo update today"
-    ],
-    "tags": [
-      "principal financial group ceo update",
-      "us trends",
-      "entertainment",
-      "cnbc"
-    ],
-    "title": "principal financial group ceo update: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider. \"principal financial group ceo update\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"principal financial group ceo update\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CNBC and national outlets.",
-      "Top reported coverage includes: \"Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider\" and \"Employees at several large companies shut out from 401(k) access amid provider outage\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: CNBC.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-    "sponsored": false
-  },
-  {
-    "slug": "hornets-vs-wizards-us-trend",
-    "category": "sports",
-    "focusKeyword": "hornets vs wizards",
-    "secondaryKeywords": [
-      "hornets vs wizards",
-      "hornets vs wizards news",
-      "hornets vs wizards today"
-    ],
-    "tags": [
-      "hornets vs wizards",
-      "us trends",
-      "sports",
-      "bullets forever"
-    ],
-    "title": "hornets vs wizards: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Wizards look for 3rd straight win Saturday vs. Hornets. \"hornets vs wizards\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"hornets vs wizards\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from Bullets Forever and national outlets.",
-      "Top reported coverage includes: \"Wizards look for 3rd straight win Saturday vs. Hornets\" and \"Hornets vs Wizards Prediction, Pick, NBA Odds for Saturday, December 12\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 5000+ US searches.",
-      "Primary coverage: Bullets Forever.",
-      "Category: sports."
-    ],
-    "heatScore": 89,
-    "searchVolume": "5000+ Searches",
-    "searchNumeric": 5000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-12T23:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bulletsforever.com/washington-wizards-preview/74728/washington-wizards-charlotte-hornets-nba-game-preview",
+    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/heres-1-000-invested-sandisk-155001186.html",
     "sponsored": false
   }
 ];
