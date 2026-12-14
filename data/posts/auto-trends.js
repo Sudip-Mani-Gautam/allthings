@@ -1,329 +1,144 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-13T11:36:24.889Z
+ * Last synced: 2026-12-14T03:12:56.072Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "psv-vs-telstar-us-trend",
+    "slug": "pelicans-us-trend",
     "category": "sports",
-    "focusKeyword": "psv vs telstar",
+    "focusKeyword": "pelicans",
     "secondaryKeywords": [
-      "psv vs telstar",
-      "psv vs telstar news",
-      "psv vs telstar today"
+      "pelicans",
+      "pelicans news",
+      "pelicans today"
     ],
     "tags": [
-      "psv vs telstar",
+      "pelicans",
       "us trends",
       "sports",
-      "bbc"
+      "espn"
     ],
-    "title": "psv vs telstar: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "PSV vs Telstar: Dutch Eredivisie stats & head-to-head. \"psv vs telstar\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "pelicans: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans. \"pelicans\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"psv vs telstar\" surged across United States search engines today, reaching 200+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"PSV vs Telstar: Dutch Eredivisie stats & head-to-head\" and \"PSV vs Telstar Prediction, Betting Tips, Lineups & Odds | 13 Dec 2026\".",
+      "\"pelicans\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Lakers star Luka Doncic (calf) to miss game vs. Pelicans\" and \"Lakers hit with tough Luka Doncic injury status for Pelicans game\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: BBC.",
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: ESPN.",
       "Category: sports."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "publishedAt": "2026-12-14T02:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/sport/football/live/c9n70p6z2eydt",
+    "sourceUrl": "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
     "sponsored": false
   },
   {
-    "slug": "alarm-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "alarm",
-    "secondaryKeywords": [
-      "alarm",
-      "alarm news",
-      "alarm today"
-    ],
-    "tags": [
-      "alarm",
-      "us trends",
-      "entertainment",
-      "wcvb"
-    ],
-    "title": "alarm: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Two-alarm fire in Methuen. \"alarm\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"alarm\" surged across United States search engines today, reaching 200+ searches as readers followed updates from WCVB and national outlets.",
-      "Top reported coverage includes: \"Two-alarm fire in Methuen\" and \"Boston 25 News. . Dramatic drone video shows the devastating aftermath of a massive gas explosion that ripped apart a home in Methuen, Massachusetts.\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: WCVB.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.wcvb.com/article/two-alarm-fire-in-methuen/74686646",
-    "sponsored": false
-  },
-  {
-    "slug": "c-rtel-de-sinaloa-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "cártel de sinaloa",
-    "secondaryKeywords": [
-      "cártel de sinaloa",
-      "cártel de sinaloa news",
-      "cártel de sinaloa today"
-    ],
-    "tags": [
-      "cártel de sinaloa",
-      "us trends",
-      "entertainment",
-      "infobae"
-    ],
-    "title": "cártel de sinaloa: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Vinculan a “El Chapo Félix” de Los Mayos, entre sus cómplices había un menor de edad. \"cártel de sinaloa\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"cártel de sinaloa\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Infobae and national outlets.",
-      "Top reported coverage includes: \"Vinculan a “El Chapo Félix” de Los Mayos, entre sus cómplices había un menor de edad\" and \"Vinculan a proceso a “El Chapo Félix”, presunto jefe de sicarios de La Mayiza\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Infobae.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.infobae.com/mexico/2026/12/11/vinculan-a-el-chapo-felix-de-los-mayos-entre-sus-complices-habia-un-menor-de-edad/",
-    "sponsored": false
-  },
-  {
-    "slug": "powerball-winner-us-trend",
+    "slug": "piojo-alvarado-us-trend",
     "category": "sports",
-    "focusKeyword": "powerball winner",
+    "focusKeyword": "piojo alvarado",
     "secondaryKeywords": [
-      "powerball winner",
-      "powerball winner news",
-      "powerball winner today"
+      "piojo alvarado",
+      "piojo alvarado news",
+      "piojo alvarado today"
     ],
     "tags": [
-      "powerball winner",
+      "piojo alvarado",
       "us trends",
       "sports",
-      "democrat and chronicle"
+      "marca"
     ],
-    "title": "powerball winner: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Powerball winning numbers for Saturday, Dec. 12, 2026. \"powerball winner\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "piojo alvarado: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "¿Quién es Dayana Gómez, esposa del Piojo Alvarado? Así es la familia del jugador de Chivas. \"piojo alvarado\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"powerball winner\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Democrat and Chronicle and national outlets.",
-      "Top reported coverage includes: \"Powerball winning numbers for Saturday, Dec. 12, 2026\" and \"Lucky Powerball winner scores $128M jackpot. Where the ticket was sold\".",
+      "\"piojo alvarado\" surged across United States search engines today, reaching 500+ searches as readers followed updates from MARCA and national outlets.",
+      "Top reported coverage includes: \"¿Quién es Dayana Gómez, esposa del Piojo Alvarado? Así es la familia del jugador de Chivas\" and \"Antes de ser en figura de Chivas, Piojo Alvarado y su familia vendían frituras para pagar sus gastos; su mamá lo llevaba diario de Salamanca a Celaya a entrenar\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Democrat and Chronicle.",
+      "Search volume: 500+ US searches.",
+      "Primary coverage: MARCA.",
       "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "publishedAt": "2026-12-14T02:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.democratandchronicle.com/story/news/2026/12/12/powerball-winning-numbers-saturday-dec-12-2026/93205538007/",
+    "sourceUrl": "https://www.marca.com/mx/futbol/liga-mx/2026/12/14/dayana-gomez-esposa-piojo-alvarado-asi-familia-jugador-chivas.html",
     "sponsored": false
   },
   {
-    "slug": "melania-trump-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "melania trump",
-    "secondaryKeywords": [
-      "melania trump",
-      "melania trump news",
-      "melania trump today"
-    ],
-    "tags": [
-      "melania trump",
-      "us trends",
-      "entertainment",
-      "business insider"
-    ],
-    "title": "melania trump: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Trump Calls Melania Trump a &apos;Difficult Woman&apos; at White House Event. \"melania trump\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"melania trump\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Business Insider and national outlets.",
-      "Top reported coverage includes: \"Trump Calls Melania Trump a &apos;Difficult Woman&apos; at White House Event\" and \"This Is the Truth About Melania’s Bizarre Speech: Author\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Business Insider.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.businessinsider.com/donald-trump-melania-trump-difficult-woman-white-house-event-2026-12",
-    "sponsored": false
-  },
-  {
-    "slug": "tesla-stock-price-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "tesla stock price",
-    "secondaryKeywords": [
-      "tesla stock price",
-      "tesla stock price news",
-      "tesla stock price today"
-    ],
-    "tags": [
-      "tesla stock price",
-      "us trends",
-      "retail-deals",
-      "barron&apos;s"
-    ],
-    "title": "tesla stock price: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Tesla Stock Is Having a Terrible Week but It’s Worth Buying at This Level. \"tesla stock price\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"tesla stock price\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Barron&apos;s and national outlets.",
-      "Top reported coverage includes: \"Tesla Stock Is Having a Terrible Week but It’s Worth Buying at This Level\" and \"TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here&apos;s Why\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Barron&apos;s.",
-      "Category: retail-deals."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.barrons.com/articles/tesla-stock-price-buy-3882644c",
-    "sponsored": false
-  },
-  {
-    "slug": "canelo-lvarez-us-trend",
+    "slug": "joe-brady-us-trend",
     "category": "sports",
-    "focusKeyword": "canelo álvarez",
+    "focusKeyword": "joe brady",
     "secondaryKeywords": [
-      "canelo álvarez",
-      "canelo álvarez news",
-      "canelo álvarez today"
+      "joe brady",
+      "joe brady news",
+      "joe brady today"
     ],
     "tags": [
-      "canelo álvarez",
+      "joe brady",
       "us trends",
       "sports",
-      "espn deportes"
+      "buffalo bills"
     ],
-    "title": "canelo álvarez: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Canelo Álvarez y Turki Alalshikh preparan sorpresa para su regreso en 2027. \"canelo álvarez\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "joe brady: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Joe Brady Talks The Opportunity The Team Has Going Into Lambeau Field. \"joe brady\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"canelo álvarez\" surged across United States search engines today, reaching 100+ searches as readers followed updates from ESPN Deportes and national outlets.",
-      "Top reported coverage includes: \"Canelo Álvarez y Turki Alalshikh preparan sorpresa para su regreso en 2027\" and \"Canelo vs. Charlo en Japón y Benavidez vs. Usyk en México, los planes de Turki Alalshikh para 2027\".",
+      "\"joe brady\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Buffalo Bills and national outlets.",
+      "Top reported coverage includes: \"Joe Brady Talks The Opportunity The Team Has Going Into Lambeau Field\" and \"Joe Brady faces defining challenge in first season as Bills head coach\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: ESPN Deportes.",
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Buffalo Bills.",
       "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "publishedAt": "2026-12-14T02:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://espndeportes.espn.com/boxeo/nota/_/id/17625887/canelo-prepara-sorpresa-alalshikh",
+    "sourceUrl": "https://www.buffalobills.com/video/joe-brady-talks-the-opportunity-the-team-has-going-into-lambeau-field",
     "sponsored": false
   },
   {
-    "slug": "walmart-stock-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "walmart stock",
-    "secondaryKeywords": [
-      "walmart stock",
-      "walmart stock news",
-      "walmart stock today"
-    ],
-    "tags": [
-      "walmart stock",
-      "us trends",
-      "retail-deals",
-      "yahoo finance"
-    ],
-    "title": "walmart stock: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Walmart (WMT) Just Gave Investors Something To Think About. \"walmart stock\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"walmart stock\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo Finance and national outlets.",
-      "Top reported coverage includes: \"Walmart (WMT) Just Gave Investors Something To Think About\" and \"Walmart (WMT) Stock Looks Reasonable On Fresh Automation Expansion News\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Yahoo Finance.",
-      "Category: retail-deals."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html",
-    "sponsored": false
-  },
-  {
-    "slug": "hawks-vs-wizards-us-trend",
+    "slug": "jj-watt-us-trend",
     "category": "sports",
-    "focusKeyword": "hawks vs wizards",
+    "focusKeyword": "jj watt",
     "secondaryKeywords": [
-      "hawks vs wizards",
-      "hawks vs wizards news",
-      "hawks vs wizards today"
+      "jj watt",
+      "jj watt news",
+      "jj watt today"
     ],
     "tags": [
-      "hawks vs wizards",
+      "jj watt",
       "us trends",
       "sports",
-      "bleacher report"
+      "pittsburgh post-gazette"
     ],
-    "title": "hawks vs wizards: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "New Anthony Davis Trade Rumors Reveal Mystery Teams &apos;Lurking&apos; in Wizards Talks amid Hawks Buzz. \"hawks vs wizards\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jj watt: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Alex Highsmith and the Steelers are still miffed about those roughing the passer calls in the Texans game. \"jj watt\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"hawks vs wizards\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Bleacher Report and national outlets.",
-      "Top reported coverage includes: \"New Anthony Davis Trade Rumors Reveal Mystery Teams &apos;Lurking&apos; in Wizards Talks amid Hawks Buzz\" and \"Windhorst/MacMahon’s Latest: Davis, Herro, Randle, Sabonis, Powell\".",
+      "\"jj watt\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Pittsburgh Post-Gazette and national outlets.",
+      "Top reported coverage includes: \"Alex Highsmith and the Steelers are still miffed about those roughing the passer calls in the Texans game\" and \"Asked and Answered: Dec. 8\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: Bleacher Report.",
+      "Primary coverage: Pittsburgh Post-Gazette.",
       "Category: sports."
     ],
     "heatScore": 87,
@@ -331,46 +146,231 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "publishedAt": "2026-12-14T02:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://bleacherreport.com/articles/25543987-new-anthony-davis-trade-rumors-reveal-mystery-teams-lurking-wizards-talks-amid-hawks-buzz",
+    "sourceUrl": "https://www.post-gazette.com/sports/steelers/alex-highsmith-roughing-the-passer-2MNH2MMQJFFD3BEOIG5PEPIUTA/",
     "sponsored": false
   },
   {
-    "slug": "sndk-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "sndk",
+    "slug": "spurs-game-tonight-us-trend",
+    "category": "sports",
+    "focusKeyword": "spurs game tonight",
     "secondaryKeywords": [
-      "sndk",
-      "sndk news",
-      "sndk today"
+      "spurs game tonight",
+      "spurs game tonight news",
+      "spurs game tonight today"
     ],
     "tags": [
-      "sndk",
+      "spurs game tonight",
       "us trends",
-      "tech-gaming",
-      "yahoo finance"
+      "sports",
+      "espn"
     ],
-    "title": "sndk: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Here&apos;s What $1,000 Invested in Sandisk Could Be Worth by the End of 2030. \"sndk\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "spurs game tonight: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs. \"spurs game tonight\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"sndk\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo Finance and national outlets.",
-      "Top reported coverage includes: \"Here&apos;s What $1,000 Invested in Sandisk Could Be Worth by the End of 2030\" and \"Is Sandisk a Millionaire-Maker Stock for 2027?\".",
+      "\"spurs game tonight\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs\" and \"Tobias Harris expected to make Spurs debut Sunday vs. Clippers\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Yahoo Finance.",
-      "Category: tech-gaming."
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-13T11:20:00.000Z",
+    "publishedAt": "2026-12-14T02:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/heres-1-000-invested-sandisk-155001186.html",
+    "sourceUrl": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
+    "sponsored": false
+  },
+  {
+    "slug": "carter-bryant-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "carter bryant",
+    "secondaryKeywords": [
+      "carter bryant",
+      "carter bryant news",
+      "carter bryant today"
+    ],
+    "tags": [
+      "carter bryant",
+      "us trends",
+      "entertainment",
+      "yahoo sports"
+    ],
+    "title": "carter bryant: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Victor Wembanyama&apos;s transformation is complete — and he&apos;s out-dunking prime Shaq. \"carter bryant\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"carter bryant\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Victor Wembanyama&apos;s transformation is complete — and he&apos;s out-dunking prime Shaq\" and \"Victor Wembanyama 2026-27 Season Mix So Far\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-14T02:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/nba/article/victor-wembanyamas-transformation-is-complete--and-hes-out-dunking-prime-shaq-144613268.html",
+    "sponsored": false
+  },
+  {
+    "slug": "nicolas-iba-ez-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "nicolas ibañez",
+    "secondaryKeywords": [
+      "nicolas ibañez",
+      "nicolas ibañez news",
+      "nicolas ibañez today"
+    ],
+    "tags": [
+      "nicolas ibañez",
+      "us trends",
+      "entertainment",
+      "as méxico"
+    ],
+    "title": "nicolas ibañez: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Siete finales en diez torneos: Nicolás Ibáñez, el talismán del fútbol mexicano. \"nicolas ibañez\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nicolas ibañez\" surged across United States search engines today, reaching 200+ searches as readers followed updates from AS México and national outlets.",
+      "Top reported coverage includes: \"Siete finales en diez torneos: Nicolás Ibáñez, el talismán del fútbol mexicano\" and \"Nicolás Ibáñez, a un paso de igualar con Cruz Azul una hazaña que muy pocos consiguieron en la Liga MX\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: AS México.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-14T02:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://mexico.as.com/futbol/futbol-mexicano/siete-finales-en-diez-torneos-nicolas-ibanez-el-talisman-del-futbol-mexicano-f202612-n/",
+    "sponsored": false
+  },
+  {
+    "slug": "spurs-score-us-trend",
+    "category": "sports",
+    "focusKeyword": "spurs score",
+    "secondaryKeywords": [
+      "spurs score",
+      "spurs score news",
+      "spurs score today"
+    ],
+    "tags": [
+      "spurs score",
+      "us trends",
+      "sports",
+      "nba.com"
+    ],
+    "title": "spurs score: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary. \"spurs score\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"spurs score\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NBA.com and national outlets.",
+      "Top reported coverage includes: \"San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary\" and \"Celtics take Spurs to school, hang on to win NBA Cup championship\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: NBA.com.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-14T02:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nba.com/game/sas-vs-bos-0062600001",
+    "sponsored": false
+  },
+  {
+    "slug": "diego-campillo-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "diego campillo",
+    "secondaryKeywords": [
+      "diego campillo",
+      "diego campillo news",
+      "diego campillo today"
+    ],
+    "tags": [
+      "diego campillo",
+      "us trends",
+      "entertainment",
+      "espn deportes"
+    ],
+    "title": "diego campillo: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Cruz Azul: afición da emotiva despedida de La Noria. \"diego campillo\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"diego campillo\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN Deportes and national outlets.",
+      "Top reported coverage includes: \"Cruz Azul: afición da emotiva despedida de La Noria\" and \"Ditta deja emotiva carta a su padre: \"Desde el cielo me enviarás tu fuerza\"\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: ESPN Deportes.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-14T02:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17632631/cruz-azul-aficion-emotiva-despedida-la-noria-final-chivas",
+    "sponsored": false
+  },
+  {
+    "slug": "hilary-duff-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "hilary duff",
+    "secondaryKeywords": [
+      "hilary duff",
+      "hilary duff news",
+      "hilary duff today"
+    ],
+    "tags": [
+      "hilary duff",
+      "us trends",
+      "entertainment",
+      "newsbreak: local news & alerts"
+    ],
+    "title": "hilary duff: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Hilary Duff’s ‘No Pants’ Look At Jingle Ball Divides The Internet [VIDEOS]. \"hilary duff\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"hilary duff\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NewsBreak: Local News & Alerts and national outlets.",
+      "Top reported coverage includes: \"Hilary Duff’s ‘No Pants’ Look At Jingle Ball Divides The Internet [VIDEOS]\" and \"Hilary Duff Makeup Artist Reveals Her Jingle Ball Beauty Look\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: NewsBreak: Local News & Alerts.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-14T02:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.newsbreak.com/total-pro-sports-313944020/5067478297518-hilary-duff-s-no-pants-look-at-jingle-ball-divides-the-internet-videos",
     "sponsored": false
   }
 ];
