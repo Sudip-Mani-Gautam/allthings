@@ -1,70 +1,107 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-14T20:24:28.240Z
+ * Last synced: 2026-12-15T18:14:24.694Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "kate-middleton-christmas-appearance-compliment-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "kate middleton christmas appearance compliment",
+    "slug": "wsl-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "wsl",
     "secondaryKeywords": [
-      "kate middleton christmas appearance compliment",
-      "kate middleton christmas appearance compliment news",
-      "kate middleton christmas appearance compliment today"
+      "wsl",
+      "wsl news",
+      "wsl today"
     ],
     "tags": [
-      "kate middleton christmas appearance compliment",
+      "wsl",
       "us trends",
-      "entertainment",
-      "people.com"
+      "weather-alerts",
+      "surfline"
     ],
-    "title": "kate middleton christmas appearance compliment: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Watch Kate Middleton’s Response When Told She’s ‘Looking Beautiful’ at Christmas Service. \"kate middleton christmas appearance compliment\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "wsl: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Lexus Pipe Masters Official Forecast (Mon PM Update). \"wsl\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"kate middleton christmas appearance compliment\" surged across United States search engines today, reaching 200+ searches as readers followed updates from People.com and national outlets.",
-      "Top reported coverage includes: \"Watch Kate Middleton’s Response When Told She’s ‘Looking Beautiful’ at Christmas Service\" and \"Princess Kate wins hearts with warm response to singer’s compliment\".",
+      "\"wsl\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Surfline and national outlets.",
+      "Top reported coverage includes: \"Lexus Pipe Masters Official Forecast (Mon PM Update)\" and \"Beata Olsson makes WSL history in Liverpool win over Birmingham\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Surfline.",
+      "Category: weather-alerts."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.surfline.com/surf-news/lexus-pipe-masters-official-surf-forecast-wsl-event-more-xl-swell/5PqmV75zmYczqFfRhXgxob",
+    "sponsored": false
+  },
+  {
+    "slug": "west-indies-vs-pakistan-us-trend",
+    "category": "sports",
+    "focusKeyword": "west indies vs pakistan",
+    "secondaryKeywords": [
+      "west indies vs pakistan",
+      "west indies vs pakistan news",
+      "west indies vs pakistan today"
+    ],
+    "tags": [
+      "west indies vs pakistan",
+      "us trends",
+      "sports",
+      "cricinfo"
+    ],
+    "title": "west indies vs pakistan: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "SR Blues beat PR Blues, SR Blues won by 122 runs. \"west indies vs pakistan\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"west indies vs pakistan\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Cricinfo and national outlets.",
+      "Top reported coverage includes: \"SR Blues beat PR Blues, SR Blues won by 122 runs\" and \"Cricket Photos - DV vs GG, 29th Match Pictures\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: People.com.",
-      "Category: entertainment."
+      "Primary coverage: Cricinfo.",
+      "Category: sports."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-14T20:10:00.000Z",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://people.com/kate-middleton-reacts-told-looking-beautiful-christmas-service-12378399",
+    "sourceUrl": "https://www.cricinfo.com/series/quaid-e-azam-trophy-gold-2026-27-1561011/peshawar-region-blues-vs-sialkot-region-blues-final-1561042/live-cricket-score",
     "sponsored": false
   },
   {
-    "slug": "juventus-us-trend",
+    "slug": "europa-m-laga-us-trend",
     "category": "entertainment",
-    "focusKeyword": "juventus",
+    "focusKeyword": "europa - málaga",
     "secondaryKeywords": [
-      "juventus",
-      "juventus news",
-      "juventus today"
+      "europa - málaga",
+      "europa - málaga news",
+      "europa - málaga today"
     ],
     "tags": [
-      "juventus",
+      "europa - málaga",
       "us trends",
       "entertainment",
-      "la repubblica"
+      "diario as"
     ],
-    "title": "juventus: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Juventus - Monza (0-0) Serie A 2026. \"juventus\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "europa - málaga: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "CE Europa - Málaga CF, en directo: tercera ronda de Copa del Rey, hoy en vivo. \"europa - málaga\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"juventus\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from la Repubblica and national outlets.",
-      "Top reported coverage includes: \"Juventus - Monza (0-0) Serie A 2026\" and \"LIVE Juve-Monza, le ufficiali: Spalletti con Woltemade, Juric si affida a Varela\".",
+      "\"europa - málaga\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Diario AS and national outlets.",
+      "Top reported coverage includes: \"CE Europa - Málaga CF, en directo: tercera ronda de Copa del Rey, hoy en vivo\" and \"Larrubia y Alfonso Herrero, fuera de la convocatoria de Bravo para el partido contra el Europa\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: la Repubblica.",
+      "Primary coverage: Diario AS.",
       "Category: entertainment."
     ],
     "heatScore": 87,
@@ -72,142 +109,142 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-14T19:50:00.000Z",
+    "publishedAt": "2026-12-15T17:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/",
+    "sourceUrl": "https://as.com/futbol/copa_del_rey/ce-europa-malaga-cf-en-directo-tercera-ronda-de-copa-del-rey-hoy-en-vivo-f202612-d/",
     "sponsored": false
   },
   {
-    "slug": "benfica-braga-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "benfica - braga",
+    "slug": "max-preps-us-trend",
+    "category": "sports",
+    "focusKeyword": "max preps",
     "secondaryKeywords": [
-      "benfica - braga",
-      "benfica - braga news",
-      "benfica - braga today"
+      "max preps",
+      "max preps news",
+      "max preps today"
     ],
     "tags": [
-      "benfica - braga",
+      "max preps",
+      "us trends",
+      "sports",
+      "los angeles times"
+    ],
+    "title": "max preps: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Prep Rally: Reviewing the big wins by St. John Bosco and Long Beach Poly. \"max preps\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"max preps\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Los Angeles Times and national outlets.",
+      "Top reported coverage includes: \"Prep Rally: Reviewing the big wins by St. John Bosco and Long Beach Poly\" and \"De La Salle’s hopes dashed by St. John Bosco’s speed in state championship game\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Los Angeles Times.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-15T17:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.latimes.com/sports/highschool/newsletter/2026-12-14/high-school-football-state-finals",
+    "sponsored": false
+  },
+  {
+    "slug": "zamora-real-betis-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "zamora - real betis",
+    "secondaryKeywords": [
+      "zamora - real betis",
+      "zamora - real betis news",
+      "zamora - real betis today"
+    ],
+    "tags": [
+      "zamora - real betis",
       "us trends",
       "entertainment",
-      "a bola"
+      "la tercera"
     ],
-    "title": "benfica - braga: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Benfica-SC Braga: noite de jogo grande no Estádio da Luz. \"benfica - braga\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "zamora - real betis: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "En vivo: el Betis de Manuel Pellegrini se enfrenta al Zamora por la Copa del Rey. \"zamora - real betis\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"benfica - braga\" surged across United States search engines today, reaching 500+ searches as readers followed updates from A Bola and national outlets.",
-      "Top reported coverage includes: \"Benfica-SC Braga: noite de jogo grande no Estádio da Luz\" and \"Benfica obrigado a vencer Sporting Braga para manter distância para o líder\".",
+      "\"zamora - real betis\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from La Tercera and national outlets.",
+      "Top reported coverage includes: \"En vivo: el Betis de Manuel Pellegrini se enfrenta al Zamora por la Copa del Rey\" and \"Autobuses especiales en Zamora esta tarde por la Copa del Rey: consulta los horarios\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: A Bola.",
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: La Tercera.",
       "Category: entertainment."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-14T19:50:00.000Z",
+    "publishedAt": "2026-12-15T17:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.abola.pt/futebol/jogo/benfica-sc-braga-11216373/liveblog",
+    "sourceUrl": "https://www.latercera.com/el-deportivo/noticia/en-vivo-el-betis-de-manuel-pellegrini-se-enfrenta-al-zamora-por-la-copa-del-rey/",
     "sponsored": false
   },
   {
-    "slug": "juventus-fc-us-trend",
-    "category": "sports",
-    "focusKeyword": "juventus fc",
+    "slug": "ai-scientists-criticize-sam-altman-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "ai scientists criticize sam altman",
     "secondaryKeywords": [
-      "juventus fc",
-      "juventus fc news",
-      "juventus fc today"
+      "ai scientists criticize sam altman",
+      "ai scientists criticize sam altman news",
+      "ai scientists criticize sam altman today"
     ],
     "tags": [
-      "juventus fc",
+      "ai scientists criticize sam altman",
       "us trends",
-      "sports",
-      "yahoo sports"
+      "tech-gaming",
+      "futurism"
     ],
-    "title": "juventus fc: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Spalletti: ‘A pleasure to see Kenan Yildiz, Juventus attacking potential not normal’. \"juventus fc\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ai scientists criticize sam altman: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \"Grabbed\" the Tech and Warped It to Their Own Purposes. \"ai scientists criticize sam altman\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"juventus fc\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Spalletti: ‘A pleasure to see Kenan Yildiz, Juventus attacking potential not normal’\" and \"Yildiz back in Juventus squad, but seven miss Monza clash\".",
+      "\"ai scientists criticize sam altman\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Futurism and national outlets.",
+      "Top reported coverage includes: \"Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \"Grabbed\" the Tech and Warped It to Their Own Purposes\" and \"Jordan and LeCun tear into Altman and Amodei over AI doomsday hypocrisy at Paris summit\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: sports."
+      "Primary coverage: Futurism.",
+      "Category: tech-gaming."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-14T19:50:00.000Z",
+    "publishedAt": "2026-12-15T17:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/soccer/articles/spalletti-pleasure-see-kenan-yildiz-194100392.html",
+    "sourceUrl": "https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman",
     "sponsored": false
   },
   {
-    "slug": "benfica-vs-braga-us-trend",
+    "slug": "nba-all-star-voting-us-trend",
     "category": "sports",
-    "focusKeyword": "benfica vs braga",
+    "focusKeyword": "nba all star voting",
     "secondaryKeywords": [
-      "benfica vs braga",
-      "benfica vs braga news",
-      "benfica vs braga today"
+      "nba all star voting",
+      "nba all star voting news",
+      "nba all star voting today"
     ],
     "tags": [
-      "benfica vs braga",
-      "us trends",
-      "sports",
-      "vavel.com"
-    ],
-    "title": "benfica vs braga: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Benfica vs Braga LIVE, Latest Score, Goals and Primeira Liga Updates. \"benfica vs braga\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"benfica vs braga\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from VAVEL.com and national outlets.",
-      "Top reported coverage includes: \"Benfica vs Braga LIVE, Latest Score, Goals and Primeira Liga Updates\" and \"Vangelis Pavlidis aims to break Benfica&apos;s Braga jinx\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: VAVEL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-14T19:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.vavel.com/en-us/soccer/2026/12/14/1283593-benfica-vs-braga-live-score-primeira-liga.html",
-    "sponsored": false
-  },
-  {
-    "slug": "ryan-williams-us-trend",
-    "category": "sports",
-    "focusKeyword": "ryan williams",
-    "secondaryKeywords": [
-      "ryan williams",
-      "ryan williams news",
-      "ryan williams today"
-    ],
-    "tags": [
-      "ryan williams",
+      "nba all star voting",
       "us trends",
       "sports",
       "espn"
     ],
-    "title": "ryan williams: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Alabama star WR Ryan Coleman-Williams to forgo eligibility, enter 2027 NFL draft. \"ryan williams\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "nba all star voting: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game. \"nba all star voting\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"ryan williams\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Alabama star WR Ryan Coleman-Williams to forgo eligibility, enter 2027 NFL draft\" and \"Alabama captain will play in Gasparilla Bowl vs. Cincinnati: Report\".",
+      "\"nba all star voting\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game\" and \"Voting for 2027 NBA All-Star Game set to tip off on December 15\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
@@ -220,110 +257,110 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-14T19:40:00.000Z",
+    "publishedAt": "2026-12-15T17:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50782146/alabama-ryan-coleman-williams-declares-2027-nfl-draft",
+    "sourceUrl": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
     "sponsored": false
   },
   {
-    "slug": "gta-6-ps5-discount-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "gta 6 ps5 discount",
+    "slug": "the-sticks-netflix-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "the sticks netflix",
     "secondaryKeywords": [
-      "gta 6 ps5 discount",
-      "gta 6 ps5 discount news",
-      "gta 6 ps5 discount today"
+      "the sticks netflix",
+      "the sticks netflix news",
+      "the sticks netflix today"
     ],
     "tags": [
-      "gta 6 ps5 discount",
+      "the sticks netflix",
       "us trends",
-      "retail-deals",
-      "lifehacker"
+      "tech-gaming",
+      "deadline"
     ],
-    "title": "gta 6 ps5 discount: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "GTA 6 Just Got Its First Discount Before Christmas. \"gta 6 ps5 discount\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "the sticks netflix: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘The Sticks’: YA Hockey Series Sets Netflix Release Date; First Photos & Trailer. \"the sticks netflix\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"gta 6 ps5 discount\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Lifehacker and national outlets.",
-      "Top reported coverage includes: \"GTA 6 Just Got Its First Discount Before Christmas\" and \"&apos;GTA 6&apos; finally gets a true price drop on PS5 — save $10 now at Woot\".",
+      "\"the sticks netflix\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Deadline and national outlets.",
+      "Top reported coverage includes: \"‘The Sticks’: YA Hockey Series Sets Netflix Release Date; First Photos & Trailer\" and \"Michelle Monaghan Leads A High School Hockey Team Following Tragedy in First Trailer for ‘The Sticks’\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Deadline.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-15T17:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://deadline.com/gallery/the-sticks-release-date-netflix-photos-trailer/",
+    "sponsored": false
+  },
+  {
+    "slug": "greta-gerwig-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "greta gerwig",
+    "secondaryKeywords": [
+      "greta gerwig",
+      "greta gerwig news",
+      "greta gerwig today"
+    ],
+    "tags": [
+      "greta gerwig",
+      "us trends",
+      "tech-gaming",
+      "ars technica"
+    ],
+    "title": "greta gerwig: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "A majestic Aslan is front and center in new Magician’s Nephew trailer. \"greta gerwig\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"greta gerwig\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Ars Technica and national outlets.",
+      "Top reported coverage includes: \"A majestic Aslan is front and center in new Magician’s Nephew trailer\" and \"‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Lifehacker.",
-      "Category: retail-deals."
+      "Primary coverage: Ars Technica.",
+      "Category: tech-gaming."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-14T19:30:00.000Z",
+    "publishedAt": "2026-12-15T17:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://lifehacker.com/entertainment/gta-6-just-got-its-first-discount-before-christmas",
+    "sourceUrl": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
     "sponsored": false
   },
   {
-    "slug": "blake-miller-us-trend",
+    "slug": "galleri-us-trend",
     "category": "entertainment",
-    "focusKeyword": "blake miller",
+    "focusKeyword": "galleri",
     "secondaryKeywords": [
-      "blake miller",
-      "blake miller news",
-      "blake miller today"
+      "galleri",
+      "galleri news",
+      "galleri today"
     ],
     "tags": [
-      "blake miller",
+      "galleri",
       "us trends",
       "entertainment",
-      "espn"
+      "the new york times"
     ],
-    "title": "blake miller: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Lions right tackle Miller to miss six weeks with knee injury. \"blake miller\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "galleri: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "F.D.A. Approves Blood Test for Detecting Cancer. \"galleri\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"blake miller\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Lions right tackle Miller to miss six weeks with knee injury\" and \"With Blake Miller’s knee injury, Lions will be without both starting offensive tackles\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-14T19:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
-    "sponsored": false
-  },
-  {
-    "slug": "rcd-espanyol-celta-de-vigo-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "rcd espanyol - celta de vigo",
-    "secondaryKeywords": [
-      "rcd espanyol - celta de vigo",
-      "rcd espanyol - celta de vigo news",
-      "rcd espanyol - celta de vigo today"
-    ],
-    "tags": [
-      "rcd espanyol - celta de vigo",
-      "us trends",
-      "entertainment",
-      "marca"
-    ],
-    "title": "rcd espanyol - celta de vigo: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Espanyol - Celta en directo | Última hora de LALIGA EA Sports en vivo hoy. \"rcd espanyol - celta de vigo\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"rcd espanyol - celta de vigo\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from MARCA and national outlets.",
-      "Top reported coverage includes: \"Espanyol - Celta en directo | Última hora de LALIGA EA Sports en vivo hoy\" and \"Claudio Giráldez: “Las lesiones no deben servirnos de excusa”\".",
+      "\"galleri\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"F.D.A. Approves Blood Test for Detecting Cancer\" and \"FDA grants first approval to multicancer test for people 50 and older\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: MARCA.",
+      "Primary coverage: The New York Times.",
       "Category: entertainment."
     ],
     "heatScore": 88,
@@ -331,46 +368,9 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-14T19:20:00.000Z",
+    "publishedAt": "2026-12-15T17:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.marca.com/futbol/laliga-ea-sports/espanyol-celta/2026/12/14/01_0101_20261214_177_176-directo.html",
-    "sponsored": false
-  },
-  {
-    "slug": "espanyol-vs-celta-us-trend",
-    "category": "sports",
-    "focusKeyword": "espanyol vs celta",
-    "secondaryKeywords": [
-      "espanyol vs celta",
-      "espanyol vs celta news",
-      "espanyol vs celta today"
-    ],
-    "tags": [
-      "espanyol vs celta",
-      "us trends",
-      "sports",
-      "bbc"
-    ],
-    "title": "espanyol vs celta: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Espanyol vs Celta Vigo: Spanish La Liga stats & head-to-head. \"espanyol vs celta\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"espanyol vs celta\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"Espanyol vs Celta Vigo: Spanish La Liga stats & head-to-head\" and \"Urko and Hinojo return to Espanyol&apos;s squad to face Celta\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: BBC.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-14T19:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
+    "sourceUrl": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
     "sponsored": false
   }
 ];
