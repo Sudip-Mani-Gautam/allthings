@@ -1,65 +1,65 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-15T18:14:24.694Z
+ * Last synced: 2026-12-16T09:06:49.134Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "wsl-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "wsl",
+    "slug": "nyt-spelling-bee-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "nyt spelling bee",
     "secondaryKeywords": [
-      "wsl",
-      "wsl news",
-      "wsl today"
+      "nyt spelling bee",
+      "nyt spelling bee news",
+      "nyt spelling bee today"
     ],
     "tags": [
-      "wsl",
+      "nyt spelling bee",
       "us trends",
-      "weather-alerts",
-      "surfline"
+      "entertainment",
+      "the new york times"
     ],
-    "title": "wsl: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Lexus Pipe Masters Official Forecast (Mon PM Update). \"wsl\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "nyt spelling bee: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "NYT Spelling Bee Answers for December 16, 2026. \"nyt spelling bee\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"wsl\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Surfline and national outlets.",
-      "Top reported coverage includes: \"Lexus Pipe Masters Official Forecast (Mon PM Update)\" and \"Beata Olsson makes WSL history in Liverpool win over Birmingham\".",
+      "\"nyt spelling bee\" surged across United States search engines today, reaching 100+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"NYT Spelling Bee Answers for December 16, 2026\" and \"New York Times Opens Spelling Bee Forum for December 12\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Surfline.",
-      "Category: weather-alerts."
+      "Search volume: 100+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: entertainment."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "publishedAt": "2026-12-16T08:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.surfline.com/surf-news/lexus-pipe-masters-official-surf-forecast-wsl-event-more-xl-swell/5PqmV75zmYczqFfRhXgxob",
+    "sourceUrl": "https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html",
     "sponsored": false
   },
   {
-    "slug": "west-indies-vs-pakistan-us-trend",
+    "slug": "india-vs-south-africa-us-trend",
     "category": "sports",
-    "focusKeyword": "west indies vs pakistan",
+    "focusKeyword": "india vs south africa",
     "secondaryKeywords": [
-      "west indies vs pakistan",
-      "west indies vs pakistan news",
-      "west indies vs pakistan today"
+      "india vs south africa",
+      "india vs south africa news",
+      "india vs south africa today"
     ],
     "tags": [
-      "west indies vs pakistan",
+      "india vs south africa",
       "us trends",
       "sports",
       "cricinfo"
     ],
-    "title": "west indies vs pakistan: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "SR Blues beat PR Blues, SR Blues won by 122 runs. \"west indies vs pakistan\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "india vs south africa: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "SA, India clash in ODIs for the first time since 2025 World Cup final. \"india vs south africa\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"west indies vs pakistan\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Cricinfo and national outlets.",
-      "Top reported coverage includes: \"SR Blues beat PR Blues, SR Blues won by 122 runs\" and \"Cricket Photos - DV vs GG, 29th Match Pictures\".",
+      "\"india vs south africa\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Cricinfo and national outlets.",
+      "Top reported coverage includes: \"SA, India clash in ODIs for the first time since 2025 World Cup final\" and \"This Indian team is known to respond to challenges: Amol Muzumdar\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
@@ -72,305 +72,305 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "publishedAt": "2026-12-16T08:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cricinfo.com/series/quaid-e-azam-trophy-gold-2026-27-1561011/peshawar-region-blues-vs-sialkot-region-blues-final-1561042/live-cricket-score",
+    "sourceUrl": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
     "sponsored": false
   },
   {
-    "slug": "europa-m-laga-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "europa - málaga",
+    "slug": "week-15-defense-rankings-us-trend",
+    "category": "sports",
+    "focusKeyword": "week 15 defense rankings",
     "secondaryKeywords": [
-      "europa - málaga",
-      "europa - málaga news",
-      "europa - málaga today"
+      "week 15 defense rankings",
+      "week 15 defense rankings news",
+      "week 15 defense rankings today"
     ],
     "tags": [
-      "europa - málaga",
+      "week 15 defense rankings",
       "us trends",
-      "entertainment",
-      "diario as"
+      "sports",
+      "nfl.com"
     ],
-    "title": "europa - málaga: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "CE Europa - Málaga CF, en directo: tercera ronda de Copa del Rey, hoy en vivo. \"europa - málaga\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "week 15 defense rankings: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "2026 NFL fantasy football waiver wire, Week 15: QB Cam Ward, WR Ted Hurst III among top 15 targets. \"week 15 defense rankings\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"europa - málaga\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Diario AS and national outlets.",
-      "Top reported coverage includes: \"CE Europa - Málaga CF, en directo: tercera ronda de Copa del Rey, hoy en vivo\" and \"Larrubia y Alfonso Herrero, fuera de la convocatoria de Bravo para el partido contra el Europa\".",
+      "\"week 15 defense rankings\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NFL.com and national outlets.",
+      "Top reported coverage includes: \"2026 NFL fantasy football waiver wire, Week 15: QB Cam Ward, WR Ted Hurst III among top 15 targets\" and \"Fantasy Football Quarterback Rankings: Week 15 2026\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: Diario AS.",
-      "Category: entertainment."
+      "Primary coverage: NFL.com.",
+      "Category: sports."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-15T17:50:00.000Z",
+    "publishedAt": "2026-12-16T08:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://as.com/futbol/copa_del_rey/ce-europa-malaga-cf-en-directo-tercera-ronda-de-copa-del-rey-hoy-en-vivo-f202612-d/",
+    "sourceUrl": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
     "sponsored": false
   },
   {
-    "slug": "max-preps-us-trend",
+    "slug": "ind-vs-sl-us-trend",
     "category": "sports",
-    "focusKeyword": "max preps",
+    "focusKeyword": "ind vs sl",
     "secondaryKeywords": [
-      "max preps",
-      "max preps news",
-      "max preps today"
+      "ind vs sl",
+      "ind vs sl news",
+      "ind vs sl today"
     ],
     "tags": [
-      "max preps",
+      "ind vs sl",
       "us trends",
       "sports",
-      "los angeles times"
+      "cricinfo"
     ],
-    "title": "max preps: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Prep Rally: Reviewing the big wins by St. John Bosco and Long Beach Poly. \"max preps\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ind vs sl: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win. \"ind vs sl\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"max preps\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Los Angeles Times and national outlets.",
-      "Top reported coverage includes: \"Prep Rally: Reviewing the big wins by St. John Bosco and Long Beach Poly\" and \"De La Salle’s hopes dashed by St. John Bosco’s speed in state championship game\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Los Angeles Times.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-15T17:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.latimes.com/sports/highschool/newsletter/2026-12-14/high-school-football-state-finals",
-    "sponsored": false
-  },
-  {
-    "slug": "zamora-real-betis-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "zamora - real betis",
-    "secondaryKeywords": [
-      "zamora - real betis",
-      "zamora - real betis news",
-      "zamora - real betis today"
-    ],
-    "tags": [
-      "zamora - real betis",
-      "us trends",
-      "entertainment",
-      "la tercera"
-    ],
-    "title": "zamora - real betis: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "En vivo: el Betis de Manuel Pellegrini se enfrenta al Zamora por la Copa del Rey. \"zamora - real betis\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"zamora - real betis\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from La Tercera and national outlets.",
-      "Top reported coverage includes: \"En vivo: el Betis de Manuel Pellegrini se enfrenta al Zamora por la Copa del Rey\" and \"Autobuses especiales en Zamora esta tarde por la Copa del Rey: consulta los horarios\".",
+      "\"ind vs sl\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from Cricinfo and national outlets.",
+      "Top reported coverage includes: \"IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win\" and \"Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 5000+ US searches.",
-      "Primary coverage: La Tercera.",
-      "Category: entertainment."
+      "Primary coverage: Cricinfo.",
+      "Category: sports."
     ],
     "heatScore": 89,
     "searchVolume": "5000+ Searches",
     "searchNumeric": 5000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-15T17:30:00.000Z",
+    "publishedAt": "2026-12-16T08:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.latercera.com/el-deportivo/noticia/en-vivo-el-betis-de-manuel-pellegrini-se-enfrenta-al-zamora-por-la-copa-del-rey/",
+    "sourceUrl": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
     "sponsored": false
   },
   {
-    "slug": "ai-scientists-criticize-sam-altman-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "ai scientists criticize sam altman",
+    "slug": "cbs-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "cbs",
     "secondaryKeywords": [
-      "ai scientists criticize sam altman",
-      "ai scientists criticize sam altman news",
-      "ai scientists criticize sam altman today"
+      "cbs",
+      "cbs news",
+      "cbs today"
     ],
     "tags": [
-      "ai scientists criticize sam altman",
+      "cbs",
       "us trends",
-      "tech-gaming",
-      "futurism"
+      "entertainment",
+      "the new york times"
     ],
-    "title": "ai scientists criticize sam altman: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \"Grabbed\" the Tech and Warped It to Their Own Purposes. \"ai scientists criticize sam altman\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "cbs: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’. \"cbs\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"ai scientists criticize sam altman\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Futurism and national outlets.",
-      "Top reported coverage includes: \"Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \"Grabbed\" the Tech and Warped It to Their Own Purposes\" and \"Jordan and LeCun tear into Altman and Amodei over AI doomsday hypocrisy at Paris summit\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Futurism.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-15T17:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman",
-    "sponsored": false
-  },
-  {
-    "slug": "nba-all-star-voting-us-trend",
-    "category": "sports",
-    "focusKeyword": "nba all star voting",
-    "secondaryKeywords": [
-      "nba all star voting",
-      "nba all star voting news",
-      "nba all star voting today"
-    ],
-    "tags": [
-      "nba all star voting",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "nba all star voting: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game. \"nba all star voting\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"nba all star voting\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game\" and \"Voting for 2027 NBA All-Star Game set to tip off on December 15\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-15T17:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
-    "sponsored": false
-  },
-  {
-    "slug": "the-sticks-netflix-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "the sticks netflix",
-    "secondaryKeywords": [
-      "the sticks netflix",
-      "the sticks netflix news",
-      "the sticks netflix today"
-    ],
-    "tags": [
-      "the sticks netflix",
-      "us trends",
-      "tech-gaming",
-      "deadline"
-    ],
-    "title": "the sticks netflix: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "‘The Sticks’: YA Hockey Series Sets Netflix Release Date; First Photos & Trailer. \"the sticks netflix\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"the sticks netflix\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Deadline and national outlets.",
-      "Top reported coverage includes: \"‘The Sticks’: YA Hockey Series Sets Netflix Release Date; First Photos & Trailer\" and \"Michelle Monaghan Leads A High School Hockey Team Following Tragedy in First Trailer for ‘The Sticks’\".",
+      "\"cbs\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’\" and \"&apos;60 Minutes&apos; Ratings Dips Tied to Negative Views on CBS News Changes\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Deadline.",
-      "Category: tech-gaming."
+      "Primary coverage: The New York Times.",
+      "Category: entertainment."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-15T17:30:00.000Z",
+    "publishedAt": "2026-12-16T08:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://deadline.com/gallery/the-sticks-release-date-netflix-photos-trailer/",
+    "sourceUrl": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
     "sponsored": false
   },
   {
-    "slug": "greta-gerwig-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "greta gerwig",
+    "slug": "jeep-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "jeep",
     "secondaryKeywords": [
-      "greta gerwig",
-      "greta gerwig news",
-      "greta gerwig today"
+      "jeep",
+      "jeep news",
+      "jeep today"
     ],
     "tags": [
-      "greta gerwig",
+      "jeep",
       "us trends",
-      "tech-gaming",
-      "ars technica"
+      "entertainment",
+      "edmunds"
     ],
-    "title": "greta gerwig: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "A majestic Aslan is front and center in new Magician’s Nephew trailer. \"greta gerwig\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jeep: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Stellantis to Pause Production at Nine North American Plants. \"jeep\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"greta gerwig\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Ars Technica and national outlets.",
-      "Top reported coverage includes: \"A majestic Aslan is front and center in new Magician’s Nephew trailer\" and \"‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed\".",
+      "\"jeep\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Edmunds and national outlets.",
+      "Top reported coverage includes: \"Stellantis to Pause Production at Nine North American Plants\" and \"Stellantis cutting Q1 production across North America to reduce inventory\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Edmunds.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-16T08:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+    "sponsored": false
+  },
+  {
+    "slug": "uday-saharan-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "uday saharan",
+    "secondaryKeywords": [
+      "uday saharan",
+      "uday saharan news",
+      "uday saharan today"
+    ],
+    "tags": [
+      "uday saharan",
+      "us trends",
+      "entertainment",
+      "inshorts"
+    ],
+    "title": "uday saharan: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "22-year-old Uday Saharan sold for 2,033% above his base price | To follow the auction live | Inshorts. \"uday saharan\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"uday saharan\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Inshorts and national outlets.",
+      "Top reported coverage includes: \"22-year-old Uday Saharan sold for 2,033% above his base price | To follow the auction live | Inshorts\" and \"IPL auction 2027 live updates: KKR buy Nehal Wadhera for Rs 6 crore; U19 star Uday Saharan joins LSG for Rs 6.4 crore\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Ars Technica.",
-      "Category: tech-gaming."
+      "Primary coverage: Inshorts.",
+      "Category: entertainment."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-15T17:20:00.000Z",
+    "publishedAt": "2026-12-16T07:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+    "sourceUrl": "https://inshorts.com/en/news/22-year-old-uday-saharan-sold-for-2-033--above-his-base-price-1797408487634",
     "sponsored": false
   },
   {
-    "slug": "galleri-us-trend",
+    "slug": "shameless-us-trend",
     "category": "entertainment",
-    "focusKeyword": "galleri",
+    "focusKeyword": "shameless",
     "secondaryKeywords": [
-      "galleri",
-      "galleri news",
-      "galleri today"
+      "shameless",
+      "shameless news",
+      "shameless today"
     ],
     "tags": [
-      "galleri",
+      "shameless",
       "us trends",
       "entertainment",
-      "the new york times"
+      "i love manchester"
     ],
-    "title": "galleri: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "F.D.A. Approves Blood Test for Detecting Cancer. \"galleri\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "shameless: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "A Shameless Night: Evening with the Cast + Q&A | Stockport Plaza. \"shameless\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"galleri\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"F.D.A. Approves Blood Test for Detecting Cancer\" and \"FDA grants first approval to multicancer test for people 50 and older\".",
+      "\"shameless\" surged across United States search engines today, reaching 100+ searches as readers followed updates from I Love Manchester and national outlets.",
+      "Top reported coverage includes: \"A Shameless Night: Evening with the Cast + Q&A | Stockport Plaza\" and \"Warrington actor who starred in cult classic series to join live reunion show\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: The New York Times.",
+      "Search volume: 100+ US searches.",
+      "Primary coverage: I Love Manchester.",
       "Category: entertainment."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-15T17:10:00.000Z",
+    "publishedAt": "2026-12-16T07:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+    "sourceUrl": "https://ilovemanchester.com/event/a-shameless-night-evening-with-the-cast-stockport",
+    "sponsored": false
+  },
+  {
+    "slug": "nvidia-ceo-jensen-huang-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "nvidia ceo jensen huang",
+    "secondaryKeywords": [
+      "nvidia ceo jensen huang",
+      "nvidia ceo jensen huang news",
+      "nvidia ceo jensen huang today"
+    ],
+    "tags": [
+      "nvidia ceo jensen huang",
+      "us trends",
+      "tech-gaming",
+      "the new york times"
+    ],
+    "title": "nvidia ceo jensen huang: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns. \"nvidia ceo jensen huang\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nvidia ceo jensen huang\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns\" and \"Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-16T07:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+    "sponsored": false
+  },
+  {
+    "slug": "hugh-jackman-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "hugh jackman",
+    "secondaryKeywords": [
+      "hugh jackman",
+      "hugh jackman news",
+      "hugh jackman today"
+    ],
+    "tags": [
+      "hugh jackman",
+      "us trends",
+      "retail-deals",
+      "mansion global"
+    ],
+    "title": "hugh jackman: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Hugh Jackman Seals the Deal on the $28.75 Million Sale of His Manhattan Apartment. \"hugh jackman\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"hugh jackman\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Mansion Global and national outlets.",
+      "Top reported coverage includes: \"Hugh Jackman Seals the Deal on the $28.75 Million Sale of His Manhattan Apartment\" and \"Hugh Jackman and ex-wife finally sell New York apartment after four years on market\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Mansion Global.",
+      "Category: retail-deals."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-16T07:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.mansionglobal.com/articles/hugh-jackman-seals-the-deal-on-the-28-75-million-sale-of-his-manhattan-apartment-8ac2f3de",
     "sponsored": false
   }
 ];
