@@ -1,70 +1,144 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-17T14:51:15.047Z
+ * Last synced: 2026-12-17T20:16:16.579Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "al-riyadh-vs-al-ittihad-us-trend",
-    "category": "sports",
-    "focusKeyword": "al-riyadh vs al-ittihad",
+    "slug": "fraudulent-security-clearances-scheme-charges-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "fraudulent security clearances scheme charges",
     "secondaryKeywords": [
-      "al-riyadh vs al-ittihad",
-      "al-riyadh vs al-ittihad news",
-      "al-riyadh vs al-ittihad today"
+      "fraudulent security clearances scheme charges",
+      "fraudulent security clearances scheme charges news",
+      "fraudulent security clearances scheme charges today"
     ],
     "tags": [
-      "al-riyadh vs al-ittihad",
+      "fraudulent security clearances scheme charges",
       "us trends",
-      "sports",
-      "the stats zone"
+      "entertainment",
+      "nbc news"
     ],
-    "title": "al-riyadh vs al-ittihad: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Al Riyadh vs Al Ittihad Preview & Prediction. \"al-riyadh vs al-ittihad\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "fraudulent security clearances scheme charges: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "5 charged in massive scheme to sell access to U.S. national security clearances. \"fraudulent security clearances scheme charges\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"al-riyadh vs al-ittihad\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Stats Zone and national outlets.",
-      "Top reported coverage includes: \"Al Riyadh vs Al Ittihad Preview & Prediction\" and \"Richard Ríos eyes return from ankle injury at Al Ittihad\".",
+      "\"fraudulent security clearances scheme charges\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NBC News and national outlets.",
+      "Top reported coverage includes: \"5 charged in massive scheme to sell access to U.S. national security clearances\" and \"DOJ charges 5 in alleged corruption scheme selling access to security clearances\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: NBC News.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T19:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
+    "sponsored": false
+  },
+  {
+    "slug": "jordan-porter-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "jordan porter",
+    "secondaryKeywords": [
+      "jordan porter",
+      "jordan porter news",
+      "jordan porter today"
+    ],
+    "tags": [
+      "jordan porter",
+      "us trends",
+      "entertainment",
+      "abc11 news"
+    ],
+    "title": "jordan porter: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Jordan Porter trial: Jury deliberates fate of man charged with killing Tyler, Susan, son Miles Campbell in Memorial Day 2024 crash. \"jordan porter\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"jordan porter\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ABC11 News and national outlets.",
+      "Top reported coverage includes: \"Jordan Porter trial: Jury deliberates fate of man charged with killing Tyler, Susan, son Miles Campbell in Memorial Day 2024 crash\" and \"Jordan Porter found guilty on all three counts of second-degree murder in Campbell family deaths\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: The Stats Zone.",
-      "Category: sports."
+      "Primary coverage: ABC11 News.",
+      "Category: entertainment."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-17T14:30:00.000Z",
+    "publishedAt": "2026-12-17T19:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.thestatszone.com/al-riyadh-vs-al-ittihad-preview-prediction-250998",
+    "sourceUrl": "https://abc11.com/post/jordan-porter-trial-jury-deliberates-fate-man-charged-killing-tyler-susan-son-miles-campbell-memorial-day-2024-crash/20169373/",
     "sponsored": false
   },
   {
-    "slug": "troy-aikman-joe-buck-feud-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "troy aikman joe buck feud",
+    "slug": "vox-machina-fifth-season-preview-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "vox machina fifth season preview",
     "secondaryKeywords": [
-      "troy aikman joe buck feud",
-      "troy aikman joe buck feud news",
-      "troy aikman joe buck feud today"
+      "vox machina fifth season preview",
+      "vox machina fifth season preview news",
+      "vox machina fifth season preview today"
     ],
     "tags": [
-      "troy aikman joe buck feud",
+      "vox machina fifth season preview",
+      "us trends",
+      "entertainment",
+      "entertainment weekly"
+    ],
+    "title": "vox machina fifth season preview: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "‘The Legend of Vox Machina’ season 5 first look: ‘This is probably the darkest season yet’ (exclusive). \"vox machina fifth season preview\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"vox machina fifth season preview\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Entertainment Weekly and national outlets.",
+      "Top reported coverage includes: \"‘The Legend of Vox Machina’ season 5 first look: ‘This is probably the darkest season yet’ (exclusive)\" and \"Vox Machina Sets April 14 Premiere for Final Season\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Entertainment Weekly.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T19:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://ew.com/the-legend-of-vox-machina-season-5-first-look-darkest-season-yet-exclusive-12364103",
+    "sponsored": false
+  },
+  {
+    "slug": "khlo-kardashian-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "khloé kardashian",
+    "secondaryKeywords": [
+      "khloé kardashian",
+      "khloé kardashian news",
+      "khloé kardashian today"
+    ],
+    "tags": [
+      "khloé kardashian",
       "us trends",
       "tech-gaming",
-      "cleveland.com"
+      "e! news"
     ],
-    "title": "troy aikman joe buck feud: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Troy Aikman reportedly feels betrayed by Joe Buck. What happened behind the scenes?. \"troy aikman joe buck feud\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "khloé kardashian: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Khloe Kardashian Reveals Kris Jenner&apos;s Ultimatum Over Family&apos;s Lavish Christmas Eve Party. \"khloé kardashian\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"troy aikman joe buck feud\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Cleveland.com and national outlets.",
-      "Top reported coverage includes: \"Troy Aikman reportedly feels betrayed by Joe Buck. What happened behind the scenes?\" and \"Troy Aikman, Joe Buck, Mike Tirico win top 2026 sports media award honors\".",
+      "\"khloé kardashian\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from E! News and national outlets.",
+      "Top reported coverage includes: \"Khloe Kardashian Reveals Kris Jenner&apos;s Ultimatum Over Family&apos;s Lavish Christmas Eve Party\" and \"Who Pays for Kardashian Family’s Lavish Annual Christmas Eve Party? Khloe Kardashian Spills All the Details!\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: Cleveland.com.",
+      "Primary coverage: E! News.",
       "Category: tech-gaming."
     ],
     "heatScore": 87,
@@ -72,258 +146,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-17T14:20:00.000Z",
+    "publishedAt": "2026-12-17T19:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cleveland.com/news/2026/12/troy-aikman-reportedly-feels-betrayed-by-joe-buck-what-happened-behind-the-scenes.html",
+    "sourceUrl": "https://www.eonline.com/news/1438885/why-kris-jenner-stopped-paying-for-kardashians-christmas-eve-party",
     "sponsored": false
   },
   {
-    "slug": "hauss-hejny-us-trend",
+    "slug": "atalanta-vs-mj-llby-us-trend",
     "category": "sports",
-    "focusKeyword": "hauss hejny",
+    "focusKeyword": "atalanta vs mjällby",
     "secondaryKeywords": [
-      "hauss hejny",
-      "hauss hejny news",
-      "hauss hejny today"
+      "atalanta vs mjällby",
+      "atalanta vs mjällby news",
+      "atalanta vs mjällby today"
     ],
     "tags": [
-      "hauss hejny",
+      "atalanta vs mjällby",
       "us trends",
       "sports",
-      "yahoo sports"
+      "bbc"
     ],
-    "title": "hauss hejny: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Colorado State quarterback Hauss Hejny entering the NCAA transfer portal. \"hauss hejny\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "atalanta vs mjällby: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Atalanta vs Mjällby: UEFA Conference League stats & head-to-head. \"atalanta vs mjällby\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"hauss hejny\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Colorado State quarterback Hauss Hejny entering the NCAA transfer portal\" and \"Colorado State QB Hauss Hejny to transfer after Jim Mora&apos;s firing\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-17T14:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/college-football/articles/colorado-state-quarterback-hauss-hejny-134513675.html",
-    "sponsored": false
-  },
-  {
-    "slug": "stratospheric-warming-forecast-january-2027-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "stratospheric warming forecast january 2027",
-    "secondaryKeywords": [
-      "stratospheric warming forecast january 2027",
-      "stratospheric warming forecast january 2027 news",
-      "stratospheric warming forecast january 2027 today"
-    ],
-    "tags": [
-      "stratospheric warming forecast january 2027",
-      "us trends",
-      "weather-alerts",
-      "fox weather"
-    ],
-    "title": "stratospheric warming forecast january 2027: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Another polar vortex disruption could challenge Super El Niño’s grip on winter. \"stratospheric warming forecast january 2027\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"stratospheric warming forecast january 2027\" surged across United States search engines today, reaching 500+ searches as readers followed updates from FOX Weather and national outlets.",
-      "Top reported coverage includes: \"Another polar vortex disruption could challenge Super El Niño’s grip on winter\" and \"Stratospheric Warming Watch: Polar Vortex Disruption Signal Now Growing for January 2027\".",
+      "\"atalanta vs mjällby\" surged across United States search engines today, reaching 500+ searches as readers followed updates from BBC and national outlets.",
+      "Top reported coverage includes: \"Atalanta vs Mjällby: UEFA Conference League stats & head-to-head\" and \"Preview: Atalanta BC vs Mjallby AIF - prediction, team news, lineups\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: FOX Weather.",
-      "Category: weather-alerts."
+      "Primary coverage: BBC.",
+      "Category: sports."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "publishedAt": "2026-12-17T19:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.foxweather.com/weather-news/possible-polar-vortex-disruption-janauary-2027",
+    "sourceUrl": "https://www.bbc.com/sport/football/live/cmj4rkkxeprdt",
     "sponsored": false
   },
   {
-    "slug": "tim-scott-senator-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "tim scott senator",
-    "secondaryKeywords": [
-      "tim scott senator",
-      "tim scott senator news",
-      "tim scott senator today"
-    ],
-    "tags": [
-      "tim scott senator",
-      "us trends",
-      "retail-deals",
-      "bloomberg law news"
-    ],
-    "title": "tim scott senator: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "GOP Senator Scott Seeks to Codify Trump-Era Bank Rule Rollback. \"tim scott senator\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"tim scott senator\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Bloomberg Law News and national outlets.",
-      "Top reported coverage includes: \"GOP Senator Scott Seeks to Codify Trump-Era Bank Rule Rollback\" and \"Scott Unveils Regulatory Relief Bill Targeting Banks, Credit Unions\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Bloomberg Law News.",
-      "Category: retail-deals."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-17T14:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://news.bloomberglaw.com/banking-law/gop-senator-scott-seeks-to-codify-trump-era-bank-rule-rollback",
-    "sponsored": false
-  },
-  {
-    "slug": "jessika-ponchet-us-trend",
-    "category": "sports",
-    "focusKeyword": "jessika ponchet",
-    "secondaryKeywords": [
-      "jessika ponchet",
-      "jessika ponchet news",
-      "jessika ponchet today"
-    ],
-    "tags": [
-      "jessika ponchet",
-      "us trends",
-      "sports",
-      "robinhood"
-    ],
-    "title": "jessika ponchet: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "December 18, 2026: Jie Cui vs Ognjen Milic Tennis Prediction Market. \"jessika ponchet\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jessika ponchet\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Robinhood and national outlets.",
-      "Top reported coverage includes: \"December 18, 2026: Jie Cui vs Ognjen Milic Tennis Prediction Market\" and \"December 15, 2026: Tsz Fu Wong vs Thiago Cigarran Tennis Prediction Market\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Robinhood.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-17T14:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://robinhood.com/us/en/prediction-markets/tennis/events/7deed54a-323f-4e37-820c-abc10a18455e/",
-    "sponsored": false
-  },
-  {
-    "slug": "cbc-kids-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "cbc kids",
-    "secondaryKeywords": [
-      "cbc kids",
-      "cbc kids news",
-      "cbc kids today"
-    ],
-    "tags": [
-      "cbc kids",
-      "us trends",
-      "retail-deals",
-      "cbc"
-    ],
-    "title": "cbc kids: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "My Letter To Santa. \"cbc kids\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"cbc kids\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBC and national outlets.",
-      "Top reported coverage includes: \"My Letter To Santa\" and \"Keep the Saint. Ditch the Salesman.\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: CBC.",
-      "Category: retail-deals."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-17T14:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cbc.ca/kids/quizzes/my-letter-to-santa",
-    "sponsored": false
-  },
-  {
-    "slug": "ree-drummond-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "ree drummond",
-    "secondaryKeywords": [
-      "ree drummond",
-      "ree drummond news",
-      "ree drummond today"
-    ],
-    "tags": [
-      "ree drummond",
-      "us trends",
-      "finance-economy",
-      "parade magazine"
-    ],
-    "title": "ree drummond: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Ree Drummond Is in Her Proud Grandma Era, Sharing the Sweetest Reaction to Grandson Charlie’s Latest Milestone. \"ree drummond\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"ree drummond\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Parade Magazine and national outlets.",
-      "Top reported coverage includes: \"Ree Drummond Is in Her Proud Grandma Era, Sharing the Sweetest Reaction to Grandson Charlie’s Latest Milestone\" and \"Ree Drummond Celebrates Milestone for Grandson Charlie: ‘The Happiest Little Fella!’\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Parade Magazine.",
-      "Category: finance-economy."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-17T13:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://parade.com/celebrities/ree-drummond-proud-grandma-era-sharing-sweetest-reaction-grandson-charlie-latest-milestone",
-    "sponsored": false
-  },
-  {
-    "slug": "willem-dafoe-us-trend",
+    "slug": "npr-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "willem dafoe",
+    "focusKeyword": "npr",
     "secondaryKeywords": [
-      "willem dafoe",
-      "willem dafoe news",
-      "willem dafoe today"
+      "npr",
+      "npr news",
+      "npr today"
     ],
     "tags": [
-      "willem dafoe",
+      "npr",
       "us trends",
       "tech-gaming",
-      "today.com"
+      "the guardian"
     ],
-    "title": "willem dafoe: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Willem Dafoe Talks Being in 5 Movies in 2026: ‘I Love to Work’. \"willem dafoe\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "npr: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "The 50 best TV shows of 2026: No 3 – Waiting for the Out. \"npr\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"willem dafoe\" surged across United States search engines today, reaching 500+ searches as readers followed updates from TODAY.com and national outlets.",
-      "Top reported coverage includes: \"Willem Dafoe Talks Being in 5 Movies in 2026: ‘I Love to Work’\" and \"Willem Dafoe looks like a &apos;different person&apos; with luscious long blond hairstyle — see the jaw-dropping look\".",
+      "\"npr\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Guardian and national outlets.",
+      "Top reported coverage includes: \"The 50 best TV shows of 2026: No 3 – Waiting for the Out\" and \"These are the best TV shows of 2026, ranked\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: TODAY.com.",
+      "Primary coverage: The Guardian.",
       "Category: tech-gaming."
     ],
     "heatScore": 86,
@@ -331,46 +220,157 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-17T13:50:00.000Z",
+    "publishedAt": "2026-12-17T19:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.today.com/video/willem-dafoe-talks-werwulf-reflects-on-50-year-acting-career-275363397606",
+    "sourceUrl": "https://www.theguardian.com/tv-and-radio/2026/dec/17/the-50-best-tv-shows-of-2026-no-3-waiting-for-the-out",
     "sponsored": false
   },
   {
-    "slug": "robert-eggers-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "robert eggers",
+    "slug": "panathinaikos-vs-brighton-us-trend",
+    "category": "sports",
+    "focusKeyword": "panathinaikos vs brighton",
     "secondaryKeywords": [
-      "robert eggers",
-      "robert eggers news",
-      "robert eggers today"
+      "panathinaikos vs brighton",
+      "panathinaikos vs brighton news",
+      "panathinaikos vs brighton today"
     ],
     "tags": [
-      "robert eggers",
+      "panathinaikos vs brighton",
       "us trends",
-      "tech-gaming",
-      "facebook"
+      "sports",
+      "sky sports"
     ],
-    "title": "robert eggers: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Robert Eggers shares an update on ‘Romeo and Juliet’: “We’re working on it”. \"robert eggers\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "panathinaikos vs brighton: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Panathinaikos vs Brighton LIVE! Conference League match updates, team news, live updates and score. \"panathinaikos vs brighton\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"robert eggers\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Facebook and national outlets.",
-      "Top reported coverage includes: \"Robert Eggers shares an update on ‘Romeo and Juliet’: “We’re working on it”\" and \"Robert Eggers Sets Romeo and Juliet Shoot After Werwulf\".",
+      "\"panathinaikos vs brighton\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from Sky Sports and national outlets.",
+      "Top reported coverage includes: \"Panathinaikos vs Brighton LIVE! Conference League match updates, team news, live updates and score\" and \"Brighton captain Lewis Dunk could remain out with injury for next two games\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Facebook.",
-      "Category: tech-gaming."
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: Sky Sports.",
+      "Category: sports."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-17T13:50:00.000Z",
+    "publishedAt": "2026-12-17T19:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.facebook.com/deadline/videos/robert-eggers-shares-an-update-on-romeo-and-juliet-were-working-on-it/2198633464378604/",
+    "sourceUrl": "https://www.skysports.com/football/live-blog/13624918/panathinaikos-vs-brighton-live-conference-league-match-updates-team-news-live-updates-and-score",
+    "sponsored": false
+  },
+  {
+    "slug": "kawhi-leonard-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "kawhi leonard",
+    "secondaryKeywords": [
+      "kawhi leonard",
+      "kawhi leonard news",
+      "kawhi leonard today"
+    ],
+    "tags": [
+      "kawhi leonard",
+      "us trends",
+      "entertainment",
+      "nbc sports"
+    ],
+    "title": "kawhi leonard: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Shams: Kawhi Leonard (knee) will miss two months. \"kawhi leonard\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"kawhi leonard\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from NBC Sports and national outlets.",
+      "Top reported coverage includes: \"Shams: Kawhi Leonard (knee) will miss two months\" and \"Kawhi Leonard (Knee) Undergoes Arthroscopic Surgery, Out Through All-Star Break\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: NBC Sports.",
+      "Category: entertainment."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T19:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/shams-kawhi-leonard-knee-will-miss-two-months",
+    "sponsored": false
+  },
+  {
+    "slug": "chris-murphy-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "chris murphy",
+    "secondaryKeywords": [
+      "chris murphy",
+      "chris murphy news",
+      "chris murphy today"
+    ],
+    "tags": [
+      "chris murphy",
+      "us trends",
+      "entertainment",
+      "cnn"
+    ],
+    "title": "chris murphy: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Sen. Chris Murphy shares stroke recovery update in new video: \"I&apos;m lucky\". \"chris murphy\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"chris murphy\" surged across United States search engines today, reaching 500+ searches as readers followed updates from CNN and national outlets.",
+      "Top reported coverage includes: \"Sen. Chris Murphy shares stroke recovery update in new video: \"I&apos;m lucky\"\" and \"Sen. Chris Murphy answers recovery questions after stroke\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: CNN.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T19:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.cnn.com/2026/12/16/politics/video/ebof-senator-chris-murphy-shares-stroke-update",
+    "sponsored": false
+  },
+  {
+    "slug": "real-vila-vs-real-madrid-us-trend",
+    "category": "sports",
+    "focusKeyword": "real ávila vs real madrid",
+    "secondaryKeywords": [
+      "real ávila vs real madrid",
+      "real ávila vs real madrid news",
+      "real ávila vs real madrid today"
+    ],
+    "tags": [
+      "real ávila vs real madrid",
+      "us trends",
+      "sports",
+      "marca"
+    ],
+    "title": "real ávila vs real madrid: Why It Is Trending in the US Today (50000+ Searches)",
+    "excerpt": "Mou da la alegría de su vida a Naasei, el niño que descargaba camiones. \"real ávila vs real madrid\" reached 50000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"real ávila vs real madrid\" surged across United States search engines today, reaching 50000+ searches as readers followed updates from MARCA and national outlets.",
+      "Top reported coverage includes: \"Mou da la alegría de su vida a Naasei, el niño que descargaba camiones\" and \"CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 50000+ US searches.",
+      "Primary coverage: MARCA.",
+      "Category: sports."
+    ],
+    "heatScore": 92,
+    "searchVolume": "50000+ Searches",
+    "searchNumeric": 50000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T19:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/17/mou-da-alegria-vida-naasei-nino-descargaba-camiones.html",
     "sponsored": false
   }
 ];
