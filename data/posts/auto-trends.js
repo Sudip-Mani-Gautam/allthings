@@ -1,292 +1,144 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-16T20:45:37.810Z
+ * Last synced: 2026-12-17T04:36:54.120Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "justin-reid-us-trend",
-    "category": "sports",
-    "focusKeyword": "justin reid",
-    "secondaryKeywords": [
-      "justin reid",
-      "justin reid news",
-      "justin reid today"
-    ],
-    "tags": [
-      "justin reid",
-      "us trends",
-      "sports",
-      "heavy.com"
-    ],
-    "title": "justin reid: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "$31.5 Million Free Agent Eyes 49ers as Potential Landing Spot. \"justin reid\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"justin reid\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Heavy.com and national outlets.",
-      "Top reported coverage includes: \"$31.5 Million Free Agent Eyes 49ers as Potential Landing Spot\" and \"NFL Week 15 Preview Show with Justin Reid & Jets Demario Davis\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Heavy.com.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://heavy.com/sports/nfl/san-francisco-49ers/justin-reid-free-agent-49ers/",
-    "sponsored": false
-  },
-  {
-    "slug": "kaia-gerber-us-trend",
-    "category": "sports",
-    "focusKeyword": "kaia gerber",
-    "secondaryKeywords": [
-      "kaia gerber",
-      "kaia gerber news",
-      "kaia gerber today"
-    ],
-    "tags": [
-      "kaia gerber",
-      "us trends",
-      "sports",
-      "imdb"
-    ],
-    "title": "kaia gerber: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Kaia Gerber & Lewis Pullman Split, Report Suggests She’s Dating NHL’s Quinn Hughes. \"kaia gerber\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"kaia gerber\" surged across United States search engines today, reaching 200+ searches as readers followed updates from IMDb and national outlets.",
-      "Top reported coverage includes: \"Kaia Gerber & Lewis Pullman Split, Report Suggests She’s Dating NHL’s Quinn Hughes\" and \"Kaia Gerber Splits From Lewis Pullman, Now Seeing NHL Star Quinn Hughes\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: IMDb.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.imdb.com/news/ni66157185/?ref_=nwc_art_perm",
-    "sponsored": false
-  },
-  {
-    "slug": "sporting-vs-atletico-cp-us-trend",
-    "category": "sports",
-    "focusKeyword": "sporting vs atletico cp",
-    "secondaryKeywords": [
-      "sporting vs atletico cp",
-      "sporting vs atletico cp news",
-      "sporting vs atletico cp today"
-    ],
-    "tags": [
-      "sporting vs atletico cp",
-      "us trends",
-      "sports",
-      "uol"
-    ],
-    "title": "sporting vs atletico cp: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Rômulo Mendonça narra Sporting x Atlético CP hoje no Canal UOL. \"sporting vs atletico cp\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"sporting vs atletico cp\" surged across United States search engines today, reaching 500+ searches as readers followed updates from UOL and national outlets.",
-      "Top reported coverage includes: \"Rômulo Mendonça narra Sporting x Atlético CP hoje no Canal UOL\" and \"Só dois soldados certos na revolução do onze do Sporting (fotos)\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: UOL.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/romulo-mendonca-narra-sporting-x-atletico-cp-hoje-no-canal-uol.htm",
-    "sponsored": false
-  },
-  {
-    "slug": "liga-de-campeones-femenina-de-la-uefa-us-trend",
-    "category": "sports",
-    "focusKeyword": "liga de campeones femenina de la uefa",
-    "secondaryKeywords": [
-      "liga de campeones femenina de la uefa",
-      "liga de campeones femenina de la uefa news",
-      "liga de campeones femenina de la uefa today"
-    ],
-    "tags": [
-      "liga de campeones femenina de la uefa",
-      "us trends",
-      "sports",
-      "espn deportes"
-    ],
-    "title": "liga de campeones femenina de la uefa: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Las 50 mejores futbolistas de 2026: ranking de ESPN FC. \"liga de campeones femenina de la uefa\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"liga de campeones femenina de la uefa\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN Deportes and national outlets.",
-      "Top reported coverage includes: \"Las 50 mejores futbolistas de 2026: ranking de ESPN FC\" and \"Manchester City FC vs FK Austria Wien de 450-LIGA DE CAMPEONES FEMENINA DE LA UEFA\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN Deportes.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://espndeportes.espn.com/futbol/nota/_/id/17639012/ranking-femenil-las-50-mejores-futbolistas-de-2026",
-    "sponsored": false
-  },
-  {
-    "slug": "victor-mancini-us-trend",
+    "slug": "-us-trend",
     "category": "entertainment",
-    "focusKeyword": "victor mancini",
+    "focusKeyword": "이서진",
     "secondaryKeywords": [
-      "victor mancini",
-      "victor mancini news",
-      "victor mancini today"
+      "이서진",
+      "이서진 news",
+      "이서진 today"
     ],
     "tags": [
-      "victor mancini",
+      "이서진",
       "us trends",
       "entertainment",
-      "hartford wolf pack"
+      "스포츠동아"
     ],
-    "title": "victor mancini: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "NEW YORK RANGERS ACQUIRE D VICTOR MANCINI FROM VANCOUVER CANUCKS. \"victor mancini\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "이서진: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "이서진 사고쳤다… 결국 “책임지고 그만둘 것” (비서진). \"이서진\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"victor mancini\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Hartford Wolf Pack and national outlets.",
-      "Top reported coverage includes: \"NEW YORK RANGERS ACQUIRE D VICTOR MANCINI FROM VANCOUVER CANUCKS\".",
+      "\"이서진\" surged across United States search engines today, reaching 200+ searches as readers followed updates from 스포츠동아 and national outlets.",
+      "Top reported coverage includes: \"이서진 사고쳤다… 결국 “책임지고 그만둘 것” (비서진)\" and \"‘상무 출신’ 이서진, K-직장 생활에 멘붕→실수 저지르고 장한나에 혼쭐 (비서진)\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: 스포츠동아.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T04:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.donga.com/ent/article/all/20261217/135216432/1",
+    "sponsored": false
+  },
+  {
+    "slug": "jake-laravia-us-trend",
+    "category": "sports",
+    "focusKeyword": "jake laravia",
+    "secondaryKeywords": [
+      "jake laravia",
+      "jake laravia news",
+      "jake laravia today"
+    ],
+    "tags": [
+      "jake laravia",
+      "us trends",
+      "sports",
+      "lakers nation"
+    ],
+    "title": "jake laravia: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "JJ Redick knows how valuable Walker Kessler&apos;s rim protection is to Lakers. \"jake laravia\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"jake laravia\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Lakers Nation and national outlets.",
+      "Top reported coverage includes: \"JJ Redick knows how valuable Walker Kessler&apos;s rim protection is to Lakers\" and \"The Lakers praised Jake LaRavia’s ability to make ‘winning plays’ after clutch performance vs. Pelicans\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Lakers Nation.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T04:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://lakersnation.com/lakers-news-jj-redick-praises-walker-kessler-rim-protection/",
+    "sponsored": false
+  },
+  {
+    "slug": "oregon-basketball-us-trend",
+    "category": "sports",
+    "focusKeyword": "oregon basketball",
+    "secondaryKeywords": [
+      "oregon basketball",
+      "oregon basketball news",
+      "oregon basketball today"
+    ],
+    "tags": [
+      "oregon basketball",
+      "us trends",
+      "sports",
+      "the new york times"
+    ],
+    "title": "oregon basketball: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "How to watch Southern vs. Oregon men’s basketball: TV channel and streaming options for December 16. \"oregon basketball\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"oregon basketball\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"How to watch Southern vs. Oregon men’s basketball: TV channel and streaming options for December 16\" and \"Amboree leads Southern against Oregon after 25-point game\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: Hartford Wolf Pack.",
-      "Category: entertainment."
+      "Primary coverage: The New York Times.",
+      "Category: sports."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:10:00.000Z",
+    "publishedAt": "2026-12-17T04:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.hartfordwolfpack.com/news/detail/new-york-rangers-acquire-d-victor-mancini-from-vancouver-canucks",
+    "sourceUrl": "https://www.nytimes.com/athletic/7868645/2026/12/16/southern-vs-oregon-stream-how-to-watch-dec-16/",
     "sponsored": false
   },
   {
-    "slug": "survivor-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "survivor",
-    "secondaryKeywords": [
-      "survivor",
-      "survivor news",
-      "survivor today"
-    ],
-    "tags": [
-      "survivor",
-      "us trends",
-      "entertainment",
-      "variety"
-    ],
-    "title": "survivor: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "‘Survivor 51’: Jeff Probst on What the ‘Open Era’ Really Means, Lewis’ Coin Flip Controversy and Why ‘Women Are Voting Women Out’. \"survivor\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"survivor\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Variety and national outlets.",
-      "Top reported coverage includes: \"‘Survivor 51’: Jeff Probst on What the ‘Open Era’ Really Means, Lewis’ Coin Flip Controversy and Why ‘Women Are Voting Women Out’\" and \"How to watch Survivor Season 51 finale for free tonight\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Variety.",
-      "Category: entertainment."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://variety.com/2026/tv/news/survivor-51-jeff-probst-finale-open-era-coin-flip-controversy-1236974654/",
-    "sponsored": false
-  },
-  {
-    "slug": "uefa-women-apos-s-champions-league-us-trend",
+    "slug": "quentin-grimes-us-trend",
     "category": "sports",
-    "focusKeyword": "uefa women&apos;s champions league",
+    "focusKeyword": "quentin grimes",
     "secondaryKeywords": [
-      "uefa women&apos;s champions league",
-      "uefa women&apos;s champions league news",
-      "uefa women&apos;s champions league today"
+      "quentin grimes",
+      "quentin grimes news",
+      "quentin grimes today"
     ],
     "tags": [
-      "uefa women&apos;s champions league",
+      "quentin grimes",
       "us trends",
       "sports",
-      "yahoo sports"
+      "silver screen and roll"
     ],
-    "title": "uefa women&apos;s champions league: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Confirmed UEFA Women’s Champions League Lineups: Bayern Munich vs. Barcelona. \"uefa women&apos;s champions league\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "quentin grimes: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Is it time to move Quentin Grimes into the starting lineup?. \"quentin grimes\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"uefa women&apos;s champions league\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Confirmed UEFA Women’s Champions League Lineups: Bayern Munich vs. Barcelona\" and \"What is at stake for Barcelona Femení in Women’s Champions League league phase finale against Bayern Munich?\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/womens-college-basketball/articles/confirmed-uefa-women-champions-league-195600148.html",
-    "sponsored": false
-  },
-  {
-    "slug": "mirand-s-deportivo-us-trend",
-    "category": "sports",
-    "focusKeyword": "mirandés - deportivo",
-    "secondaryKeywords": [
-      "mirandés - deportivo",
-      "mirandés - deportivo news",
-      "mirandés - deportivo today"
-    ],
-    "tags": [
-      "mirandés - deportivo",
-      "us trends",
-      "sports",
-      "infobae"
-    ],
-    "title": "mirandés - deportivo: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Anduva sueña con otra noche mágica ante el Deportivo. \"mirandés - deportivo\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mirandés - deportivo\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Infobae and national outlets.",
-      "Top reported coverage includes: \"Anduva sueña con otra noche mágica ante el Deportivo\" and \"Alineaciones confirmadas de Mirandés y Dépor hoy, dieciseisavos de Copa del Rey\".",
+      "\"quentin grimes\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Silver Screen and Roll and national outlets.",
+      "Top reported coverage includes: \"Is it time to move Quentin Grimes into the starting lineup?\" and \"Quentin Grimes details offseason workout with JJ Redick, building trust with coaching staff\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Infobae.",
+      "Primary coverage: Silver Screen and Roll.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -294,73 +146,184 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:10:00.000Z",
+    "publishedAt": "2026-12-17T04:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.infobae.com/espana/agencias/2026/12/15/anduva-suena-con-otra-noche-magica-ante-el-deportivo/",
+    "sourceUrl": "https://www.silverscreenandroll.com/lakers-analysis/130075/lakers-analysis-quentin-grimes-starting-lineup",
     "sponsored": false
   },
   {
-    "slug": "scarlett-johansson-joins-batman-sequel-us-trend",
+    "slug": "lakers-box-score-us-trend",
+    "category": "sports",
+    "focusKeyword": "lakers box score",
+    "secondaryKeywords": [
+      "lakers box score",
+      "lakers box score news",
+      "lakers box score today"
+    ],
+    "tags": [
+      "lakers box score",
+      "us trends",
+      "sports",
+      "nba.com"
+    ],
+    "title": "lakers box score: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Detroit Pistons vs Indiana Pacers Dec 13, 2026 Box Scores. \"lakers box score\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"lakers box score\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NBA.com and national outlets.",
+      "Top reported coverage includes: \"Detroit Pistons vs Indiana Pacers Dec 13, 2026 Box Scores\" and \"New Orleans Pelicans vs Los Angeles Lakers Dec 14, 2026 Box Scores\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: NBA.com.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nba.com/game/det-vs-ind-0022600351/box-score",
+    "sponsored": false
+  },
+  {
+    "slug": "the-rock-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "the rock",
+    "secondaryKeywords": [
+      "the rock",
+      "the rock news",
+      "the rock today"
+    ],
+    "tags": [
+      "the rock",
+      "us trends",
+      "entertainment",
+      "bleacher report"
+    ],
+    "title": "the rock: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "The Rock Addresses WWE Retirement After Questions, Backlash from 30th Anniversary at Survivor Series. \"the rock\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"the rock\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Bleacher Report and national outlets.",
+      "Top reported coverage includes: \"The Rock Addresses WWE Retirement After Questions, Backlash from 30th Anniversary at Survivor Series\" and \"Real Reason The Rock Honored His Mom at WWE Survivor Series\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Bleacher Report.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://bleacherreport.com/articles/25545590-rock-addresses-wwe-retirement-after-questions-backlash-30th-anniversary-survivor-series",
+    "sponsored": false
+  },
+  {
+    "slug": "survivor-52-cast-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "scarlett johansson joins batman sequel",
+    "focusKeyword": "survivor 52 cast",
     "secondaryKeywords": [
-      "scarlett johansson joins batman sequel",
-      "scarlett johansson joins batman sequel news",
-      "scarlett johansson joins batman sequel today"
+      "survivor 52 cast",
+      "survivor 52 cast news",
+      "survivor 52 cast today"
     ],
     "tags": [
-      "scarlett johansson joins batman sequel",
+      "survivor 52 cast",
       "us trends",
       "tech-gaming",
-      "yahoo news new zealand"
+      "yahoo"
     ],
-    "title": "scarlett johansson joins batman sequel: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Scarlett Johansson Says She Signed on to Robert Pattinson’s “Batman” Sequel After Trying to Work with Him ‘for a Long Time’. \"scarlett johansson joins batman sequel\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "survivor 52 cast: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "‘Survivor 52’ trailer, preview video, first look & what we know. \"survivor 52 cast\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"scarlett johansson joins batman sequel\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo News New Zealand and national outlets.",
-      "Top reported coverage includes: \"Scarlett Johansson Says She Signed on to Robert Pattinson’s “Batman” Sequel After Trying to Work with Him ‘for a Long Time’\" and \"Scarlett Johansson explains why she signed on to DC’s ‘The Batman Part II’\".",
+      "\"survivor 52 cast\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo and national outlets.",
+      "Top reported coverage includes: \"‘Survivor 52’ trailer, preview video, first look & what we know\" and \"‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo News New Zealand.",
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Yahoo.",
       "Category: tech-gaming."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:00:00.000Z",
+    "publishedAt": "2026-12-17T03:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://nz.news.yahoo.com/scarlett-johansson-says-she-signed-164903058.html",
+    "sourceUrl": "https://www.yahoo.com/entertainment/tv/articles/survivor-52-trailer-preview-video-035744130.html",
     "sponsored": false
   },
   {
-    "slug": "is-luka-playing-tonight-us-trend",
-    "category": "sports",
-    "focusKeyword": "is luka playing tonight",
+    "slug": "dwayne-johnson-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "dwayne johnson",
     "secondaryKeywords": [
-      "is luka playing tonight",
-      "is luka playing tonight news",
-      "is luka playing tonight today"
+      "dwayne johnson",
+      "dwayne johnson news",
+      "dwayne johnson today"
     ],
     "tags": [
-      "is luka playing tonight",
+      "dwayne johnson",
       "us trends",
-      "sports",
-      "yahoo sports"
+      "entertainment",
+      "deadline"
     ],
-    "title": "is luka playing tonight: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Fantasy Basketball: Nerves starting to kick in over Luka Dončić&apos;s latest calf ailment, and more injury notes for every NBA team. \"is luka playing tonight\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "dwayne johnson: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘Jumanji: Open World’ Red Carpet: Dwayne Johnson, Nick Jonas, Kevin Hart & More. \"dwayne johnson\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"is luka playing tonight\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Fantasy Basketball: Nerves starting to kick in over Luka Dončić&apos;s latest calf ailment, and more injury notes for every NBA team\" and \"Injury Notes: Luka, McCollum, Gillespie, Knicks\".",
+      "\"dwayne johnson\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Deadline and national outlets.",
+      "Top reported coverage includes: \"‘Jumanji: Open World’ Red Carpet: Dwayne Johnson, Nick Jonas, Kevin Hart & More\" and \"The Cast Of Jumanji: Open World On A Decade Of Jumanji Movies\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
+      "Primary coverage: Deadline.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T03:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://deadline.com/gallery/jumanji-open-world-red-carpet-dwayne-johnson-nick-jonas-kevin-hart-more/",
+    "sponsored": false
+  },
+  {
+    "slug": "knicks-standings-us-trend",
+    "category": "sports",
+    "focusKeyword": "knicks standings",
+    "secondaryKeywords": [
+      "knicks standings",
+      "knicks standings news",
+      "knicks standings today"
+    ],
+    "tags": [
+      "knicks standings",
+      "us trends",
+      "sports",
+      "the dream shake"
+    ],
+    "title": "knicks standings: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Rockets take on defending champ Knicks on a back-to-back. \"knicks standings\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"knicks standings\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Dream Shake and national outlets.",
+      "Top reported coverage includes: \"Rockets take on defending champ Knicks on a back-to-back\" and \"Game Discussion Thread: Knicks at Rockets, December 14, 2026\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The Dream Shake.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -368,9 +331,46 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-16T20:00:00.000Z",
+    "publishedAt": "2026-12-17T03:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-nerves-starting-to-kick-in-over-luka-doncics-latest-calf-ailment-and-more-injury-notes-for-every-nba-team-174035081.html",
+    "sourceUrl": "https://www.thedreamshake.com/rockets-game-threads/42995/houston-rockets-take-on-defending-champ-new-york-knicks-on-a-back-to-back",
+    "sponsored": false
+  },
+  {
+    "slug": "san-jose-sharks-us-trend",
+    "category": "sports",
+    "focusKeyword": "san jose sharks",
+    "secondaryKeywords": [
+      "san jose sharks",
+      "san jose sharks news",
+      "san jose sharks today"
+    ],
+    "tags": [
+      "san jose sharks",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "san jose sharks: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Inside Ivar Stenberg&apos;s dominant rookie season for the Sharks. \"san jose sharks\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"san jose sharks\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Inside Ivar Stenberg&apos;s dominant rookie season for the Sharks\" and \"Sharks’ Celebrini, Stenberg set NHL mark for simultaneous points streaks for players 20 or under\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-17T03:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/nhl/story/_/id/50792102/nhl-2026-27-ivar-stenberg-sharks-top-rookie-scoring-race-calder-trophy",
     "sponsored": false
   }
 ];
