@@ -1,181 +1,329 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-18T10:18:51.730Z
+ * Last synced: 2026-12-18T17:21:43.979Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "england-vs-south-africa-us-trend",
-    "category": "sports",
-    "focusKeyword": "england vs south africa",
+    "slug": "frosinone-lazio-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "frosinone - lazio",
     "secondaryKeywords": [
-      "england vs south africa",
-      "england vs south africa news",
-      "england vs south africa today"
+      "frosinone - lazio",
+      "frosinone - lazio news",
+      "frosinone - lazio today"
     ],
     "tags": [
-      "england vs south africa",
+      "frosinone - lazio",
+      "us trends",
+      "entertainment",
+      "la gazzetta dello sport"
+    ],
+    "title": "frosinone - lazio: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Frosinone-Lazio, le formazioni ufficiali: Alvini con Kvernadze, Gattuso punta su Rovella. \"frosinone - lazio\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"frosinone - lazio\" surged across United States search engines today, reaching 200+ searches as readers followed updates from La Gazzetta dello Sport and national outlets.",
+      "Top reported coverage includes: \"Frosinone-Lazio, le formazioni ufficiali: Alvini con Kvernadze, Gattuso punta su Rovella\" and \"Frosinone-Lazio, ciociari a caccia dell&apos;impresa. Calò carica lo Stirpe: \"Giocheremo a viso aperto\"\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: La Gazzetta dello Sport.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-18T17:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.gazzetta.it/calcio/fantanews/18-12-2026/frosinone-lazio-formazioni-ufficiali-tutti-titolari.shtml",
+    "sponsored": false
+  },
+  {
+    "slug": "frosinone-vs-lazio-us-trend",
+    "category": "sports",
+    "focusKeyword": "frosinone vs lazio",
+    "secondaryKeywords": [
+      "frosinone vs lazio",
+      "frosinone vs lazio news",
+      "frosinone vs lazio today"
+    ],
+    "tags": [
+      "frosinone vs lazio",
       "us trends",
       "sports",
-      "the guardian"
+      "sports mole"
     ],
-    "title": "england vs south africa: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "South Africa v England: first men’s cricket Test, day two – live. \"england vs south africa\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "frosinone vs lazio: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Preview: Frosinone vs Lazio - prediction, team news, lineups. \"frosinone vs lazio\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"england vs south africa\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Guardian and national outlets.",
-      "Top reported coverage includes: \"South Africa v England: first men’s cricket Test, day two – live\" and \"Snorting Nortje lets his &apos;snor&apos; do the talking, as six-for singes England\".",
+      "\"frosinone vs lazio\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Sports Mole and national outlets.",
+      "Top reported coverage includes: \"Preview: Frosinone vs Lazio - prediction, team news, lineups\" and \"How former shoe salesman Massimiliano Alvini turned fearless Frosinone into the most exciting side in Serie A\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: The Guardian.",
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Sports Mole.",
       "Category: sports."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T10:00:00.000Z",
+    "publishedAt": "2026-12-18T16:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+    "sourceUrl": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
     "sponsored": false
   },
   {
-    "slug": "333-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "333",
+    "slug": "scarlett-johansson-netflix-sci-fi-movie-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "scarlett johansson netflix sci-fi movie",
     "secondaryKeywords": [
-      "333",
-      "333 news",
-      "333 today"
+      "scarlett johansson netflix sci-fi movie",
+      "scarlett johansson netflix sci-fi movie news",
+      "scarlett johansson netflix sci-fi movie today"
     ],
     "tags": [
-      "333",
+      "scarlett johansson netflix sci-fi movie",
       "us trends",
-      "retail-deals",
-      "cnn"
+      "entertainment",
+      "the new york times"
     ],
-    "title": "333: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt. \"333\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "scarlett johansson netflix sci-fi movie: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘Ray Gunn’ Review: Welcome to the Future. \"scarlett johansson netflix sci-fi movie\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"333\" surged across United States search engines today, reaching 100+ searches as readers followed updates from CNN and national outlets.",
-      "Top reported coverage includes: \"Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt\" and \"House approves short-term extension of divisive national security surveillance measure\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: CNN.",
-      "Category: retail-deals."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T09:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa",
-    "sponsored": false
-  },
-  {
-    "slug": "dolton-mayor-tiffany-henyard-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "dolton mayor tiffany henyard",
-    "secondaryKeywords": [
-      "dolton mayor tiffany henyard",
-      "dolton mayor tiffany henyard news",
-      "dolton mayor tiffany henyard today"
-    ],
-    "tags": [
-      "dolton mayor tiffany henyard",
-      "us trends",
-      "tech-gaming",
-      "abc7 chicago"
-    ],
-    "title": "dolton mayor tiffany henyard: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Former Dolton Mayor Tiffany Henyard out on bond as federal indictments reveal new details of alleged corruption. \"dolton mayor tiffany henyard\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"dolton mayor tiffany henyard\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ABC7 Chicago and national outlets.",
-      "Top reported coverage includes: \"Former Dolton Mayor Tiffany Henyard out on bond as federal indictments reveal new details of alleged corruption\" and \"Former &apos;Super Mayor&apos; indicted in embezzlement, &apos;glam squad&apos; case\".",
+      "\"scarlett johansson netflix sci-fi movie\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"‘Ray Gunn’ Review: Welcome to the Future\" and \"Scarlett Johansson&apos;s New Netflix Sci-Fi Action Movie Is Near-Perfect on Rotten Tomatoes\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: ABC7 Chicago.",
-      "Category: tech-gaming."
+      "Primary coverage: The New York Times.",
+      "Category: entertainment."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T09:40:00.000Z",
+    "publishedAt": "2026-12-18T16:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://abc7chicago.com/post/former-dolton-mayor-tiffany-henyard-bond-federal-indictments-reveal-new-details-alleged-corruption/20173388/",
+    "sourceUrl": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
     "sponsored": false
   },
   {
-    "slug": "dunkin-tote-bag-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "dunkin tote bag",
+    "slug": "cook-islands-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "cook islands",
     "secondaryKeywords": [
-      "dunkin tote bag",
-      "dunkin tote bag news",
-      "dunkin tote bag today"
+      "cook islands",
+      "cook islands news",
+      "cook islands today"
     ],
     "tags": [
-      "dunkin tote bag",
+      "cook islands",
       "us trends",
-      "tech-gaming",
-      "dunkin&apos; donuts"
+      "entertainment",
+      "rnz"
     ],
-    "title": "dunkin tote bag: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Sweet Holiday Gift Ideas from Dunkin’®. \"dunkin tote bag\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "cook islands: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Former Fiji sprinter focused on building Cook Islands&apos; next generation of athletes. \"cook islands\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"dunkin tote bag\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Dunkin&apos; Donuts and national outlets.",
-      "Top reported coverage includes: \"Sweet Holiday Gift Ideas from Dunkin’®\" and \"Dunkin&apos; is giving out free totes tomorrow, as long as you buy this\".",
+      "\"cook islands\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from RNZ and national outlets.",
+      "Top reported coverage includes: \"Former Fiji sprinter focused on building Cook Islands&apos; next generation of athletes\" and \"Cook Islands PM Mark Brown cites merit as Te-Hani is youngest cabinet minister\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Dunkin&apos; Donuts.",
-      "Category: tech-gaming."
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: RNZ.",
+      "Category: entertainment."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T09:30:00.000Z",
+    "publishedAt": "2026-12-18T16:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://news.dunkindonuts.com/blog/sweet-holiday-gift-ideas-from-dunkin-2026",
+    "sourceUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
     "sponsored": false
   },
   {
-    "slug": "4-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "4",
+    "slug": "nice-vs-toulouse-us-trend",
+    "category": "sports",
+    "focusKeyword": "nice vs toulouse",
     "secondaryKeywords": [
-      "4",
-      "4 news",
-      "4 today"
+      "nice vs toulouse",
+      "nice vs toulouse news",
+      "nice vs toulouse today"
     ],
     "tags": [
-      "4",
+      "nice vs toulouse",
+      "us trends",
+      "sports",
+      "l&apos;équipe"
+    ],
+    "title": "nice vs toulouse: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "DIRECT. Les 32es de finale en direct : un choc Nice-Toulouse pour commencer. \"nice vs toulouse\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nice vs toulouse\" surged across United States search engines today, reaching 500+ searches as readers followed updates from L&apos;Équipe and national outlets.",
+      "Top reported coverage includes: \"DIRECT. Les 32es de finale en direct : un choc Nice-Toulouse pour commencer\" and \"Coupe de France 2026/27 : Suivez en direct et en intégralité le match des 32e de finale entre Nice et Toulouse EN DIRECT\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: L&apos;Équipe.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-18T16:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.lequipe.fr/Football/actu-en-direct/les-32es-de-finale-en-direct-live/22747",
+    "sponsored": false
+  },
+  {
+    "slug": "fy-2026-ndaa-draft-registration-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "fy 2026 ndaa draft registration",
+    "secondaryKeywords": [
+      "fy 2026 ndaa draft registration",
+      "fy 2026 ndaa draft registration news",
+      "fy 2026 ndaa draft registration today"
+    ],
+    "tags": [
+      "fy 2026 ndaa draft registration",
+      "us trends",
+      "entertainment",
+      "the hill"
+    ],
+    "title": "fy 2026 ndaa draft registration: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Automatic draft registration to start Friday with no plan in place. \"fy 2026 ndaa draft registration\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"fy 2026 ndaa draft registration\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Hill and national outlets.",
+      "Top reported coverage includes: \"Automatic draft registration to start Friday with no plan in place\" and \"Men ages 18-26 will automatically be registered for U.S. military draft starting Dec. 18\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: The Hill.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-18T16:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
+    "sponsored": false
+  },
+  {
+    "slug": "nvidia-share-price-outlook-2031-us-trend",
+    "category": "finance-economy",
+    "focusKeyword": "nvidia share price outlook 2031",
+    "secondaryKeywords": [
+      "nvidia share price outlook 2031",
+      "nvidia share price outlook 2031 news",
+      "nvidia share price outlook 2031 today"
+    ],
+    "tags": [
+      "nvidia share price outlook 2031",
+      "us trends",
+      "finance-economy",
+      "the motley fool"
+    ],
+    "title": "nvidia share price outlook 2031: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027. \"nvidia share price outlook 2031\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nvidia share price outlook 2031\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Motley Fool and national outlets.",
+      "Top reported coverage includes: \"Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027\" and \"3 Forces Are Driving Nvidia’s Rollercoaster Stock Moves— the Key One Is the Scariest\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: The Motley Fool.",
+      "Category: finance-economy."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-18T16:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.fool.com/investing/2026/12/17/prediction-a-usd5-000-investment-in-nvidia-now-will-be-worth-this-much-by-the-end-of-2027/",
+    "sponsored": false
+  },
+  {
+    "slug": "katie-holmes-us-trend",
+    "category": "finance-economy",
+    "focusKeyword": "katie holmes",
+    "secondaryKeywords": [
+      "katie holmes",
+      "katie holmes news",
+      "katie holmes today"
+    ],
+    "tags": [
+      "katie holmes",
+      "us trends",
+      "finance-economy",
+      "people.com"
+    ],
+    "title": "katie holmes: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Katie Holmes’ Boyfriend Celebrates Her 48th Birthday with Rare Photos and Videos of Their Life Together. \"katie holmes\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"katie holmes\" surged across United States search engines today, reaching 200+ searches as readers followed updates from People.com and national outlets.",
+      "Top reported coverage includes: \"Katie Holmes’ Boyfriend Celebrates Her 48th Birthday with Rare Photos and Videos of Their Life Together\" and \"Katie Holmes at 48: Inside her and Suri&apos;s bold new chapter after a life-changing year\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: People.com.",
+      "Category: finance-economy."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-18T16:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://people.com/katie-holmes-boyfriend-shares-rare-photos-and-videos-for-her-48th-birthday-12392604",
+    "sponsored": false
+  },
+  {
+    "slug": "iphone-settlement-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "iphone settlement",
+    "secondaryKeywords": [
+      "iphone settlement",
+      "iphone settlement news",
+      "iphone settlement today"
+    ],
+    "tags": [
+      "iphone settlement",
       "us trends",
       "tech-gaming",
-      "nbc news"
+      "yahoo finance"
     ],
-    "title": "4: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China. \"4\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "iphone settlement: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Apple’s iPhone settlement deadline is Monday. Here’s how to claim up to $95.. \"iphone settlement\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"4\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NBC News and national outlets.",
-      "Top reported coverage includes: \"Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China\" and \"Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally\".",
+      "\"iphone settlement\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Yahoo Finance and national outlets.",
+      "Top reported coverage includes: \"Apple’s iPhone settlement deadline is Monday. Here’s how to claim up to $95.\" and \"Apple customers could get $95, but should act fast\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: NBC News.",
+      "Primary coverage: Yahoo Finance.",
       "Category: tech-gaming."
     ],
     "heatScore": 87,
@@ -183,110 +331,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T09:20:00.000Z",
+    "publishedAt": "2026-12-18T16:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+    "sourceUrl": "https://finance.yahoo.com/personal-finance/banking/article/apples-iphone-settlement-deadline-is-monday-heres-how-to-claim-up-to-95-154906038.html",
     "sponsored": false
   },
   {
-    "slug": "daniela-amodei-us-trend",
+    "slug": "dave-bautista-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "daniela amodei",
+    "focusKeyword": "dave bautista",
     "secondaryKeywords": [
-      "daniela amodei",
-      "daniela amodei news",
-      "daniela amodei today"
+      "dave bautista",
+      "dave bautista news",
+      "dave bautista today"
     ],
     "tags": [
-      "daniela amodei",
+      "dave bautista",
       "us trends",
       "tech-gaming",
-      "cnbc"
+      "the spun"
     ],
-    "title": "daniela amodei: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Anthropic&apos;s Daniela Amodei becomes the richest self-made woman in America. \"daniela amodei\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "dave bautista: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "WWE Legend Dave Bautista Calling For President Trump To Be Investigated. \"dave bautista\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"daniela amodei\" surged across United States search engines today, reaching 100+ searches as readers followed updates from CNBC and national outlets.",
-      "Top reported coverage includes: \"Anthropic&apos;s Daniela Amodei becomes the richest self-made woman in America\" and \"Opinion AI (@opinionai)\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: CNBC.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T09:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-    "sponsored": false
-  },
-  {
-    "slug": "uconn-vs-florida-atlantic-prediction-us-trend",
-    "category": "sports",
-    "focusKeyword": "uconn vs florida atlantic prediction",
-    "secondaryKeywords": [
-      "uconn vs florida atlantic prediction",
-      "uconn vs florida atlantic prediction news",
-      "uconn vs florida atlantic prediction today"
-    ],
-    "tags": [
-      "uconn vs florida atlantic prediction",
-      "us trends",
-      "sports",
-      "ct insider"
-    ],
-    "title": "uconn vs florida atlantic prediction: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "How to watch UConn vs. FAU in Boca Raton Bowl: Time, TV, and more. \"uconn vs florida atlantic prediction\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"uconn vs florida atlantic prediction\" surged across United States search engines today, reaching 100+ searches as readers followed updates from CT Insider and national outlets.",
-      "Top reported coverage includes: \"How to watch UConn vs. FAU in Boca Raton Bowl: Time, TV, and more\" and \"Boca Raton Bowl: Parking, Traffic, Pep Rally Details For UConn vs. FAU\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: CT Insider.",
-      "Category: sports."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T09:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.ctinsider.com/sports/uconn-football/article/uconn-florida-atlantic-fau-boca-raton-bowl-huskies-22583123.php",
-    "sponsored": false
-  },
-  {
-    "slug": "madeleine-frank-reeves-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "madeleine frank reeves",
-    "secondaryKeywords": [
-      "madeleine frank reeves",
-      "madeleine frank reeves news",
-      "madeleine frank reeves today"
-    ],
-    "tags": [
-      "madeleine frank reeves",
-      "us trends",
-      "tech-gaming",
-      "page six"
-    ],
-    "title": "madeleine frank reeves: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Exclusive | Chris Noth responds to &apos;deeply offensive&apos; cheating allegations by former Harvard student. \"madeleine frank reeves\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"madeleine frank reeves\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Page Six and national outlets.",
-      "Top reported coverage includes: \"Exclusive | Chris Noth responds to &apos;deeply offensive&apos; cheating allegations by former Harvard student\" and \"Chris Noth responds to cheating allegations from former Harvard student who met him in NYC\".",
+      "\"dave bautista\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Spun and national outlets.",
+      "Top reported coverage includes: \"WWE Legend Dave Bautista Calling For President Trump To Be Investigated\" and \"Dusty Rhodes wanted to keep former WWE star away from Vince McMahon to avoid premature main roster call-up\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Page Six.",
+      "Primary coverage: The Spun.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -294,83 +368,9 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T09:00:00.000Z",
+    "publishedAt": "2026-12-18T16:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://pagesix.com/2026/12/16/celebrity-news/chris-noth-responds-to-deeply-offensive-cheating-allegations-by-former-harvard-student/",
-    "sponsored": false
-  },
-  {
-    "slug": "gambit-doomsday-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "gambit doomsday",
-    "secondaryKeywords": [
-      "gambit doomsday",
-      "gambit doomsday news",
-      "gambit doomsday today"
-    ],
-    "tags": [
-      "gambit doomsday",
-      "us trends",
-      "tech-gaming",
-      "imdb"
-    ],
-    "title": "gambit doomsday: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Channing Tatum Explains Gambit Accent in ‘Avengers: Doomsday’ & Why It’s Hard to Understand Him. \"gambit doomsday\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"gambit doomsday\" surged across United States search engines today, reaching 100+ searches as readers followed updates from IMDb and national outlets.",
-      "Top reported coverage includes: \"Channing Tatum Explains Gambit Accent in ‘Avengers: Doomsday’ & Why It’s Hard to Understand Him\" and \"Channing Tatum Addresses Gambit’s Cajun Dialect Ahead Of Avengers: Doomsday\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: IMDb.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T08:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
-    "sponsored": false
-  },
-  {
-    "slug": "xqc-us-trend",
-    "category": "sports",
-    "focusKeyword": "xqc",
-    "secondaryKeywords": [
-      "xqc",
-      "xqc news",
-      "xqc today"
-    ],
-    "tags": [
-      "xqc",
-      "us trends",
-      "sports",
-      "yahoo tech"
-    ],
-    "title": "xqc: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead. \"xqc\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"xqc\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo Tech and national outlets.",
-      "Top reported coverage includes: \"xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead\" and \"xQc Builds Game with AI Swarms and Zero Code\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Yahoo Tech.",
-      "Category: sports."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T08:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html",
+    "sourceUrl": "https://thespun.com/wrestling/wwe-legend-dave-bautista-calling-for-president-trump-to-be-investigated",
     "sponsored": false
   }
 ];
