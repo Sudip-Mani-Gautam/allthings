@@ -1,181 +1,181 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-18T17:21:43.979Z
+ * Last synced: 2026-12-18T23:20:34.865Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "frosinone-lazio-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "frosinone - lazio",
-    "secondaryKeywords": [
-      "frosinone - lazio",
-      "frosinone - lazio news",
-      "frosinone - lazio today"
-    ],
-    "tags": [
-      "frosinone - lazio",
-      "us trends",
-      "entertainment",
-      "la gazzetta dello sport"
-    ],
-    "title": "frosinone - lazio: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Frosinone-Lazio, le formazioni ufficiali: Alvini con Kvernadze, Gattuso punta su Rovella. \"frosinone - lazio\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"frosinone - lazio\" surged across United States search engines today, reaching 200+ searches as readers followed updates from La Gazzetta dello Sport and national outlets.",
-      "Top reported coverage includes: \"Frosinone-Lazio, le formazioni ufficiali: Alvini con Kvernadze, Gattuso punta su Rovella\" and \"Frosinone-Lazio, ciociari a caccia dell&apos;impresa. Calò carica lo Stirpe: \"Giocheremo a viso aperto\"\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: La Gazzetta dello Sport.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T17:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.gazzetta.it/calcio/fantanews/18-12-2026/frosinone-lazio-formazioni-ufficiali-tutti-titolari.shtml",
-    "sponsored": false
-  },
-  {
-    "slug": "frosinone-vs-lazio-us-trend",
+    "slug": "college-football-today-us-trend",
     "category": "sports",
-    "focusKeyword": "frosinone vs lazio",
+    "focusKeyword": "college football today",
     "secondaryKeywords": [
-      "frosinone vs lazio",
-      "frosinone vs lazio news",
-      "frosinone vs lazio today"
+      "college football today",
+      "college football today news",
+      "college football today today"
     ],
     "tags": [
-      "frosinone vs lazio",
+      "college football today",
       "us trends",
       "sports",
-      "sports mole"
+      "espn"
     ],
-    "title": "frosinone vs lazio: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Preview: Frosinone vs Lazio - prediction, team news, lineups. \"frosinone vs lazio\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "college football today: Why It Is Trending in the US Today (20000+ Searches)",
+    "excerpt": "Court denies NCAA emergency appeal to keep QB Thomas Castellanos off field. \"college football today\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"frosinone vs lazio\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Sports Mole and national outlets.",
-      "Top reported coverage includes: \"Preview: Frosinone vs Lazio - prediction, team news, lineups\" and \"How former shoe salesman Massimiliano Alvini turned fearless Frosinone into the most exciting side in Serie A\".",
+      "\"college football today\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Court denies NCAA emergency appeal to keep QB Thomas Castellanos off field\" and \"NCAA asks for ruling on Texas Tech QB Thomas Castellanos after he was granted temporary restraining order to play in College Football Playoff against Miami\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Sports Mole.",
+      "Search volume: 20000+ US searches.",
+      "Primary coverage: ESPN.",
       "Category: sports."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 91,
+    "searchVolume": "20000+ Searches",
+    "searchNumeric": 20000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T16:50:00.000Z",
+    "publishedAt": "2026-12-18T23:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
+    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
     "sponsored": false
   },
   {
-    "slug": "scarlett-johansson-netflix-sci-fi-movie-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "scarlett johansson netflix sci-fi movie",
+    "slug": "knicks-vs-wizards-us-trend",
+    "category": "sports",
+    "focusKeyword": "knicks vs wizards",
     "secondaryKeywords": [
-      "scarlett johansson netflix sci-fi movie",
-      "scarlett johansson netflix sci-fi movie news",
-      "scarlett johansson netflix sci-fi movie today"
+      "knicks vs wizards",
+      "knicks vs wizards news",
+      "knicks vs wizards today"
     ],
     "tags": [
-      "scarlett johansson netflix sci-fi movie",
+      "knicks vs wizards",
       "us trends",
-      "entertainment",
-      "the new york times"
+      "sports",
+      "sportsgambler"
     ],
-    "title": "scarlett johansson netflix sci-fi movie: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "‘Ray Gunn’ Review: Welcome to the Future. \"scarlett johansson netflix sci-fi movie\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "knicks vs wizards: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "New York Knicks vs Washington Wizards Prediction, Picks & Odds | NBA Friday. \"knicks vs wizards\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"scarlett johansson netflix sci-fi movie\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"‘Ray Gunn’ Review: Welcome to the Future\" and \"Scarlett Johansson&apos;s New Netflix Sci-Fi Action Movie Is Near-Perfect on Rotten Tomatoes\".",
+      "\"knicks vs wizards\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Sportsgambler and national outlets.",
+      "Top reported coverage includes: \"New York Knicks vs Washington Wizards Prediction, Picks & Odds | NBA Friday\" and \"Preview: Wizards host Knicks on Friday\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: The New York Times.",
-      "Category: entertainment."
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Sportsgambler.",
+      "Category: sports."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T16:50:00.000Z",
+    "publishedAt": "2026-12-18T23:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
+    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/new-york-knicks-vs-washington-wizards-prediction-odds-6019978/",
     "sponsored": false
   },
   {
-    "slug": "cook-islands-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "cook islands",
+    "slug": "college-football-schedule-us-trend",
+    "category": "sports",
+    "focusKeyword": "college football schedule",
     "secondaryKeywords": [
-      "cook islands",
-      "cook islands news",
-      "cook islands today"
+      "college football schedule",
+      "college football schedule news",
+      "college football schedule today"
     ],
     "tags": [
-      "cook islands",
+      "college football schedule",
       "us trends",
-      "entertainment",
-      "rnz"
+      "sports",
+      "espn"
     ],
-    "title": "cook islands: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Former Fiji sprinter focused on building Cook Islands&apos; next generation of athletes. \"cook islands\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "college football schedule: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "2026 College Football Playoff and bowl game schedule: When and where to watch. \"college football schedule\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"cook islands\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from RNZ and national outlets.",
-      "Top reported coverage includes: \"Former Fiji sprinter focused on building Cook Islands&apos; next generation of athletes\" and \"Cook Islands PM Mark Brown cites merit as Te-Hani is youngest cabinet minister\".",
+      "\"college football schedule\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"2026 College Football Playoff and bowl game schedule: When and where to watch\" and \"2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: RNZ.",
-      "Category: entertainment."
+      "Primary coverage: ESPN.",
+      "Category: sports."
     ],
     "heatScore": 88,
     "searchVolume": "2000+ Searches",
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T16:40:00.000Z",
+    "publishedAt": "2026-12-18T23:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
+    "sourceUrl": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
     "sponsored": false
   },
   {
-    "slug": "nice-vs-toulouse-us-trend",
+    "slug": "mizzou-basketball-us-trend",
     "category": "sports",
-    "focusKeyword": "nice vs toulouse",
+    "focusKeyword": "mizzou basketball",
     "secondaryKeywords": [
-      "nice vs toulouse",
-      "nice vs toulouse news",
-      "nice vs toulouse today"
+      "mizzou basketball",
+      "mizzou basketball news",
+      "mizzou basketball today"
     ],
     "tags": [
-      "nice vs toulouse",
+      "mizzou basketball",
       "us trends",
       "sports",
-      "l&apos;équipe"
+      "espn"
     ],
-    "title": "nice vs toulouse: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "DIRECT. Les 32es de finale en direct : un choc Nice-Toulouse pour commencer. \"nice vs toulouse\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "mizzou basketball: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Missouri&apos;s Mark Mitchell (ankle) out vs. Indiana after eligibility restored. \"mizzou basketball\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"nice vs toulouse\" surged across United States search engines today, reaching 500+ searches as readers followed updates from L&apos;Équipe and national outlets.",
-      "Top reported coverage includes: \"DIRECT. Les 32es de finale en direct : un choc Nice-Toulouse pour commencer\" and \"Coupe de France 2026/27 : Suivez en direct et en intégralité le match des 32e de finale entre Nice et Toulouse EN DIRECT\".",
+      "\"mizzou basketball\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Missouri&apos;s Mark Mitchell (ankle) out vs. Indiana after eligibility restored\" and \"Mark Mitchell regains eligibility for Mizzou\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-18T23:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
+    "sponsored": false
+  },
+  {
+    "slug": "florida-basketball-us-trend",
+    "category": "sports",
+    "focusKeyword": "florida basketball",
+    "secondaryKeywords": [
+      "florida basketball",
+      "florida basketball news",
+      "florida basketball today"
+    ],
+    "tags": [
+      "florida basketball",
+      "us trends",
+      "sports",
+      "florida gators"
+    ],
+    "title": "florida basketball: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "No. 7 Florida vs Grand Canyon (Friday, 6 pm). \"florida basketball\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"florida basketball\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Florida Gators and national outlets.",
+      "Top reported coverage includes: \"No. 7 Florida vs Grand Canyon (Friday, 6 pm)\" and \"How to watch Florida basketball vs Grand Canyon | TV channel, streaming\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: L&apos;Équipe.",
+      "Primary coverage: Florida Gators.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -183,147 +183,147 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T16:40:00.000Z",
+    "publishedAt": "2026-12-18T23:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.lequipe.fr/Football/actu-en-direct/les-32es-de-finale-en-direct-live/22747",
+    "sourceUrl": "https://floridagators.com/news/2026/12/17/mens-basketball-florida-vs-grand-canyon-dec-18-2026",
     "sponsored": false
   },
   {
-    "slug": "fy-2026-ndaa-draft-registration-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "fy 2026 ndaa draft registration",
+    "slug": "bre-tiesi-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "bre tiesi",
     "secondaryKeywords": [
-      "fy 2026 ndaa draft registration",
-      "fy 2026 ndaa draft registration news",
-      "fy 2026 ndaa draft registration today"
+      "bre tiesi",
+      "bre tiesi news",
+      "bre tiesi today"
     ],
     "tags": [
-      "fy 2026 ndaa draft registration",
+      "bre tiesi",
       "us trends",
-      "entertainment",
-      "the hill"
-    ],
-    "title": "fy 2026 ndaa draft registration: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Automatic draft registration to start Friday with no plan in place. \"fy 2026 ndaa draft registration\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"fy 2026 ndaa draft registration\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Hill and national outlets.",
-      "Top reported coverage includes: \"Automatic draft registration to start Friday with no plan in place\" and \"Men ages 18-26 will automatically be registered for U.S. military draft starting Dec. 18\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: The Hill.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T16:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
-    "sponsored": false
-  },
-  {
-    "slug": "nvidia-share-price-outlook-2031-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "nvidia share price outlook 2031",
-    "secondaryKeywords": [
-      "nvidia share price outlook 2031",
-      "nvidia share price outlook 2031 news",
-      "nvidia share price outlook 2031 today"
-    ],
-    "tags": [
-      "nvidia share price outlook 2031",
-      "us trends",
-      "finance-economy",
-      "the motley fool"
-    ],
-    "title": "nvidia share price outlook 2031: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027. \"nvidia share price outlook 2031\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"nvidia share price outlook 2031\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Motley Fool and national outlets.",
-      "Top reported coverage includes: \"Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027\" and \"3 Forces Are Driving Nvidia’s Rollercoaster Stock Moves— the Key One Is the Scariest\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: The Motley Fool.",
-      "Category: finance-economy."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T16:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.fool.com/investing/2026/12/17/prediction-a-usd5-000-investment-in-nvidia-now-will-be-worth-this-much-by-the-end-of-2027/",
-    "sponsored": false
-  },
-  {
-    "slug": "katie-holmes-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "katie holmes",
-    "secondaryKeywords": [
-      "katie holmes",
-      "katie holmes news",
-      "katie holmes today"
-    ],
-    "tags": [
-      "katie holmes",
-      "us trends",
-      "finance-economy",
+      "tech-gaming",
       "people.com"
     ],
-    "title": "katie holmes: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Katie Holmes’ Boyfriend Celebrates Her 48th Birthday with Rare Photos and Videos of Their Life Together. \"katie holmes\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "bre tiesi: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Bre Tiesi Reveals Rule in Her Open Relationship with Nick Cannon (Exclusive). \"bre tiesi\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"katie holmes\" surged across United States search engines today, reaching 200+ searches as readers followed updates from People.com and national outlets.",
-      "Top reported coverage includes: \"Katie Holmes’ Boyfriend Celebrates Her 48th Birthday with Rare Photos and Videos of Their Life Together\" and \"Katie Holmes at 48: Inside her and Suri&apos;s bold new chapter after a life-changing year\".",
+      "\"bre tiesi\" surged across United States search engines today, reaching 500+ searches as readers followed updates from People.com and national outlets.",
+      "Top reported coverage includes: \"Bre Tiesi Reveals Rule in Her Open Relationship with Nick Cannon (Exclusive)\" and \"Inside Nick Cannon’s Relationship With Bre Tiesi Ahead of ‘Raising the Cannons’\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: People.com.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-18T23:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://people.com/bre-tiesi-reveals-rule-open-relationship-nick-cannon-exclusive-12378597",
+    "sponsored": false
+  },
+  {
+    "slug": "is-anthony-davis-playing-tonight-us-trend",
+    "category": "sports",
+    "focusKeyword": "is anthony davis playing tonight",
+    "secondaryKeywords": [
+      "is anthony davis playing tonight",
+      "is anthony davis playing tonight news",
+      "is anthony davis playing tonight today"
+    ],
+    "tags": [
+      "is anthony davis playing tonight",
+      "us trends",
+      "sports",
+      "nbc sports"
+    ],
+    "title": "is anthony davis playing tonight: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Anthony Davis (back) now questionable Friday. \"is anthony davis playing tonight\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"is anthony davis playing tonight\" surged across United States search engines today, reaching 200+ searches as readers followed updates from NBC Sports and national outlets.",
+      "Top reported coverage includes: \"Anthony Davis (back) now questionable Friday\" and \"Alexandre Sarr Available To Face Celtics On Wednesday - NBA News | Fantasy Basketball\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: People.com.",
-      "Category: finance-economy."
+      "Primary coverage: NBC Sports.",
+      "Category: sports."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T16:30:00.000Z",
+    "publishedAt": "2026-12-18T23:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://people.com/katie-holmes-boyfriend-shares-rare-photos-and-videos-for-her-48th-birthday-12392604",
+    "sourceUrl": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/anthony-davis-back-now-questionable-friday",
     "sponsored": false
   },
   {
-    "slug": "iphone-settlement-us-trend",
+    "slug": "guant-namo-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "iphone settlement",
+    "focusKeyword": "guantánamo",
     "secondaryKeywords": [
-      "iphone settlement",
-      "iphone settlement news",
-      "iphone settlement today"
+      "guantánamo",
+      "guantánamo news",
+      "guantánamo today"
     ],
     "tags": [
-      "iphone settlement",
+      "guantánamo",
       "us trends",
       "tech-gaming",
-      "yahoo finance"
+      "the washington post"
     ],
-    "title": "iphone settlement: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Apple’s iPhone settlement deadline is Monday. Here’s how to claim up to $95.. \"iphone settlement\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "guantánamo: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay. \"guantánamo\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"iphone settlement\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Yahoo Finance and national outlets.",
-      "Top reported coverage includes: \"Apple’s iPhone settlement deadline is Monday. Here’s how to claim up to $95.\" and \"Apple customers could get $95, but should act fast\".",
+      "\"guantánamo\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Washington Post and national outlets.",
+      "Top reported coverage includes: \"Judge forbids Trump administration from sending immigrants to Guantánamo Bay\" and \"Judge strikes down Trump policy to hold ICE detainees in Guantanamo\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The Washington Post.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-18T23:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
+    "sponsored": false
+  },
+  {
+    "slug": "ps5-pro-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "ps5 pro",
+    "secondaryKeywords": [
+      "ps5 pro",
+      "ps5 pro news",
+      "ps5 pro today"
+    ],
+    "tags": [
+      "ps5 pro",
+      "us trends",
+      "tech-gaming",
+      "gamegpu"
+    ],
+    "title": "ps5 pro: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "The Veyra profile with two DLSS 5 passes improves GTA VI detail on PS5 Pro.. \"ps5 pro\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ps5 pro\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from GameGPU and national outlets.",
+      "Top reported coverage includes: \"The Veyra profile with two DLSS 5 passes improves GTA VI detail on PS5 Pro.\" and \"I&apos;m tracking the final PS5 and PS5 Pro stock before Christmas — live news and updates on the latest console availability\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: Yahoo Finance.",
+      "Primary coverage: GameGPU.",
       "Category: tech-gaming."
     ],
     "heatScore": 87,
@@ -331,46 +331,46 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T16:30:00.000Z",
+    "publishedAt": "2026-12-18T22:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://finance.yahoo.com/personal-finance/banking/article/apples-iphone-settlement-deadline-is-monday-heres-how-to-claim-up-to-95-154906038.html",
+    "sourceUrl": "https://en.gamegpu.com/news/igry/profil-veyra-s-dvumya-prokhodami-dlss-5-uluchshil-detalizatsiyu-gta-vi-na-ps5-pro",
     "sponsored": false
   },
   {
-    "slug": "dave-bautista-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "dave bautista",
+    "slug": "is-steph-curry-playing-tonight-us-trend",
+    "category": "sports",
+    "focusKeyword": "is steph curry playing tonight",
     "secondaryKeywords": [
-      "dave bautista",
-      "dave bautista news",
-      "dave bautista today"
+      "is steph curry playing tonight",
+      "is steph curry playing tonight news",
+      "is steph curry playing tonight today"
     ],
     "tags": [
-      "dave bautista",
+      "is steph curry playing tonight",
       "us trends",
-      "tech-gaming",
-      "the spun"
+      "sports",
+      "nbc sports bay area & california"
     ],
-    "title": "dave bautista: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "WWE Legend Dave Bautista Calling For President Trump To Be Investigated. \"dave bautista\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "is steph curry playing tonight: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Steph Curry ‘feeling better,&apos; per Steve Kerr, questionable for Warriors-Raptors. \"is steph curry playing tonight\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"dave bautista\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Spun and national outlets.",
-      "Top reported coverage includes: \"WWE Legend Dave Bautista Calling For President Trump To Be Investigated\" and \"Dusty Rhodes wanted to keep former WWE star away from Vince McMahon to avoid premature main roster call-up\".",
+      "\"is steph curry playing tonight\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NBC Sports Bay Area & California and national outlets.",
+      "Top reported coverage includes: \"Steph Curry ‘feeling better,&apos; per Steve Kerr, questionable for Warriors-Raptors\" and \"Stephen Curry out for Wednesday&apos;s game with right elbow soreness\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: The Spun.",
-      "Category: tech-gaming."
+      "Search volume: 500+ US searches.",
+      "Primary coverage: NBC Sports Bay Area & California.",
+      "Category: sports."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T16:30:00.000Z",
+    "publishedAt": "2026-12-18T22:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://thespun.com/wrestling/wwe-legend-dave-bautista-calling-for-president-trump-to-be-investigated",
+    "sourceUrl": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-elbow-injury-update-raptors/1989335/",
     "sponsored": false
   }
 ];
