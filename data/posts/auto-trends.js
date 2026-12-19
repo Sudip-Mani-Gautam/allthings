@@ -1,102 +1,324 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-18T23:20:34.865Z
+ * Last synced: 2026-12-19T03:48:45.605Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "college-football-today-us-trend",
-    "category": "sports",
-    "focusKeyword": "college football today",
+    "slug": "austin-reaves-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "austin reaves",
     "secondaryKeywords": [
-      "college football today",
-      "college football today news",
-      "college football today today"
+      "austin reaves",
+      "austin reaves news",
+      "austin reaves today"
     ],
     "tags": [
-      "college football today",
+      "austin reaves",
       "us trends",
-      "sports",
-      "espn"
+      "entertainment",
+      "yahoo sports"
     ],
-    "title": "college football today: Why It Is Trending in the US Today (20000+ Searches)",
-    "excerpt": "Court denies NCAA emergency appeal to keep QB Thomas Castellanos off field. \"college football today\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "austin reaves: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Walker Kessler flexing his clutch gene with Luka Doncic, Austin Reaves reaping benefits. \"austin reaves\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"college football today\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Court denies NCAA emergency appeal to keep QB Thomas Castellanos off field\" and \"NCAA asks for ruling on Texas Tech QB Thomas Castellanos after he was granted temporary restraining order to play in College Football Playoff against Miami\".",
+      "\"austin reaves\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Walker Kessler flexing his clutch gene with Luka Doncic, Austin Reaves reaping benefits\" and \"Walker Kessler rises up for the dunk\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 20000+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: entertainment."
     ],
-    "heatScore": 91,
-    "searchVolume": "20000+ Searches",
-    "searchNumeric": 20000,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T23:00:00.000Z",
+    "publishedAt": "2026-12-19T03:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+    "sourceUrl": "https://sports.yahoo.com/nba/articles/walker-kessler-flexing-clutch-gene-013000983.html",
     "sponsored": false
   },
   {
-    "slug": "knicks-vs-wizards-us-trend",
-    "category": "sports",
-    "focusKeyword": "knicks vs wizards",
+    "slug": "boston-blue-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "boston blue",
     "secondaryKeywords": [
-      "knicks vs wizards",
-      "knicks vs wizards news",
-      "knicks vs wizards today"
+      "boston blue",
+      "boston blue news",
+      "boston blue today"
     ],
     "tags": [
-      "knicks vs wizards",
+      "boston blue",
+      "us trends",
+      "tech-gaming",
+      "tv insider"
+    ],
+    "title": "boston blue: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "&apos;Boston Blue&apos;: Danny Vows to Die for Elena in Panicked Call to Baez in Fall Finale Sneak Peek. \"boston blue\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"boston blue\" surged across United States search engines today, reaching 500+ searches as readers followed updates from TV Insider and national outlets.",
+      "Top reported coverage includes: \"&apos;Boston Blue&apos;: Danny Vows to Die for Elena in Panicked Call to Baez in Fall Finale Sneak Peek\" and \"‘Blue Bloods’ Star Officially Set for Franchise Return on CBS\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: TV Insider.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.tvinsider.com/1344463/boston-blue-season-2-fall-finale-clip-danny-baez-call-elena-kidnapped/",
+    "sponsored": false
+  },
+  {
+    "slug": "elizabeth-olsen-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "elizabeth olsen",
+    "secondaryKeywords": [
+      "elizabeth olsen",
+      "elizabeth olsen news",
+      "elizabeth olsen today"
+    ],
+    "tags": [
+      "elizabeth olsen",
+      "us trends",
+      "tech-gaming",
+      "netflix life"
+    ],
+    "title": "elizabeth olsen: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "7 reasons to binge Elizabeth Olsen’s Sorry for Your Loss on Netflix. \"elizabeth olsen\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"elizabeth olsen\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Netflix Life and national outlets.",
+      "Top reported coverage includes: \"7 reasons to binge Elizabeth Olsen’s Sorry for Your Loss on Netflix\" and \"Is Elizabeth Olsen’s Scarlet Witch in ‘Avengers: Doomsday’? Wanda Maximoff Details Explained\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Netflix Life.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://netflixlife.com/7-reasons-binge-elizabeth-olsen-sorry-for-your-loss-on-netflix",
+    "sponsored": false
+  },
+  {
+    "slug": "wild-hockey-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "wild hockey",
+    "secondaryKeywords": [
+      "wild hockey",
+      "wild hockey news",
+      "wild hockey today"
+    ],
+    "tags": [
+      "wild hockey",
+      "us trends",
+      "entertainment",
+      "idaho press"
+    ],
+    "title": "wild hockey: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Ducks Wild Hockey. \"wild hockey\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"wild hockey\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Idaho Press and national outlets.",
+      "Top reported coverage includes: \"Ducks Wild Hockey\" and \"Anaheim Ducks Stax\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Idaho Press.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.idahopress.com/sports/national/ducks-wild-hockey/image_3249d751-96bc-5c67-a12d-8999922ab20a.html",
+    "sponsored": false
+  },
+  {
+    "slug": "ladera-ranch-cancer-cluster-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "ladera ranch cancer cluster",
+    "secondaryKeywords": [
+      "ladera ranch cancer cluster",
+      "ladera ranch cancer cluster news",
+      "ladera ranch cancer cluster today"
+    ],
+    "tags": [
+      "ladera ranch cancer cluster",
+      "us trends",
+      "entertainment",
+      "cbs news"
+    ],
+    "title": "ladera ranch cancer cluster: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "California health officials identify cancer cluster in Orange County&apos;s Ladera Ranch. \"ladera ranch cancer cluster\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ladera ranch cancer cluster\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS News and national outlets.",
+      "Top reported coverage includes: \"California health officials identify cancer cluster in Orange County&apos;s Ladera Ranch\" and \"California health officials confirm Ewing sarcoma cluster in Ladera Ranch\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: CBS News.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.cbsnews.com/losangeles/news/ladera-ranch-cancer-cluster-orange-county-california-health-officials/",
+    "sponsored": false
+  },
+  {
+    "slug": "iona-basketball-us-trend",
+    "category": "sports",
+    "focusKeyword": "iona basketball",
+    "secondaryKeywords": [
+      "iona basketball",
+      "iona basketball news",
+      "iona basketball today"
+    ],
+    "tags": [
+      "iona basketball",
       "us trends",
       "sports",
       "sportsgambler"
     ],
-    "title": "knicks vs wizards: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "New York Knicks vs Washington Wizards Prediction, Picks & Odds | NBA Friday. \"knicks vs wizards\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "iona basketball: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Iona vs Saint Mary&apos;s Prediction, Picks & Odds | 18 Dec 2026. \"iona basketball\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"knicks vs wizards\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Sportsgambler and national outlets.",
-      "Top reported coverage includes: \"New York Knicks vs Washington Wizards Prediction, Picks & Odds | NBA Friday\" and \"Preview: Wizards host Knicks on Friday\".",
+      "\"iona basketball\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Sportsgambler and national outlets.",
+      "Top reported coverage includes: \"Iona vs Saint Mary&apos;s Prediction, Picks & Odds | 18 Dec 2026\" and \"Iona Gaels vs St. Mary&apos;s Gaels Prediction, 12/18/2026 College Basketball Picks, Best Bets & Odds\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 1000+ US searches.",
+      "Search volume: 200+ US searches.",
       "Primary coverage: Sportsgambler.",
       "Category: sports."
     ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T23:00:00.000Z",
+    "publishedAt": "2026-12-19T03:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/new-york-knicks-vs-washington-wizards-prediction-odds-6019978/",
+    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/iona-gaels-vs-saint-mary-s-gaels-prediction-odds-2026-12-18/",
     "sponsored": false
   },
   {
-    "slug": "college-football-schedule-us-trend",
-    "category": "sports",
-    "focusKeyword": "college football schedule",
+    "slug": "eternals-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "eternals",
     "secondaryKeywords": [
-      "college football schedule",
-      "college football schedule news",
-      "college football schedule today"
+      "eternals",
+      "eternals news",
+      "eternals today"
     ],
     "tags": [
-      "college football schedule",
+      "eternals",
+      "us trends",
+      "entertainment",
+      "the cut"
+    ],
+    "title": "eternals: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Do Not Call Kit Harington a ‘Hunk’. \"eternals\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"eternals\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Cut and national outlets.",
+      "Top reported coverage includes: \"Do Not Call Kit Harington a ‘Hunk’\" and \"‘It’s Demeaning’: Kit Harington Doesn’t Think Men Should Be Called ‘Heartthrobs’ Anymore\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The Cut.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.thecut.com/article/do-not-call-kit-harington-a-hunk.html",
+    "sponsored": false
+  },
+  {
+    "slug": "timberwolves-us-trend",
+    "category": "sports",
+    "focusKeyword": "timberwolves",
+    "secondaryKeywords": [
+      "timberwolves",
+      "timberwolves news",
+      "timberwolves today"
+    ],
+    "tags": [
+      "timberwolves",
       "us trends",
       "sports",
       "espn"
     ],
-    "title": "college football schedule: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "2026 College Football Playoff and bowl game schedule: When and where to watch. \"college football schedule\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "timberwolves: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka. \"timberwolves\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"college football schedule\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"2026 College Football Playoff and bowl game schedule: When and where to watch\" and \"2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels\".",
+      "\"timberwolves\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka\" and \"Game Preview #29: Wolves vs Lakers Discussion Thread\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-19T03:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/fantasy/basketball/story/_/id/50817835/fantasy-basketball-tips-nba-betting-picks-today",
+    "sponsored": false
+  },
+  {
+    "slug": "nhl-standings-us-trend",
+    "category": "sports",
+    "focusKeyword": "nhl standings",
+    "secondaryKeywords": [
+      "nhl standings",
+      "nhl standings news",
+      "nhl standings today"
+    ],
+    "tags": [
+      "nhl standings",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "nhl standings: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "NHL Tonight: What to watch in each of Sunday&apos;s four games. \"nhl standings\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nhl standings\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"NHL Tonight: What to watch in each of Sunday&apos;s four games\" and \"NHL nationally televised games for week of Dec. 7\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
@@ -109,268 +331,46 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T23:00:00.000Z",
+    "publishedAt": "2026-12-19T03:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
+    "sourceUrl": "https://www.espn.com/nhl/story/_/id/50761305/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
     "sponsored": false
   },
   {
-    "slug": "mizzou-basketball-us-trend",
+    "slug": "mn-wild-us-trend",
     "category": "sports",
-    "focusKeyword": "mizzou basketball",
+    "focusKeyword": "mn wild",
     "secondaryKeywords": [
-      "mizzou basketball",
-      "mizzou basketball news",
-      "mizzou basketball today"
+      "mn wild",
+      "mn wild news",
+      "mn wild today"
     ],
     "tags": [
-      "mizzou basketball",
+      "mn wild",
       "us trends",
       "sports",
-      "espn"
+      "the new york times"
     ],
-    "title": "mizzou basketball: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Missouri&apos;s Mark Mitchell (ankle) out vs. Indiana after eligibility restored. \"mizzou basketball\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "mn wild: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Minnesota Wild live news updates: Latest from Michael Russo and Joe Smith - The Athletic. \"mn wild\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"mizzou basketball\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Missouri&apos;s Mark Mitchell (ankle) out vs. Indiana after eligibility restored\" and \"Mark Mitchell regains eligibility for Mizzou\".",
+      "\"mn wild\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"Minnesota Wild live news updates: Latest from Michael Russo and Joe Smith - The Athletic\" and \"NHL Trade Rumors: Minnesota Wild Have 3 Options For Quinn Hughes&apos; Future and They Aren&apos;t Great\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: ESPN.",
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: The New York Times.",
       "Category: sports."
     ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-18T23:00:00.000Z",
+    "publishedAt": "2026-12-19T03:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/mens-college-basketball/story/_/id/50819570/judge-grants-tro-restores-mitchell-missouri-eligibility",
-    "sponsored": false
-  },
-  {
-    "slug": "florida-basketball-us-trend",
-    "category": "sports",
-    "focusKeyword": "florida basketball",
-    "secondaryKeywords": [
-      "florida basketball",
-      "florida basketball news",
-      "florida basketball today"
-    ],
-    "tags": [
-      "florida basketball",
-      "us trends",
-      "sports",
-      "florida gators"
-    ],
-    "title": "florida basketball: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "No. 7 Florida vs Grand Canyon (Friday, 6 pm). \"florida basketball\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"florida basketball\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Florida Gators and national outlets.",
-      "Top reported coverage includes: \"No. 7 Florida vs Grand Canyon (Friday, 6 pm)\" and \"How to watch Florida basketball vs Grand Canyon | TV channel, streaming\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Florida Gators.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T23:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://floridagators.com/news/2026/12/17/mens-basketball-florida-vs-grand-canyon-dec-18-2026",
-    "sponsored": false
-  },
-  {
-    "slug": "bre-tiesi-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "bre tiesi",
-    "secondaryKeywords": [
-      "bre tiesi",
-      "bre tiesi news",
-      "bre tiesi today"
-    ],
-    "tags": [
-      "bre tiesi",
-      "us trends",
-      "tech-gaming",
-      "people.com"
-    ],
-    "title": "bre tiesi: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Bre Tiesi Reveals Rule in Her Open Relationship with Nick Cannon (Exclusive). \"bre tiesi\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"bre tiesi\" surged across United States search engines today, reaching 500+ searches as readers followed updates from People.com and national outlets.",
-      "Top reported coverage includes: \"Bre Tiesi Reveals Rule in Her Open Relationship with Nick Cannon (Exclusive)\" and \"Inside Nick Cannon’s Relationship With Bre Tiesi Ahead of ‘Raising the Cannons’\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: People.com.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T23:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://people.com/bre-tiesi-reveals-rule-open-relationship-nick-cannon-exclusive-12378597",
-    "sponsored": false
-  },
-  {
-    "slug": "is-anthony-davis-playing-tonight-us-trend",
-    "category": "sports",
-    "focusKeyword": "is anthony davis playing tonight",
-    "secondaryKeywords": [
-      "is anthony davis playing tonight",
-      "is anthony davis playing tonight news",
-      "is anthony davis playing tonight today"
-    ],
-    "tags": [
-      "is anthony davis playing tonight",
-      "us trends",
-      "sports",
-      "nbc sports"
-    ],
-    "title": "is anthony davis playing tonight: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Anthony Davis (back) now questionable Friday. \"is anthony davis playing tonight\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"is anthony davis playing tonight\" surged across United States search engines today, reaching 200+ searches as readers followed updates from NBC Sports and national outlets.",
-      "Top reported coverage includes: \"Anthony Davis (back) now questionable Friday\" and \"Alexandre Sarr Available To Face Celtics On Wednesday - NBA News | Fantasy Basketball\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: NBC Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T23:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/anthony-davis-back-now-questionable-friday",
-    "sponsored": false
-  },
-  {
-    "slug": "guant-namo-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "guantánamo",
-    "secondaryKeywords": [
-      "guantánamo",
-      "guantánamo news",
-      "guantánamo today"
-    ],
-    "tags": [
-      "guantánamo",
-      "us trends",
-      "tech-gaming",
-      "the washington post"
-    ],
-    "title": "guantánamo: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay. \"guantánamo\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"guantánamo\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Washington Post and national outlets.",
-      "Top reported coverage includes: \"Judge forbids Trump administration from sending immigrants to Guantánamo Bay\" and \"Judge strikes down Trump policy to hold ICE detainees in Guantanamo\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: The Washington Post.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T23:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
-    "sponsored": false
-  },
-  {
-    "slug": "ps5-pro-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "ps5 pro",
-    "secondaryKeywords": [
-      "ps5 pro",
-      "ps5 pro news",
-      "ps5 pro today"
-    ],
-    "tags": [
-      "ps5 pro",
-      "us trends",
-      "tech-gaming",
-      "gamegpu"
-    ],
-    "title": "ps5 pro: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "The Veyra profile with two DLSS 5 passes improves GTA VI detail on PS5 Pro.. \"ps5 pro\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"ps5 pro\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from GameGPU and national outlets.",
-      "Top reported coverage includes: \"The Veyra profile with two DLSS 5 passes improves GTA VI detail on PS5 Pro.\" and \"I&apos;m tracking the final PS5 and PS5 Pro stock before Christmas — live news and updates on the latest console availability\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: GameGPU.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T22:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://en.gamegpu.com/news/igry/profil-veyra-s-dvumya-prokhodami-dlss-5-uluchshil-detalizatsiyu-gta-vi-na-ps5-pro",
-    "sponsored": false
-  },
-  {
-    "slug": "is-steph-curry-playing-tonight-us-trend",
-    "category": "sports",
-    "focusKeyword": "is steph curry playing tonight",
-    "secondaryKeywords": [
-      "is steph curry playing tonight",
-      "is steph curry playing tonight news",
-      "is steph curry playing tonight today"
-    ],
-    "tags": [
-      "is steph curry playing tonight",
-      "us trends",
-      "sports",
-      "nbc sports bay area & california"
-    ],
-    "title": "is steph curry playing tonight: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Steph Curry ‘feeling better,&apos; per Steve Kerr, questionable for Warriors-Raptors. \"is steph curry playing tonight\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"is steph curry playing tonight\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NBC Sports Bay Area & California and national outlets.",
-      "Top reported coverage includes: \"Steph Curry ‘feeling better,&apos; per Steve Kerr, questionable for Warriors-Raptors\" and \"Stephen Curry out for Wednesday&apos;s game with right elbow soreness\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: NBC Sports Bay Area & California.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-18T22:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-elbow-injury-update-raptors/1989335/",
+    "sourceUrl": "https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog/",
     "sponsored": false
   }
 ];
