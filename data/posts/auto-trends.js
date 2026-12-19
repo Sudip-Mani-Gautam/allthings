@@ -1,376 +1,376 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-19T03:48:45.605Z
+ * Last synced: 2026-12-19T09:51:31.173Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "austin-reaves-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "austin reaves",
+    "slug": "rocket-launch-today-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "rocket launch today",
     "secondaryKeywords": [
-      "austin reaves",
-      "austin reaves news",
-      "austin reaves today"
+      "rocket launch today",
+      "rocket launch today news",
+      "rocket launch today today"
     ],
     "tags": [
-      "austin reaves",
+      "rocket launch today",
       "us trends",
-      "entertainment",
-      "yahoo sports"
+      "retail-deals",
+      "spaceflight now"
     ],
-    "title": "austin reaves: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Walker Kessler flexing his clutch gene with Luka Doncic, Austin Reaves reaping benefits. \"austin reaves\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "rocket launch today: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida. \"rocket launch today\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"austin reaves\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Walker Kessler flexing his clutch gene with Luka Doncic, Austin Reaves reaping benefits\" and \"Walker Kessler rises up for the dunk\".",
+      "\"rocket launch today\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Spaceflight Now and national outlets.",
+      "Top reported coverage includes: \"Live coverage: SpaceX to launch Amazon Leo satellites from Florida\" and \"SpaceX Florida rocket launch: How to share photos of early morning liftoff\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: entertainment."
+      "Primary coverage: Spaceflight Now.",
+      "Category: retail-deals."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "publishedAt": "2026-12-19T08:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nba/articles/walker-kessler-flexing-clutch-gene-013000983.html",
+    "sourceUrl": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
     "sponsored": false
   },
   {
-    "slug": "boston-blue-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "boston blue",
-    "secondaryKeywords": [
-      "boston blue",
-      "boston blue news",
-      "boston blue today"
-    ],
-    "tags": [
-      "boston blue",
-      "us trends",
-      "tech-gaming",
-      "tv insider"
-    ],
-    "title": "boston blue: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "&apos;Boston Blue&apos;: Danny Vows to Die for Elena in Panicked Call to Baez in Fall Finale Sneak Peek. \"boston blue\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"boston blue\" surged across United States search engines today, reaching 500+ searches as readers followed updates from TV Insider and national outlets.",
-      "Top reported coverage includes: \"&apos;Boston Blue&apos;: Danny Vows to Die for Elena in Panicked Call to Baez in Fall Finale Sneak Peek\" and \"‘Blue Bloods’ Star Officially Set for Franchise Return on CBS\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: TV Insider.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.tvinsider.com/1344463/boston-blue-season-2-fall-finale-clip-danny-baez-call-elena-kidnapped/",
-    "sponsored": false
-  },
-  {
-    "slug": "elizabeth-olsen-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "elizabeth olsen",
-    "secondaryKeywords": [
-      "elizabeth olsen",
-      "elizabeth olsen news",
-      "elizabeth olsen today"
-    ],
-    "tags": [
-      "elizabeth olsen",
-      "us trends",
-      "tech-gaming",
-      "netflix life"
-    ],
-    "title": "elizabeth olsen: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "7 reasons to binge Elizabeth Olsen’s Sorry for Your Loss on Netflix. \"elizabeth olsen\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"elizabeth olsen\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Netflix Life and national outlets.",
-      "Top reported coverage includes: \"7 reasons to binge Elizabeth Olsen’s Sorry for Your Loss on Netflix\" and \"Is Elizabeth Olsen’s Scarlet Witch in ‘Avengers: Doomsday’? Wanda Maximoff Details Explained\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Netflix Life.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://netflixlife.com/7-reasons-binge-elizabeth-olsen-sorry-for-your-loss-on-netflix",
-    "sponsored": false
-  },
-  {
-    "slug": "wild-hockey-us-trend",
+    "slug": "kathryn-newton-us-trend",
     "category": "entertainment",
-    "focusKeyword": "wild hockey",
+    "focusKeyword": "kathryn newton",
     "secondaryKeywords": [
-      "wild hockey",
-      "wild hockey news",
-      "wild hockey today"
+      "kathryn newton",
+      "kathryn newton news",
+      "kathryn newton today"
     ],
     "tags": [
-      "wild hockey",
+      "kathryn newton",
       "us trends",
       "entertainment",
-      "idaho press"
+      "people.com"
     ],
-    "title": "wild hockey: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Ducks Wild Hockey. \"wild hockey\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "kathryn newton: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Kathryn Newton Reveals the Advice Paul Rudd Gave Her on Her First Day Working on a Marvel Movie (Exclusive). \"kathryn newton\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"wild hockey\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Idaho Press and national outlets.",
-      "Top reported coverage includes: \"Ducks Wild Hockey\" and \"Anaheim Ducks Stax\".",
+      "\"kathryn newton\" surged across United States search engines today, reaching 100+ searches as readers followed updates from People.com and national outlets.",
+      "Top reported coverage includes: \"Kathryn Newton Reveals the Advice Paul Rudd Gave Her on Her First Day Working on a Marvel Movie (Exclusive)\" and \"Kathryn Newton Talks Highly Anticipated ‘Avengers: Doomsday’\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Idaho Press.",
+      "Search volume: 100+ US searches.",
+      "Primary coverage: People.com.",
       "Category: entertainment."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "publishedAt": "2026-12-19T08:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.idahopress.com/sports/national/ducks-wild-hockey/image_3249d751-96bc-5c67-a12d-8999922ab20a.html",
+    "sourceUrl": "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
     "sponsored": false
   },
   {
-    "slug": "ladera-ranch-cancer-cluster-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "ladera ranch cancer cluster",
+    "slug": "spacex-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "spacex",
     "secondaryKeywords": [
-      "ladera ranch cancer cluster",
-      "ladera ranch cancer cluster news",
-      "ladera ranch cancer cluster today"
+      "spacex",
+      "spacex news",
+      "spacex today"
     ],
     "tags": [
-      "ladera ranch cancer cluster",
+      "spacex",
       "us trends",
-      "entertainment",
-      "cbs news"
+      "weather-alerts",
+      "space"
     ],
-    "title": "ladera ranch cancer cluster: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "California health officials identify cancer cluster in Orange County&apos;s Ladera Ranch. \"ladera ranch cancer cluster\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "spacex: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline). \"spacex\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"ladera ranch cancer cluster\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS News and national outlets.",
-      "Top reported coverage includes: \"California health officials identify cancer cluster in Orange County&apos;s Ladera Ranch\" and \"California health officials confirm Ewing sarcoma cluster in Ladera Ranch\".",
+      "\"spacex\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Space and national outlets.",
+      "Top reported coverage includes: \"What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)\" and \"SpaceX goes for first-ever Starship double rocket catch this weekend\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: CBS News.",
-      "Category: entertainment."
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Space.",
+      "Category: weather-alerts."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "publishedAt": "2026-12-19T08:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cbsnews.com/losangeles/news/ladera-ranch-cancer-cluster-orange-county-california-health-officials/",
+    "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
     "sponsored": false
   },
   {
-    "slug": "iona-basketball-us-trend",
+    "slug": "end-game-us-trend",
     "category": "sports",
-    "focusKeyword": "iona basketball",
+    "focusKeyword": "end game",
     "secondaryKeywords": [
-      "iona basketball",
-      "iona basketball news",
-      "iona basketball today"
+      "end game",
+      "end game news",
+      "end game today"
     ],
     "tags": [
-      "iona basketball",
+      "end game",
       "us trends",
       "sports",
-      "sportsgambler"
+      "entertainment weekly"
     ],
-    "title": "iona basketball: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Iona vs Saint Mary&apos;s Prediction, Picks & Odds | 18 Dec 2026. \"iona basketball\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "end game: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’. \"end game\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"iona basketball\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Sportsgambler and national outlets.",
-      "Top reported coverage includes: \"Iona vs Saint Mary&apos;s Prediction, Picks & Odds | 18 Dec 2026\" and \"Iona Gaels vs St. Mary&apos;s Gaels Prediction, 12/18/2026 College Basketball Picks, Best Bets & Odds\".",
+      "\"end game\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Entertainment Weekly and national outlets.",
+      "Top reported coverage includes: \"Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’\" and \"Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Sportsgambler.",
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Entertainment Weekly.",
       "Category: sports."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "publishedAt": "2026-12-19T08:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/iona-gaels-vs-saint-mary-s-gaels-prediction-odds-2026-12-18/",
+    "sourceUrl": "https://ew.com/samuel-l-jackson-confused-lack-of-nick-fury-avengers-films-12365329",
     "sponsored": false
   },
   {
-    "slug": "eternals-us-trend",
+    "slug": "invincible-us-trend",
     "category": "entertainment",
-    "focusKeyword": "eternals",
+    "focusKeyword": "invincible",
     "secondaryKeywords": [
-      "eternals",
-      "eternals news",
-      "eternals today"
+      "invincible",
+      "invincible news",
+      "invincible today"
     ],
     "tags": [
-      "eternals",
+      "invincible",
       "us trends",
       "entertainment",
-      "the cut"
+      "bleeding cool news"
     ],
-    "title": "eternals: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Do Not Call Kit Harington a ‘Hunk’. \"eternals\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "invincible: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Image Comics Get 44 Invincible Variant Covers Throughout March 2027. \"invincible\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"eternals\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Cut and national outlets.",
-      "Top reported coverage includes: \"Do Not Call Kit Harington a ‘Hunk’\" and \"‘It’s Demeaning’: Kit Harington Doesn’t Think Men Should Be Called ‘Heartthrobs’ Anymore\".",
+      "\"invincible\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Bleeding Cool News and national outlets.",
+      "Top reported coverage includes: \"Image Comics Get 44 Invincible Variant Covers Throughout March 2027\" and \"&apos;Invincible&apos; Reprints, Collections, More\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: The Cut.",
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Bleeding Cool News.",
       "Category: entertainment."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:30:00.000Z",
+    "publishedAt": "2026-12-19T08:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.thecut.com/article/do-not-call-kit-harington-a-hunk.html",
+    "sourceUrl": "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
     "sponsored": false
   },
   {
-    "slug": "timberwolves-us-trend",
+    "slug": "sl-vs-ind-us-trend",
     "category": "sports",
-    "focusKeyword": "timberwolves",
+    "focusKeyword": "sl vs ind",
     "secondaryKeywords": [
-      "timberwolves",
-      "timberwolves news",
-      "timberwolves today"
+      "sl vs ind",
+      "sl vs ind news",
+      "sl vs ind today"
     ],
     "tags": [
-      "timberwolves",
+      "sl vs ind",
       "us trends",
       "sports",
-      "espn"
+      "cricinfo"
     ],
-    "title": "timberwolves: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka. \"timberwolves\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "sl vs ind: Why It Is Trending in the US Today (10000+ Searches)",
+    "excerpt": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider. \"sl vs ind\" reached 10000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"timberwolves\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka\" and \"Game Preview #29: Wolves vs Lakers Discussion Thread\".",
+      "\"sl vs ind\" surged across United States search engines today, reaching 10000+ searches as readers followed updates from Cricinfo and national outlets.",
+      "Top reported coverage includes: \"IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider\" and \"India wins the toss and will bowl against Sri Lanka in deciding cricket ODI match\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 5000+ US searches.",
-      "Primary coverage: ESPN.",
+      "Search volume: 10000+ US searches.",
+      "Primary coverage: Cricinfo.",
       "Category: sports."
     ],
-    "heatScore": 89,
-    "searchVolume": "5000+ Searches",
-    "searchNumeric": 5000,
+    "heatScore": 90,
+    "searchVolume": "10000+ Searches",
+    "searchNumeric": 10000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:20:00.000Z",
+    "publishedAt": "2026-12-19T08:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/fantasy/basketball/story/_/id/50817835/fantasy-basketball-tips-nba-betting-picks-today",
+    "sourceUrl": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
     "sponsored": false
   },
   {
-    "slug": "nhl-standings-us-trend",
-    "category": "sports",
-    "focusKeyword": "nhl standings",
+    "slug": "snow-storm-weather-forecast-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "snow storm weather forecast",
     "secondaryKeywords": [
-      "nhl standings",
-      "nhl standings news",
-      "nhl standings today"
+      "snow storm weather forecast",
+      "snow storm weather forecast news",
+      "snow storm weather forecast today"
     ],
     "tags": [
-      "nhl standings",
+      "snow storm weather forecast",
       "us trends",
-      "sports",
-      "espn"
+      "weather-alerts",
+      "fox weather"
     ],
-    "title": "nhl standings: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "NHL Tonight: What to watch in each of Sunday&apos;s four games. \"nhl standings\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "snow storm weather forecast: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding. \"snow storm weather forecast\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"nhl standings\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"NHL Tonight: What to watch in each of Sunday&apos;s four games\" and \"NHL nationally televised games for week of Dec. 7\".",
+      "\"snow storm weather forecast\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from FOX Weather and national outlets.",
+      "Top reported coverage includes: \"Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding\" and \"The weather outside could get frightful: Christmas Eve storm could snarl holiday travel\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
+      "Primary coverage: FOX Weather.",
+      "Category: weather-alerts."
     ],
     "heatScore": 88,
     "searchVolume": "2000+ Searches",
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:20:00.000Z",
+    "publishedAt": "2026-12-19T08:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nhl/story/_/id/50761305/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+    "sourceUrl": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
     "sponsored": false
   },
   {
-    "slug": "mn-wild-us-trend",
-    "category": "sports",
-    "focusKeyword": "mn wild",
+    "slug": "moon-phase-today-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "moon phase today",
     "secondaryKeywords": [
-      "mn wild",
-      "mn wild news",
-      "mn wild today"
+      "moon phase today",
+      "moon phase today news",
+      "moon phase today today"
     ],
     "tags": [
-      "mn wild",
+      "moon phase today",
       "us trends",
-      "sports",
-      "the new york times"
+      "entertainment",
+      "mashable"
     ],
-    "title": "mn wild: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Minnesota Wild live news updates: Latest from Michael Russo and Joe Smith - The Athletic. \"mn wild\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "moon phase today: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Moon phase today: What the Moon will look like on December 14, 2026. \"moon phase today\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"mn wild\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"Minnesota Wild live news updates: Latest from Michael Russo and Joe Smith - The Athletic\" and \"NHL Trade Rumors: Minnesota Wild Have 3 Options For Quinn Hughes&apos; Future and They Aren&apos;t Great\".",
+      "\"moon phase today\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Mashable and national outlets.",
+      "Top reported coverage includes: \"Moon phase today: What the Moon will look like on December 14, 2026\" and \"Moon Phase Today (December 14, 2026): Waxing Crescent — 28% Illuminated\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: The New York Times.",
-      "Category: sports."
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Mashable.",
+      "Category: entertainment."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-19T03:20:00.000Z",
+    "publishedAt": "2026-12-19T08:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog/",
+    "sourceUrl": "https://mashable.com/science/moon-phase-today-dec-14-2026",
+    "sponsored": false
+  },
+  {
+    "slug": "pedro-pascal-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "pedro pascal",
+    "secondaryKeywords": [
+      "pedro pascal",
+      "pedro pascal news",
+      "pedro pascal today"
+    ],
+    "tags": [
+      "pedro pascal",
+      "us trends",
+      "entertainment",
+      "get your comic on"
+    ],
+    "title": "pedro pascal: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "\"Super Cupids\": The Fantastic Four and Robert Downey Jr. on Joining the Doomsday Family. \"pedro pascal\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"pedro pascal\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Get Your Comic On and national outlets.",
+      "Top reported coverage includes: \"\"Super Cupids\": The Fantastic Four and Robert Downey Jr. on Joining the Doomsday Family\" and \"Pedro Pascal Jokes He Made It to Marvel’s “Adults’ Table”\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Get Your Comic On.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-19T08:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://getyourcomicon.co.uk/blog/2026/12/15/super-cupids-the-fantastic-four-and-robert-downey-jr-on-joining-the-doomsday-family/",
+    "sponsored": false
+  },
+  {
+    "slug": "hila-klein-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "hila klein",
+    "secondaryKeywords": [
+      "hila klein",
+      "hila klein news",
+      "hila klein today"
+    ],
+    "tags": [
+      "hila klein",
+      "us trends",
+      "tech-gaming",
+      "complex"
+    ],
+    "title": "hila klein: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Tamara Joseph Fires Back at Ethan Klein After He Leaks Alleged Sexts. \"hila klein\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"hila klein\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Complex and national outlets.",
+      "Top reported coverage includes: \"Tamara Joseph Fires Back at Ethan Klein After He Leaks Alleged Sexts\" and \"Ethan Klein Speaks Out in Deleted Livestream After ‘H3’ Ex-Intern Confirms Affair\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Complex.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-19T07:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.complex.com/pop-culture/a/treyalston/tamara-joseph-ethan-klein-post-livestream-texts",
     "sponsored": false
   }
 ];
