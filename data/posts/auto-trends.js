@@ -1,107 +1,181 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-20T09:54:16.254Z
+ * Last synced: 2026-12-20T16:47:33.054Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "guardians-of-the-galaxy-us-trend",
+    "slug": "tzolis-us-trend",
     "category": "entertainment",
-    "focusKeyword": "guardians of the galaxy",
+    "focusKeyword": "tzolis",
     "secondaryKeywords": [
-      "guardians of the galaxy",
-      "guardians of the galaxy news",
-      "guardians of the galaxy today"
+      "tzolis",
+      "tzolis news",
+      "tzolis today"
     ],
     "tags": [
-      "guardians of the galaxy",
+      "tzolis",
       "us trends",
       "entertainment",
-      "the direct"
+      "daily mail"
     ],
-    "title": "guardians of the galaxy: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "&apos;Guardians of the Galaxy&apos; Star Makes Historic Jump To Star Wars. \"guardians of the galaxy\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "tzolis: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "How Christos Tzolis has become Arsenal&apos;s agent of chaos. \"tzolis\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"guardians of the galaxy\" surged across United States search engines today, reaching 100+ searches as readers followed updates from The Direct and national outlets.",
-      "Top reported coverage includes: \"&apos;Guardians of the Galaxy&apos; Star Makes Historic Jump To Star Wars\" and \"‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more\".",
+      "\"tzolis\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Daily Mail and national outlets.",
+      "Top reported coverage includes: \"How Christos Tzolis has become Arsenal&apos;s agent of chaos\" and \"Arsenal winger wants a goal ‘like crazy’\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: The Direct.",
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Daily Mail.",
       "Category: entertainment."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T09:40:00.000Z",
+    "publishedAt": "2026-12-20T16:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
+    "sourceUrl": "https://www.dailymail.com/sport/football/article-16377531/arsenal-christos-tzolis-agent-chaos.html",
     "sponsored": false
   },
   {
-    "slug": "angel-us-trend",
+    "slug": "what-football-games-are-on-today-us-trend",
     "category": "sports",
-    "focusKeyword": "angel",
+    "focusKeyword": "what football games are on today",
     "secondaryKeywords": [
-      "angel",
-      "angel news",
-      "angel today"
+      "what football games are on today",
+      "what football games are on today news",
+      "what football games are on today today"
     ],
     "tags": [
-      "angel",
+      "what football games are on today",
       "us trends",
       "sports",
-      "athlon sports"
+      "cnn"
     ],
-    "title": "angel: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Atlanta Dream Facing Problem Ahead of Angel Reese Decision. \"angel\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "what football games are on today: Why It Is Trending in the US Today (10000+ Searches)",
+    "excerpt": "Two massive games and the return of Saturday football: Here’s what to watch in the NFL’s Week 15. \"what football games are on today\" reached 10000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"angel\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Athlon Sports and national outlets.",
-      "Top reported coverage includes: \"Atlanta Dream Facing Problem Ahead of Angel Reese Decision\" and \"Angel Reese could secure astonishing salary increase in WNBA\".",
+      "\"what football games are on today\" surged across United States search engines today, reaching 10000+ searches as readers followed updates from CNN and national outlets.",
+      "Top reported coverage includes: \"Two massive games and the return of Saturday football: Here’s what to watch in the NFL’s Week 15\" and \"What NFL games are on today: TV channels, live stream info, kickoff times for Saturday\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Athlon Sports.",
+      "Search volume: 10000+ US searches.",
+      "Primary coverage: CNN.",
       "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 90,
+    "searchVolume": "10000+ Searches",
+    "searchNumeric": 10000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T09:30:00.000Z",
+    "publishedAt": "2026-12-20T16:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://athlonsports.com/wnba/atlanta-dream/angel-reese-atlanta-dream-max-extension-salary-cap-shortfall",
+    "sourceUrl": "https://www.cnn.com/2026/12/17/sport/nfl-week-15-what-to-watch",
     "sponsored": false
   },
   {
-    "slug": "antti-niemi-hockey-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "antti niemi hockey",
+    "slug": "jaguars-backup-qb-us-trend",
+    "category": "sports",
+    "focusKeyword": "jaguars backup qb",
     "secondaryKeywords": [
-      "antti niemi hockey",
-      "antti niemi hockey news",
-      "antti niemi hockey today"
+      "jaguars backup qb",
+      "jaguars backup qb news",
+      "jaguars backup qb today"
     ],
     "tags": [
-      "antti niemi hockey",
+      "jaguars backup qb",
       "us trends",
-      "entertainment",
-      "kiekko-vantaa"
+      "sports",
+      "usa today"
     ],
-    "title": "antti niemi hockey: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Jääkiekkoyhteisö suree Antti Niemen poismenoa. \"antti niemi hockey\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jaguars backup qb: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion. \"jaguars backup qb\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"antti niemi hockey\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Kiekko-Vantaa and national outlets.",
-      "Top reported coverage includes: \"Jääkiekkoyhteisö suree Antti Niemen poismenoa\" and \"Antti Niemi on kuollut – seuralta tunteikas viesti\".",
+      "\"jaguars backup qb\" surged across United States search engines today, reaching 200+ searches as readers followed updates from USA Today and national outlets.",
+      "Top reported coverage includes: \"Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion\" and \"O-Zone: Texas-sized Game\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Kiekko-Vantaa.",
+      "Primary coverage: USA Today.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T16:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.usatoday.com/story/sports/nfl/jaguars/2026/12/20/quinn-ewers-jaguars-backup-qb-trevor-lawrence-injury/93296807007/",
+    "sponsored": false
+  },
+  {
+    "slug": "annie-potts-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "annie potts",
+    "secondaryKeywords": [
+      "annie potts",
+      "annie potts news",
+      "annie potts today"
+    ],
+    "tags": [
+      "annie potts",
+      "us trends",
+      "entertainment",
+      "entertainment weekly"
+    ],
+    "title": "annie potts: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Annie Potts says her ‘Young Sheldon’ coworkers are driving Ubers as Hollywood jobs disappear: “It’s just got to change”. \"annie potts\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"annie potts\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Entertainment Weekly and national outlets.",
+      "Top reported coverage includes: \"Annie Potts says her ‘Young Sheldon’ coworkers are driving Ubers as Hollywood jobs disappear: “It’s just got to change”\" and \"Annie Potts Warns Hollywood Job Losses Are Driving Crews Away\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Entertainment Weekly.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T16:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://ew.com/annie-potts-young-sheldon-workers-driving-ubers-amid-hollywood-exodus-12252003",
+    "sponsored": false
+  },
+  {
+    "slug": "sigourney-weaver-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "sigourney weaver",
+    "secondaryKeywords": [
+      "sigourney weaver",
+      "sigourney weaver news",
+      "sigourney weaver today"
+    ],
+    "tags": [
+      "sigourney weaver",
+      "us trends",
+      "entertainment",
+      "yahoo entertainment uk"
+    ],
+    "title": "sigourney weaver: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Sigourney Weaver to formalise UK citizenship. \"sigourney weaver\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"sigourney weaver\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Entertainment UK and national outlets.",
+      "Top reported coverage includes: \"Sigourney Weaver to formalise UK citizenship\" and \"Sigourney Weaver is now a British citizen\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Entertainment UK.",
       "Category: entertainment."
     ],
     "heatScore": 85,
@@ -109,268 +183,194 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T09:20:00.000Z",
+    "publishedAt": "2026-12-20T16:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
+    "sourceUrl": "https://uk.movies.yahoo.com/sigourney-weaver-formalise-uk-citizenship-004205897.html",
     "sponsored": false
   },
   {
-    "slug": "did-shang-chi-die-in-doomsday-us-trend",
+    "slug": "kerch-bridge-railway-arch-damage-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "did shang chi die in doomsday",
+    "focusKeyword": "kerch bridge railway arch damage",
     "secondaryKeywords": [
-      "did shang chi die in doomsday",
-      "did shang chi die in doomsday news",
-      "did shang chi die in doomsday today"
+      "kerch bridge railway arch damage",
+      "kerch bridge railway arch damage news",
+      "kerch bridge railway arch damage today"
     ],
     "tags": [
-      "did shang chi die in doomsday",
+      "kerch bridge railway arch damage",
       "us trends",
       "tech-gaming",
-      "koimoi"
+      "bbc"
     ],
-    "title": "did shang chi die in doomsday: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Shang-Chi Sequel Could Finally Answer These 3 Burning Questions Avengers: Doomsday Left Unanswered. \"did shang chi die in doomsday\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "kerch bridge railway arch damage: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Ukraine war: latest strikes on Kerch Bridge &apos;completely halt&apos; rail traffic, officials say. \"kerch bridge railway arch damage\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"did shang chi die in doomsday\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Koimoi and national outlets.",
-      "Top reported coverage includes: \"Shang-Chi Sequel Could Finally Answer These 3 Burning Questions Avengers: Doomsday Left Unanswered\" and \"Simu Liu Confirms Secret Wars Return as Shang Chi Faces Uncertain Fate\".",
+      "\"kerch bridge railway arch damage\" surged across United States search engines today, reaching 200+ searches as readers followed updates from BBC and national outlets.",
+      "Top reported coverage includes: \"Ukraine war: latest strikes on Kerch Bridge &apos;completely halt&apos; rail traffic, officials say\" and \"Russian Offensive Campaign Assessment, December 19, 2026\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Koimoi.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: BBC.",
       "Category: tech-gaming."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T09:10:00.000Z",
+    "publishedAt": "2026-12-20T16:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.koimoi.com/hollywood-news/shang-chi-sequel-could-finally-answer-these-3-burning-questions-avengers-doomsday-left-unanswered/",
+    "sourceUrl": "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
     "sponsored": false
   },
   {
-    "slug": "marvel-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "marvel",
-    "secondaryKeywords": [
-      "marvel",
-      "marvel news",
-      "marvel today"
-    ],
-    "tags": [
-      "marvel",
-      "us trends",
-      "entertainment",
-      "wsj"
-    ],
-    "title": "marvel: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over. \"marvel\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"marvel\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WSJ and national outlets.",
-      "Top reported coverage includes: \"Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over\" and \"Kevin Feige Admits The MCU’s Greatest Achievement Has Become Its Biggest Problem\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: WSJ.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T08:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d",
-    "sponsored": false
-  },
-  {
-    "slug": "harrison-ford-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "harrison ford",
-    "secondaryKeywords": [
-      "harrison ford",
-      "harrison ford news",
-      "harrison ford today"
-    ],
-    "tags": [
-      "harrison ford",
-      "us trends",
-      "entertainment",
-      "digital boom"
-    ],
-    "title": "harrison ford: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Harrison Ford Movies and TV Shows: Shrinking to Star Wars. \"harrison ford\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"harrison ford\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Digital Boom and national outlets.",
-      "Top reported coverage includes: \"Harrison Ford Movies and TV Shows: Shrinking to Star Wars\" and \"Harrison Ford&apos;s 10 Best Movies, Ranked\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Digital Boom.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T08:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://adigitalboom.com/culture/harrison-ford-movies-and-tv-shows/",
-    "sponsored": false
-  },
-  {
-    "slug": "ted-bundy-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "ted bundy",
-    "secondaryKeywords": [
-      "ted bundy",
-      "ted bundy news",
-      "ted bundy today"
-    ],
-    "tags": [
-      "ted bundy",
-      "us trends",
-      "entertainment",
-      "crime+investigation uk"
-    ],
-    "title": "ted bundy: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Carole Ann Boone: Ted Bundy&apos;s courtroom marriage. \"ted bundy\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"ted bundy\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Crime+Investigation UK and national outlets.",
-      "Top reported coverage includes: \"Carole Ann Boone: Ted Bundy&apos;s courtroom marriage\" and \"Carole Ann Boone Married Ted Bundy During Murder Trial\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Crime+Investigation UK.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T08:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.crimeandinvestigation.co.uk/articles/carole-ann-boone-ted-bundys-courtroom-marriage",
-    "sponsored": false
-  },
-  {
-    "slug": "cillian-murphy-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "cillian murphy",
-    "secondaryKeywords": [
-      "cillian murphy",
-      "cillian murphy news",
-      "cillian murphy today"
-    ],
-    "tags": [
-      "cillian murphy",
-      "us trends",
-      "tech-gaming",
-      "deadline"
-    ],
-    "title": "cillian murphy: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Danny Boyle Says Sony Wants To Wait To Make &apos;28 Years Later III&apos;. \"cillian murphy\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"cillian murphy\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Deadline and national outlets.",
-      "Top reported coverage includes: \"Danny Boyle Says Sony Wants To Wait To Make &apos;28 Years Later III&apos;\" and \"Cillian Murphy’s ‘28 Years Later’ Sequel Gets a Complicated Update\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Deadline.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T08:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
-    "sponsored": false
-  },
-  {
-    "slug": "is-there-after-credits-for-doomsday-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "is there after credits for doomsday",
-    "secondaryKeywords": [
-      "is there after credits for doomsday",
-      "is there after credits for doomsday news",
-      "is there after credits for doomsday today"
-    ],
-    "tags": [
-      "is there after credits for doomsday",
-      "us trends",
-      "tech-gaming",
-      "engadget"
-    ],
-    "title": "is there after credits for doomsday: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Disney&apos;s Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday. \"is there after credits for doomsday\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"is there after credits for doomsday\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Engadget and national outlets.",
-      "Top reported coverage includes: \"Disney&apos;s Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday\" and \"&apos;Avengers: Doomsday&apos; ending explained: Yes, the MCU really just did that\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Engadget.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T08:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-    "sponsored": false
-  },
-  {
-    "slug": "bengals-vs-panthers-us-trend",
+    "slug": "union-berlin-vs-hoffenheim-us-trend",
     "category": "sports",
-    "focusKeyword": "bengals vs panthers",
+    "focusKeyword": "union berlin vs hoffenheim",
     "secondaryKeywords": [
-      "bengals vs panthers",
-      "bengals vs panthers news",
-      "bengals vs panthers today"
+      "union berlin vs hoffenheim",
+      "union berlin vs hoffenheim news",
+      "union berlin vs hoffenheim today"
     ],
     "tags": [
-      "bengals vs panthers",
+      "union berlin vs hoffenheim",
       "us trends",
       "sports",
-      "cincinnati bengals"
+      "sportschau.de"
     ],
-    "title": "bengals vs panthers: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "How To Watch Bengals at Panthers Week 15: TV, Streaming and Radio Information. \"bengals vs panthers\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "union berlin vs hoffenheim: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Fußball-Bundesliga: Jetzt live: Union braucht dringend ersten Sieg unter Coach Thorup. \"union berlin vs hoffenheim\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"bengals vs panthers\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Cincinnati Bengals and national outlets.",
-      "Top reported coverage includes: \"How To Watch Bengals at Panthers Week 15: TV, Streaming and Radio Information\" and \"5 things to watch as two top offenses face off in Week 15\".",
+      "\"union berlin vs hoffenheim\" surged across United States search engines today, reaching 200+ searches as readers followed updates from sportschau.de and national outlets.",
+      "Top reported coverage includes: \"Fußball-Bundesliga: Jetzt live: Union braucht dringend ersten Sieg unter Coach Thorup\" and \"Läuft Union Berlin - TSG Hoffenheim heute im Free-TV?\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Cincinnati Bengals.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: sportschau.de.",
       "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T08:10:00.000Z",
+    "publishedAt": "2026-12-20T16:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bengals.com/news/how-to-watch-listen-stream-panthers-bengals-week-15-2026",
+    "sourceUrl": "https://www.sportschau.de/regional/rbb/rbb-jetzt-live-union-braucht-dringend-ersten-sieg-unter-coach-thorup-100.html",
+    "sponsored": false
+  },
+  {
+    "slug": "jay-glazer-us-trend",
+    "category": "sports",
+    "focusKeyword": "jay glazer",
+    "secondaryKeywords": [
+      "jay glazer",
+      "jay glazer news",
+      "jay glazer today"
+    ],
+    "tags": [
+      "jay glazer",
+      "us trends",
+      "sports",
+      "yahoo sports"
+    ],
+    "title": "jay glazer: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Bucky Irving reportedly experienced &apos;similar situation&apos; last season that Buccaneers were able to keep private. \"jay glazer\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"jay glazer\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Bucky Irving reportedly experienced &apos;similar situation&apos; last season that Buccaneers were able to keep private\" and \"Rex appreciates support Bucs are giving Bucky Irving\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T16:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/nfl/article/bucky-irving-reportedly-experienced-similar-situation-last-season-that-buccaneers-were-able-to-keep-private-153949152.html",
+    "sponsored": false
+  },
+  {
+    "slug": "king-charles-gift-andrew-mountbatten-windsor-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "king charles gift andrew mountbatten-windsor",
+    "secondaryKeywords": [
+      "king charles gift andrew mountbatten-windsor",
+      "king charles gift andrew mountbatten-windsor news",
+      "king charles gift andrew mountbatten-windsor today"
+    ],
+    "tags": [
+      "king charles gift andrew mountbatten-windsor",
+      "us trends",
+      "entertainment",
+      "news24"
+    ],
+    "title": "king charles gift andrew mountbatten-windsor: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘Back door’: Anne’s ‘Christmas plot’ revealed – as experts warn of the consequences. \"king charles gift andrew mountbatten-windsor\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"king charles gift andrew mountbatten-windsor\" surged across United States search engines today, reaching 200+ searches as readers followed updates from News24 and national outlets.",
+      "Top reported coverage includes: \"‘Back door’: Anne’s ‘Christmas plot’ revealed – as experts warn of the consequences\" and \"What we know about Andrew&apos;s Christmas near Sandringham as the royals gather\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: News24.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T16:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.news24.com.au/lifestyle/celebrity-life/through-the-back-door-princess-annes-christmas-plot-revealed-as-royal-experts-warn-of-the-consequences-for-king-charles-iii/news-story/2db6f51bfad339470c6a9ea157ab4d1b",
+    "sponsored": false
+  },
+  {
+    "slug": "antonio-williams-us-trend",
+    "category": "sports",
+    "focusKeyword": "antonio williams",
+    "secondaryKeywords": [
+      "antonio williams",
+      "antonio williams news",
+      "antonio williams today"
+    ],
+    "tags": [
+      "antonio williams",
+      "us trends",
+      "sports",
+      "washington commanders"
+    ],
+    "title": "antonio williams: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Game Status | Sam Cosmi, Antonio Williams questionable for Sunday vs. Falcons. \"antonio williams\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"antonio williams\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Washington Commanders and national outlets.",
+      "Top reported coverage includes: \"Game Status | Sam Cosmi, Antonio Williams questionable for Sunday vs. Falcons\" and \"Antonio Williams active for Week 15 vs. Falcons\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Washington Commanders.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T16:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
     "sponsored": false
   }
 ];
