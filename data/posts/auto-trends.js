@@ -1,218 +1,144 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-20T16:47:33.054Z
+ * Last synced: 2026-12-20T23:02:35.197Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "tzolis-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "tzolis",
+    "slug": "ashton-jeanty-us-trend",
+    "category": "sports",
+    "focusKeyword": "ashton jeanty",
     "secondaryKeywords": [
-      "tzolis",
-      "tzolis news",
-      "tzolis today"
+      "ashton jeanty",
+      "ashton jeanty news",
+      "ashton jeanty today"
     ],
     "tags": [
-      "tzolis",
+      "ashton jeanty",
       "us trends",
-      "entertainment",
-      "daily mail"
+      "sports",
+      "silver and black pride"
     ],
-    "title": "tzolis: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "How Christos Tzolis has become Arsenal&apos;s agent of chaos. \"tzolis\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ashton jeanty: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Las Vegas Raiders-Denver Broncos FEED Topic: Can Ashton Jeanty, Mike Washington Jr. have success again?. \"ashton jeanty\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"tzolis\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Daily Mail and national outlets.",
-      "Top reported coverage includes: \"How Christos Tzolis has become Arsenal&apos;s agent of chaos\" and \"Arsenal winger wants a goal ‘like crazy’\".",
+      "\"ashton jeanty\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Silver And Black Pride and national outlets.",
+      "Top reported coverage includes: \"Las Vegas Raiders-Denver Broncos FEED Topic: Can Ashton Jeanty, Mike Washington Jr. have success again?\" and \"NFL picks: Ashton Jeanty prop among SportsLine expert PropBetGuy&apos;s best bets for Week 15 of 2026 season\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Daily Mail.",
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Silver And Black Pride.",
+      "Category: sports."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T22:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149227/raiders-broncos-week-15-preview-ashton-jeanty-mike-washington",
+    "sponsored": false
+  },
+  {
+    "slug": "tormenta-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "tormenta",
+    "secondaryKeywords": [
+      "tormenta",
+      "tormenta news",
+      "tormenta today"
+    ],
+    "tags": [
+      "tormenta",
+      "us trends",
+      "entertainment",
+      "perfil"
+    ],
+    "title": "tormenta: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Alerta amarillo por tormentas en la Ciudad: cuándo llegan las lluvias y qué se espera para el domingo. \"tormenta\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"tormenta\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Perfil and national outlets.",
+      "Top reported coverage includes: \"Alerta amarillo por tormentas en la Ciudad: cuándo llegan las lluvias y qué se espera para el domingo\" and \"Días de calor, noches de tormenta: cómo empezará el verano en el AMBA\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Perfil.",
       "Category: entertainment."
     ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:30:00.000Z",
+    "publishedAt": "2026-12-20T22:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.dailymail.com/sport/football/article-16377531/arsenal-christos-tzolis-agent-chaos.html",
+    "sourceUrl": "https://www.perfil.com/clima/alerta-amarillo-por-tormentas-en-la-ciudad-cuando-llegan-las-lluvias-y-que-se-espera-para-el-domingo-a9TwL5B7Xcd7",
     "sponsored": false
   },
   {
-    "slug": "what-football-games-are-on-today-us-trend",
-    "category": "sports",
-    "focusKeyword": "what football games are on today",
+    "slug": "jacob-elordi-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "jacob elordi",
     "secondaryKeywords": [
-      "what football games are on today",
-      "what football games are on today news",
-      "what football games are on today today"
+      "jacob elordi",
+      "jacob elordi news",
+      "jacob elordi today"
     ],
     "tags": [
-      "what football games are on today",
+      "jacob elordi",
       "us trends",
-      "sports",
-      "cnn"
+      "tech-gaming",
+      "who what wear"
     ],
-    "title": "what football games are on today: Why It Is Trending in the US Today (10000+ Searches)",
-    "excerpt": "Two massive games and the return of Saturday football: Here’s what to watch in the NFL’s Week 15. \"what football games are on today\" reached 10000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jacob elordi: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Kendall and Jacob Just Wore Anti-Trend Outfits in Aspen. \"jacob elordi\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"what football games are on today\" surged across United States search engines today, reaching 10000+ searches as readers followed updates from CNN and national outlets.",
-      "Top reported coverage includes: \"Two massive games and the return of Saturday football: Here’s what to watch in the NFL’s Week 15\" and \"What NFL games are on today: TV channels, live stream info, kickoff times for Saturday\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 10000+ US searches.",
-      "Primary coverage: CNN.",
-      "Category: sports."
-    ],
-    "heatScore": 90,
-    "searchVolume": "10000+ Searches",
-    "searchNumeric": 10000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnn.com/2026/12/17/sport/nfl-week-15-what-to-watch",
-    "sponsored": false
-  },
-  {
-    "slug": "jaguars-backup-qb-us-trend",
-    "category": "sports",
-    "focusKeyword": "jaguars backup qb",
-    "secondaryKeywords": [
-      "jaguars backup qb",
-      "jaguars backup qb news",
-      "jaguars backup qb today"
-    ],
-    "tags": [
-      "jaguars backup qb",
-      "us trends",
-      "sports",
-      "usa today"
-    ],
-    "title": "jaguars backup qb: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion. \"jaguars backup qb\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jaguars backup qb\" surged across United States search engines today, reaching 200+ searches as readers followed updates from USA Today and national outlets.",
-      "Top reported coverage includes: \"Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion\" and \"O-Zone: Texas-sized Game\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: USA Today.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.usatoday.com/story/sports/nfl/jaguars/2026/12/20/quinn-ewers-jaguars-backup-qb-trevor-lawrence-injury/93296807007/",
-    "sponsored": false
-  },
-  {
-    "slug": "annie-potts-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "annie potts",
-    "secondaryKeywords": [
-      "annie potts",
-      "annie potts news",
-      "annie potts today"
-    ],
-    "tags": [
-      "annie potts",
-      "us trends",
-      "entertainment",
-      "entertainment weekly"
-    ],
-    "title": "annie potts: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Annie Potts says her ‘Young Sheldon’ coworkers are driving Ubers as Hollywood jobs disappear: “It’s just got to change”. \"annie potts\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"annie potts\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Entertainment Weekly and national outlets.",
-      "Top reported coverage includes: \"Annie Potts says her ‘Young Sheldon’ coworkers are driving Ubers as Hollywood jobs disappear: “It’s just got to change”\" and \"Annie Potts Warns Hollywood Job Losses Are Driving Crews Away\".",
+      "\"jacob elordi\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Who What Wear and national outlets.",
+      "Top reported coverage includes: \"Kendall and Jacob Just Wore Anti-Trend Outfits in Aspen\" and \"Jacob Elordi Shows Off Mullet on Day Date With Kendall Jenner\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Entertainment Weekly.",
-      "Category: entertainment."
+      "Primary coverage: Who What Wear.",
+      "Category: tech-gaming."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:20:00.000Z",
+    "publishedAt": "2026-12-20T22:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://ew.com/annie-potts-young-sheldon-workers-driving-ubers-amid-hollywood-exodus-12252003",
+    "sourceUrl": "https://www.whowhatwear.com/fashion/celebrity-style/kendall-jenner-jacob-elordi-aspen-outfits",
     "sponsored": false
   },
   {
-    "slug": "sigourney-weaver-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "sigourney weaver",
-    "secondaryKeywords": [
-      "sigourney weaver",
-      "sigourney weaver news",
-      "sigourney weaver today"
-    ],
-    "tags": [
-      "sigourney weaver",
-      "us trends",
-      "entertainment",
-      "yahoo entertainment uk"
-    ],
-    "title": "sigourney weaver: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Sigourney Weaver to formalise UK citizenship. \"sigourney weaver\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"sigourney weaver\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Entertainment UK and national outlets.",
-      "Top reported coverage includes: \"Sigourney Weaver to formalise UK citizenship\" and \"Sigourney Weaver is now a British citizen\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Entertainment UK.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://uk.movies.yahoo.com/sigourney-weaver-formalise-uk-citizenship-004205897.html",
-    "sponsored": false
-  },
-  {
-    "slug": "kerch-bridge-railway-arch-damage-us-trend",
+    "slug": "buck-aikman-espn-contract-drama-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "kerch bridge railway arch damage",
+    "focusKeyword": "buck aikman espn contract drama",
     "secondaryKeywords": [
-      "kerch bridge railway arch damage",
-      "kerch bridge railway arch damage news",
-      "kerch bridge railway arch damage today"
+      "buck aikman espn contract drama",
+      "buck aikman espn contract drama news",
+      "buck aikman espn contract drama today"
     ],
     "tags": [
-      "kerch bridge railway arch damage",
+      "buck aikman espn contract drama",
       "us trends",
       "tech-gaming",
-      "bbc"
+      "front office sports"
     ],
-    "title": "kerch bridge railway arch damage: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Ukraine war: latest strikes on Kerch Bridge &apos;completely halt&apos; rail traffic, officials say. \"kerch bridge railway arch damage\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "buck aikman espn contract drama: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Troy Aikman and Joe Buck’s Breakup Was a Year in the Making. \"buck aikman espn contract drama\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"kerch bridge railway arch damage\" surged across United States search engines today, reaching 200+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"Ukraine war: latest strikes on Kerch Bridge &apos;completely halt&apos; rail traffic, officials say\" and \"Russian Offensive Campaign Assessment, December 19, 2026\".",
+      "\"buck aikman espn contract drama\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Front Office Sports and national outlets.",
+      "Top reported coverage includes: \"Troy Aikman and Joe Buck’s Breakup Was a Year in the Making\" and \"Joe Buck reportedly deceived Troy Aikman about his ESPN contract extension\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: BBC.",
+      "Primary coverage: Front Office Sports.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -220,36 +146,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:20:00.000Z",
+    "publishedAt": "2026-12-20T22:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
+    "sourceUrl": "https://frontofficesports.com/article/troy-aikman-joe-buck-break-up-year-in-making/",
     "sponsored": false
   },
   {
-    "slug": "union-berlin-vs-hoffenheim-us-trend",
+    "slug": "atalanta-bc-vs-ssc-napoli-us-trend",
     "category": "sports",
-    "focusKeyword": "union berlin vs hoffenheim",
+    "focusKeyword": "atalanta bc vs ssc napoli",
     "secondaryKeywords": [
-      "union berlin vs hoffenheim",
-      "union berlin vs hoffenheim news",
-      "union berlin vs hoffenheim today"
+      "atalanta bc vs ssc napoli",
+      "atalanta bc vs ssc napoli news",
+      "atalanta bc vs ssc napoli today"
     ],
     "tags": [
-      "union berlin vs hoffenheim",
+      "atalanta bc vs ssc napoli",
       "us trends",
       "sports",
-      "sportschau.de"
+      "la repubblica"
     ],
-    "title": "union berlin vs hoffenheim: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Fußball-Bundesliga: Jetzt live: Union braucht dringend ersten Sieg unter Coach Thorup. \"union berlin vs hoffenheim\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "atalanta bc vs ssc napoli: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Lecce - Inter (1-5) Serie A 2026. \"atalanta bc vs ssc napoli\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"union berlin vs hoffenheim\" surged across United States search engines today, reaching 200+ searches as readers followed updates from sportschau.de and national outlets.",
-      "Top reported coverage includes: \"Fußball-Bundesliga: Jetzt live: Union braucht dringend ersten Sieg unter Coach Thorup\" and \"Läuft Union Berlin - TSG Hoffenheim heute im Free-TV?\".",
+      "\"atalanta bc vs ssc napoli\" surged across United States search engines today, reaching 200+ searches as readers followed updates from la Repubblica and national outlets.",
+      "Top reported coverage includes: \"Lecce - Inter (1-5) Serie A 2026\" and \"La doppietta di Barella, i gol di Pio e Thuram, il settore giovanile: i cinque momenti di Lecce\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: sportschau.de.",
+      "Primary coverage: la Repubblica.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -257,120 +183,194 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:10:00.000Z",
+    "publishedAt": "2026-12-20T22:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportschau.de/regional/rbb/rbb-jetzt-live-union-braucht-dringend-ersten-sieg-unter-coach-thorup-100.html",
+    "sourceUrl": "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-lecce-inter-g2638276/",
     "sponsored": false
   },
   {
-    "slug": "jay-glazer-us-trend",
+    "slug": "adam-trautman-us-trend",
     "category": "sports",
-    "focusKeyword": "jay glazer",
+    "focusKeyword": "adam trautman",
     "secondaryKeywords": [
-      "jay glazer",
-      "jay glazer news",
-      "jay glazer today"
+      "adam trautman",
+      "adam trautman news",
+      "adam trautman today"
     ],
     "tags": [
-      "jay glazer",
+      "adam trautman",
       "us trends",
       "sports",
-      "yahoo sports"
+      "fox sports"
     ],
-    "title": "jay glazer: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Bucky Irving reportedly experienced &apos;similar situation&apos; last season that Buccaneers were able to keep private. \"jay glazer\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "adam trautman: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "NFL Week 15 Live Updates, Scores: Adam Trautman Makes Insane Catch. \"adam trautman\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"jay glazer\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Bucky Irving reportedly experienced &apos;similar situation&apos; last season that Buccaneers were able to keep private\" and \"Rex appreciates support Bucs are giving Bucky Irving\".",
+      "\"adam trautman\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from FOX Sports and national outlets.",
+      "Top reported coverage includes: \"NFL Week 15 Live Updates, Scores: Adam Trautman Makes Insane Catch\" and \"WATCH: Broncos’ Adam Trautman’s incredible one-handed catch vs. Raiders\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 5000+ US searches.",
-      "Primary coverage: Yahoo Sports.",
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: FOX Sports.",
       "Category: sports."
     ],
-    "heatScore": 89,
-    "searchVolume": "5000+ Searches",
-    "searchNumeric": 5000,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:10:00.000Z",
+    "publishedAt": "2026-12-20T22:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nfl/article/bucky-irving-reportedly-experienced-similar-situation-last-season-that-buccaneers-were-able-to-keep-private-153949152.html",
+    "sourceUrl": "https://www.foxsports.com/live-blog/nfl/nfl-week-15-live-updates-scores",
     "sponsored": false
   },
   {
-    "slug": "king-charles-gift-andrew-mountbatten-windsor-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "king charles gift andrew mountbatten-windsor",
+    "slug": "javonte-williams-us-trend",
+    "category": "sports",
+    "focusKeyword": "javonte williams",
     "secondaryKeywords": [
-      "king charles gift andrew mountbatten-windsor",
-      "king charles gift andrew mountbatten-windsor news",
-      "king charles gift andrew mountbatten-windsor today"
+      "javonte williams",
+      "javonte williams news",
+      "javonte williams today"
     ],
     "tags": [
-      "king charles gift andrew mountbatten-windsor",
+      "javonte williams",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "javonte williams: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses. \"javonte williams\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"javonte williams\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses\" and \"Fantasy Football Start or Sit Week 15: Dak Prescott, George Pickens, Javonte Williams\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T22:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
+    "sponsored": false
+  },
+  {
+    "slug": "izzy-starck-volleyball-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "izzy starck volleyball",
+    "secondaryKeywords": [
+      "izzy starck volleyball",
+      "izzy starck volleyball news",
+      "izzy starck volleyball today"
+    ],
+    "tags": [
+      "izzy starck volleyball",
+      "us trends",
+      "tech-gaming",
+      "triblive.com"
+    ],
+    "title": "izzy starck volleyball: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Mark Madden’s Hot Take: Olivia Babcock is a Pitt legend, but Tony Dorsett stands alone. \"izzy starck volleyball\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"izzy starck volleyball\" surged across United States search engines today, reaching 500+ searches as readers followed updates from TribLIVE.com and national outlets.",
+      "Top reported coverage includes: \"Mark Madden’s Hot Take: Olivia Babcock is a Pitt legend, but Tony Dorsett stands alone\" and \"Pitt&apos;s Babcock earns 3rd straight women&apos;s volleyball player of the year honor\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: TribLIVE.com.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T22:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://triblive.com/sports/mark-maddens-hot-take-olivia-babcock-is-a-pitt-legend-but-tony-dorsett-stands-alone/",
+    "sponsored": false
+  },
+  {
+    "slug": "referee-asks-panthers-fans-stop-booing-us-trend",
+    "category": "sports",
+    "focusKeyword": "referee asks panthers fans stop booing",
+    "secondaryKeywords": [
+      "referee asks panthers fans stop booing",
+      "referee asks panthers fans stop booing news",
+      "referee asks panthers fans stop booing today"
+    ],
+    "tags": [
+      "referee asks panthers fans stop booing",
+      "us trends",
+      "sports",
+      "fox news"
+    ],
+    "title": "referee asks panthers fans stop booing: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "NFL referee pleads with Panthers fans to hold their boos in hysterical moment before halftime vs Bengals. \"referee asks panthers fans stop booing\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"referee asks panthers fans stop booing\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Fox News and national outlets.",
+      "Top reported coverage includes: \"NFL referee pleads with Panthers fans to hold their boos in hysterical moment before halftime vs Bengals\" and \"Referee gives fans a lesson during Panthers victory\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Fox News.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T22:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.foxnews.com/outkick-sports/nfl-referee-pleads-panthers-fans-hold-boos-hysterical-moment-halftime-bengals",
+    "sponsored": false
+  },
+  {
+    "slug": "aaron-donald-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "aaron donald",
+    "secondaryKeywords": [
+      "aaron donald",
+      "aaron donald news",
+      "aaron donald today"
+    ],
+    "tags": [
+      "aaron donald",
       "us trends",
       "entertainment",
-      "news24"
+      "ap news"
     ],
-    "title": "king charles gift andrew mountbatten-windsor: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "‘Back door’: Anne’s ‘Christmas plot’ revealed – as experts warn of the consequences. \"king charles gift andrew mountbatten-windsor\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "aaron donald: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Aaron Donald says his Rams comeback is &apos;not what I expected.&apos; He&apos;s still fighting for sacks and wins. \"aaron donald\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"king charles gift andrew mountbatten-windsor\" surged across United States search engines today, reaching 200+ searches as readers followed updates from News24 and national outlets.",
-      "Top reported coverage includes: \"‘Back door’: Anne’s ‘Christmas plot’ revealed – as experts warn of the consequences\" and \"What we know about Andrew&apos;s Christmas near Sandringham as the royals gather\".",
+      "\"aaron donald\" surged across United States search engines today, reaching 500+ searches as readers followed updates from AP News and national outlets.",
+      "Top reported coverage includes: \"Aaron Donald says his Rams comeback is &apos;not what I expected.&apos; He&apos;s still fighting for sacks and wins\" and \"Aaron Donald&apos;s return from retirement hasn&apos;t been what he &apos;expected.&apos; What&apos;s next for Rams DT?\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: News24.",
+      "Search volume: 500+ US searches.",
+      "Primary coverage: AP News.",
       "Category: entertainment."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:10:00.000Z",
+    "publishedAt": "2026-12-20T22:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.news24.com.au/lifestyle/celebrity-life/through-the-back-door-princess-annes-christmas-plot-revealed-as-royal-experts-warn-of-the-consequences-for-king-charles-iii/news-story/2db6f51bfad339470c6a9ea157ab4d1b",
-    "sponsored": false
-  },
-  {
-    "slug": "antonio-williams-us-trend",
-    "category": "sports",
-    "focusKeyword": "antonio williams",
-    "secondaryKeywords": [
-      "antonio williams",
-      "antonio williams news",
-      "antonio williams today"
-    ],
-    "tags": [
-      "antonio williams",
-      "us trends",
-      "sports",
-      "washington commanders"
-    ],
-    "title": "antonio williams: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Game Status | Sam Cosmi, Antonio Williams questionable for Sunday vs. Falcons. \"antonio williams\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"antonio williams\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Washington Commanders and national outlets.",
-      "Top reported coverage includes: \"Game Status | Sam Cosmi, Antonio Williams questionable for Sunday vs. Falcons\" and \"Antonio Williams active for Week 15 vs. Falcons\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Washington Commanders.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T16:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
+    "sourceUrl": "https://apnews.com/article/rams-aaron-donald-3388df2151a1b6c745128df28b4e5c89",
     "sponsored": false
   }
 ];
