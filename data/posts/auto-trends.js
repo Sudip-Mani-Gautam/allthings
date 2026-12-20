@@ -1,366 +1,329 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-20T03:36:27.071Z
+ * Last synced: 2026-12-20T09:54:16.254Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "st-louis-blues-vs-washington-capitals-us-trend",
-    "category": "sports",
-    "focusKeyword": "st. louis blues vs washington capitals",
-    "secondaryKeywords": [
-      "st. louis blues vs washington capitals",
-      "st. louis blues vs washington capitals news",
-      "st. louis blues vs washington capitals today"
-    ],
-    "tags": [
-      "st. louis blues vs washington capitals",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "st. louis blues vs washington capitals: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Blues 5-2 Capitals (Dec 19, 2026) Final Score. \"st. louis blues vs washington capitals\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"st. louis blues vs washington capitals\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Blues 5-2 Capitals (Dec 19, 2026) Final Score\" and \"Holloway&apos;s fluky go-ahead goal\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T03:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nhl/game/_/gameId/401892965",
-    "sponsored": false
-  },
-  {
-    "slug": "cooper-flagg-us-trend",
-    "category": "sports",
-    "focusKeyword": "cooper flagg",
-    "secondaryKeywords": [
-      "cooper flagg",
-      "cooper flagg news",
-      "cooper flagg today"
-    ],
-    "tags": [
-      "cooper flagg",
-      "us trends",
-      "sports",
-      "yahoo sports"
-    ],
-    "title": "cooper flagg: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "NBA All-Star 2027: Cooper Flagg and 9 other players who could become first-time All-Stars. \"cooper flagg\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"cooper flagg\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"NBA All-Star 2027: Cooper Flagg and 9 other players who could become first-time All-Stars\" and \"NBA All-Star 2027: 10 First-Time Candidates Led by Cooper Flagg\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T03:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nba/article/nba-all-star-2027-cooper-flagg-and-9-other-players-who-could-become-first-time-all-stars-205733534.html",
-    "sponsored": false
-  },
-  {
-    "slug": "macaulay-culkin-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "macaulay culkin",
-    "secondaryKeywords": [
-      "macaulay culkin",
-      "macaulay culkin news",
-      "macaulay culkin today"
-    ],
-    "tags": [
-      "macaulay culkin",
-      "us trends",
-      "tech-gaming",
-      "upworthy"
-    ],
-    "title": "macaulay culkin: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "10-year-old Macaulay Culkin had an adorable response to how he&apos;ll spend his &apos;Home Alone&apos; money. \"macaulay culkin\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"macaulay culkin\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Upworthy and national outlets.",
-      "Top reported coverage includes: \"10-year-old Macaulay Culkin had an adorable response to how he&apos;ll spend his &apos;Home Alone&apos; money\" and \"Macaulay Culkin Secured Multi-Million Dollar Raise for ‘Home Alone 2’ After Low Pay for First Film\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Upworthy.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T03:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.upworthy.com/10-year-old-macaulay-culkin-had-an-adorable-response-to-how-hell-spend-his-home-alone-money/",
-    "sponsored": false
-  },
-  {
-    "slug": "cooper-flagg-stats-us-trend",
-    "category": "sports",
-    "focusKeyword": "cooper flagg stats",
-    "secondaryKeywords": [
-      "cooper flagg stats",
-      "cooper flagg stats news",
-      "cooper flagg stats today"
-    ],
-    "tags": [
-      "cooper flagg stats",
-      "us trends",
-      "sports",
-      "newsbreak: local news & alerts"
-    ],
-    "title": "cooper flagg stats: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Mavericks&apos; Cooper Flagg Hands Out 47 Assists In Staggering Stretch. \"cooper flagg stats\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"cooper flagg stats\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NewsBreak: Local News & Alerts and national outlets.",
-      "Top reported coverage includes: \"Mavericks&apos; Cooper Flagg Hands Out 47 Assists In Staggering Stretch\" and \"Cooper Flagg’s 47 Assists In Four Games, Broken Down On Film\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: NewsBreak: Local News & Alerts.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T03:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.newsbreak.com/dallas-sports-journal-325793972/5080599066398-mavericks-cooper-flagg-hands-out-47-assists-in-staggering-stretch",
-    "sponsored": false
-  },
-  {
-    "slug": "baylor-basketball-us-trend",
-    "category": "sports",
-    "focusKeyword": "baylor basketball",
-    "secondaryKeywords": [
-      "baylor basketball",
-      "baylor basketball news",
-      "baylor basketball today"
-    ],
-    "tags": [
-      "baylor basketball",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "baylor basketball: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "New commissioner Jordan Bazant aiming to elevate Big 12 to &apos;greater heights&apos;. \"baylor basketball\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"baylor basketball\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"New commissioner Jordan Bazant aiming to elevate Big 12 to &apos;greater heights&apos;\" and \"Why Jordan Bazant makes sense for the Big 12 | Hines\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T03:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/college-sports/story/_/id/50799093/new-commish-bazant-aiming-take-big-12-greater-heights",
-    "sponsored": false
-  },
-  {
-    "slug": "mavs-game-us-trend",
-    "category": "sports",
-    "focusKeyword": "mavs game",
-    "secondaryKeywords": [
-      "mavs game",
-      "mavs game news",
-      "mavs game today"
-    ],
-    "tags": [
-      "mavs game",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "mavs game: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Ozarks (MO) vs. Baylor (Dec 21, 2026) Live Score. \"mavs game\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mavs game\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Ozarks (MO) vs. Baylor (Dec 21, 2026) Live Score\" and \"Mavericks vs Bulls Preview and Injury Update: Bounce back against Chicago?\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T03:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909757/ozarks-mo-baylor",
-    "sponsored": false
-  },
-  {
-    "slug": "byu-vs-san-diego-st-us-trend",
-    "category": "sports",
-    "focusKeyword": "byu vs san diego st",
-    "secondaryKeywords": [
-      "byu vs san diego st",
-      "byu vs san diego st news",
-      "byu vs san diego st today"
-    ],
-    "tags": [
-      "byu vs san diego st",
-      "us trends",
-      "sports",
-      "san diego union-tribune"
-    ],
-    "title": "byu vs san diego st: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Scouting Report: After layoff, Aztecs face No. 22 BYU in Palm Desert. \"byu vs san diego st\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"byu vs san diego st\" surged across United States search engines today, reaching 500+ searches as readers followed updates from San Diego Union-Tribune and national outlets.",
-      "Top reported coverage includes: \"Scouting Report: After layoff, Aztecs face No. 22 BYU in Palm Desert\" and \"How to watch No. 24 BYU play San Diego State in the Acrisure Series\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: San Diego Union-Tribune.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-20T03:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sandiegouniontribune.com/2026/12/19/scouting-report-after-layoff-aztecs-face-no-22-byu-in-palm-desert/",
-    "sponsored": false
-  },
-  {
-    "slug": "fred-warner-us-trend",
+    "slug": "guardians-of-the-galaxy-us-trend",
     "category": "entertainment",
-    "focusKeyword": "fred warner",
+    "focusKeyword": "guardians of the galaxy",
     "secondaryKeywords": [
-      "fred warner",
-      "fred warner news",
-      "fred warner today"
+      "guardians of the galaxy",
+      "guardians of the galaxy news",
+      "guardians of the galaxy today"
     ],
     "tags": [
-      "fred warner",
+      "guardians of the galaxy",
       "us trends",
       "entertainment",
-      "imdb"
+      "the direct"
     ],
-    "title": "fred warner: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Fred Warner’s Wife: All About 49ers Linebacker’s Marriage to a ‘Bachelor’ Alum. \"fred warner\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "guardians of the galaxy: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "&apos;Guardians of the Galaxy&apos; Star Makes Historic Jump To Star Wars. \"guardians of the galaxy\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"fred warner\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from IMDb and national outlets.",
-      "Top reported coverage includes: \"Fred Warner’s Wife: All About 49ers Linebacker’s Marriage to a ‘Bachelor’ Alum\" and \"All About Fred Warner’s Marriage to a ‘Bachelor’ Alum\".",
+      "\"guardians of the galaxy\" surged across United States search engines today, reaching 100+ searches as readers followed updates from The Direct and national outlets.",
+      "Top reported coverage includes: \"&apos;Guardians of the Galaxy&apos; Star Makes Historic Jump To Star Wars\" and \"‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: IMDb.",
+      "Search volume: 100+ US searches.",
+      "Primary coverage: The Direct.",
       "Category: entertainment."
     ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T03:00:00.000Z",
+    "publishedAt": "2026-12-20T09:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.imdb.com/news/ni66158330/?ref_=nwc_art_perm",
+    "sourceUrl": "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
     "sponsored": false
   },
   {
-    "slug": "st-john-apos-s-basketball-us-trend",
+    "slug": "angel-us-trend",
     "category": "sports",
-    "focusKeyword": "st john&apos;s basketball",
+    "focusKeyword": "angel",
     "secondaryKeywords": [
-      "st john&apos;s basketball",
-      "st john&apos;s basketball news",
-      "st john&apos;s basketball today"
+      "angel",
+      "angel news",
+      "angel today"
     ],
     "tags": [
-      "st john&apos;s basketball",
+      "angel",
       "us trends",
       "sports",
-      "action network"
+      "athlon sports"
     ],
-    "title": "st john&apos;s basketball: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "DePaul vs St. John’s Predictions, Start Time, Odds: NCAAB Picks for Saturday. \"st john&apos;s basketball\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "angel: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Atlanta Dream Facing Problem Ahead of Angel Reese Decision. \"angel\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"st john&apos;s basketball\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Action Network and national outlets.",
-      "Top reported coverage includes: \"DePaul vs St. John’s Predictions, Start Time, Odds: NCAAB Picks for Saturday\" and \"Game thread: St. John’s men’s basketball vs. DePaul\".",
+      "\"angel\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Athlon Sports and national outlets.",
+      "Top reported coverage includes: \"Atlanta Dream Facing Problem Ahead of Angel Reese Decision\" and \"Angel Reese could secure astonishing salary increase in WNBA\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Action Network.",
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Athlon Sports.",
       "Category: sports."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T02:50:00.000Z",
+    "publishedAt": "2026-12-20T09:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.actionnetwork.com/ncaab/depaul-blue-demons-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-19",
+    "sourceUrl": "https://athlonsports.com/wnba/atlanta-dream/angel-reese-atlanta-dream-max-extension-salary-cap-shortfall",
     "sponsored": false
   },
   {
-    "slug": "harry-potter-tv-series-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "harry potter tv series",
+    "slug": "antti-niemi-hockey-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "antti niemi hockey",
     "secondaryKeywords": [
-      "harry potter tv series",
-      "harry potter tv series news",
-      "harry potter tv series today"
+      "antti niemi hockey",
+      "antti niemi hockey news",
+      "antti niemi hockey today"
     ],
     "tags": [
-      "harry potter tv series",
+      "antti niemi hockey",
+      "us trends",
+      "entertainment",
+      "kiekko-vantaa"
+    ],
+    "title": "antti niemi hockey: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Jääkiekkoyhteisö suree Antti Niemen poismenoa. \"antti niemi hockey\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"antti niemi hockey\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Kiekko-Vantaa and national outlets.",
+      "Top reported coverage includes: \"Jääkiekkoyhteisö suree Antti Niemen poismenoa\" and \"Antti Niemi on kuollut – seuralta tunteikas viesti\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Kiekko-Vantaa.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T09:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
+    "sponsored": false
+  },
+  {
+    "slug": "did-shang-chi-die-in-doomsday-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "did shang chi die in doomsday",
+    "secondaryKeywords": [
+      "did shang chi die in doomsday",
+      "did shang chi die in doomsday news",
+      "did shang chi die in doomsday today"
+    ],
+    "tags": [
+      "did shang chi die in doomsday",
       "us trends",
       "tech-gaming",
+      "koimoi"
+    ],
+    "title": "did shang chi die in doomsday: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Shang-Chi Sequel Could Finally Answer These 3 Burning Questions Avengers: Doomsday Left Unanswered. \"did shang chi die in doomsday\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"did shang chi die in doomsday\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Koimoi and national outlets.",
+      "Top reported coverage includes: \"Shang-Chi Sequel Could Finally Answer These 3 Burning Questions Avengers: Doomsday Left Unanswered\" and \"Simu Liu Confirms Secret Wars Return as Shang Chi Faces Uncertain Fate\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Koimoi.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T09:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.koimoi.com/hollywood-news/shang-chi-sequel-could-finally-answer-these-3-burning-questions-avengers-doomsday-left-unanswered/",
+    "sponsored": false
+  },
+  {
+    "slug": "marvel-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "marvel",
+    "secondaryKeywords": [
+      "marvel",
+      "marvel news",
+      "marvel today"
+    ],
+    "tags": [
+      "marvel",
+      "us trends",
+      "entertainment",
       "wsj"
     ],
-    "title": "harry potter tv series: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’. \"harry potter tv series\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "marvel: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over. \"marvel\" reached 100+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"harry potter tv series\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from WSJ and national outlets.",
-      "Top reported coverage includes: \"Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’\" and \"‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls\".",
+      "\"marvel\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WSJ and national outlets.",
+      "Top reported coverage includes: \"Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over\" and \"Kevin Feige Admits The MCU’s Greatest Achievement Has Become Its Biggest Problem\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: WSJ.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T08:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d",
+    "sponsored": false
+  },
+  {
+    "slug": "harrison-ford-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "harrison ford",
+    "secondaryKeywords": [
+      "harrison ford",
+      "harrison ford news",
+      "harrison ford today"
+    ],
+    "tags": [
+      "harrison ford",
+      "us trends",
+      "entertainment",
+      "digital boom"
+    ],
+    "title": "harrison ford: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Harrison Ford Movies and TV Shows: Shrinking to Star Wars. \"harrison ford\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"harrison ford\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Digital Boom and national outlets.",
+      "Top reported coverage includes: \"Harrison Ford Movies and TV Shows: Shrinking to Star Wars\" and \"Harrison Ford&apos;s 10 Best Movies, Ranked\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Digital Boom.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T08:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://adigitalboom.com/culture/harrison-ford-movies-and-tv-shows/",
+    "sponsored": false
+  },
+  {
+    "slug": "ted-bundy-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "ted bundy",
+    "secondaryKeywords": [
+      "ted bundy",
+      "ted bundy news",
+      "ted bundy today"
+    ],
+    "tags": [
+      "ted bundy",
+      "us trends",
+      "entertainment",
+      "crime+investigation uk"
+    ],
+    "title": "ted bundy: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Carole Ann Boone: Ted Bundy&apos;s courtroom marriage. \"ted bundy\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ted bundy\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Crime+Investigation UK and national outlets.",
+      "Top reported coverage includes: \"Carole Ann Boone: Ted Bundy&apos;s courtroom marriage\" and \"Carole Ann Boone Married Ted Bundy During Murder Trial\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Crime+Investigation UK.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T08:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.crimeandinvestigation.co.uk/articles/carole-ann-boone-ted-bundys-courtroom-marriage",
+    "sponsored": false
+  },
+  {
+    "slug": "cillian-murphy-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "cillian murphy",
+    "secondaryKeywords": [
+      "cillian murphy",
+      "cillian murphy news",
+      "cillian murphy today"
+    ],
+    "tags": [
+      "cillian murphy",
+      "us trends",
+      "tech-gaming",
+      "deadline"
+    ],
+    "title": "cillian murphy: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Danny Boyle Says Sony Wants To Wait To Make &apos;28 Years Later III&apos;. \"cillian murphy\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"cillian murphy\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Deadline and national outlets.",
+      "Top reported coverage includes: \"Danny Boyle Says Sony Wants To Wait To Make &apos;28 Years Later III&apos;\" and \"Cillian Murphy’s ‘28 Years Later’ Sequel Gets a Complicated Update\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Deadline.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T08:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
+    "sponsored": false
+  },
+  {
+    "slug": "is-there-after-credits-for-doomsday-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "is there after credits for doomsday",
+    "secondaryKeywords": [
+      "is there after credits for doomsday",
+      "is there after credits for doomsday news",
+      "is there after credits for doomsday today"
+    ],
+    "tags": [
+      "is there after credits for doomsday",
+      "us trends",
+      "tech-gaming",
+      "engadget"
+    ],
+    "title": "is there after credits for doomsday: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Disney&apos;s Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday. \"is there after credits for doomsday\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"is there after credits for doomsday\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Engadget and national outlets.",
+      "Top reported coverage includes: \"Disney&apos;s Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday\" and \"&apos;Avengers: Doomsday&apos; ending explained: Yes, the MCU really just did that\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: WSJ.",
+      "Primary coverage: Engadget.",
       "Category: tech-gaming."
     ],
     "heatScore": 88,
@@ -368,9 +331,46 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-20T02:50:00.000Z",
+    "publishedAt": "2026-12-20T08:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377",
+    "sourceUrl": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
+    "sponsored": false
+  },
+  {
+    "slug": "bengals-vs-panthers-us-trend",
+    "category": "sports",
+    "focusKeyword": "bengals vs panthers",
+    "secondaryKeywords": [
+      "bengals vs panthers",
+      "bengals vs panthers news",
+      "bengals vs panthers today"
+    ],
+    "tags": [
+      "bengals vs panthers",
+      "us trends",
+      "sports",
+      "cincinnati bengals"
+    ],
+    "title": "bengals vs panthers: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "How To Watch Bengals at Panthers Week 15: TV, Streaming and Radio Information. \"bengals vs panthers\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"bengals vs panthers\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Cincinnati Bengals and national outlets.",
+      "Top reported coverage includes: \"How To Watch Bengals at Panthers Week 15: TV, Streaming and Radio Information\" and \"5 things to watch as two top offenses face off in Week 15\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: Cincinnati Bengals.",
+      "Category: sports."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-20T08:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.bengals.com/news/how-to-watch-listen-stream-panthers-bengals-week-15-2026",
     "sponsored": false
   }
 ];
