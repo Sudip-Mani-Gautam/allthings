@@ -1,292 +1,107 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-21T03:53:57.787Z
+ * Last synced: 2026-12-21T11:30:03.965Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "kelvin-sheppard-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "kelvin sheppard",
-    "secondaryKeywords": [
-      "kelvin sheppard",
-      "kelvin sheppard news",
-      "kelvin sheppard today"
-    ],
-    "tags": [
-      "kelvin sheppard",
-      "us trends",
-      "tech-gaming",
-      "pride of detroit"
-    ],
-    "title": "kelvin sheppard: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "3 thoughts: The NFC North race, Kelvin Sheppard, Drew Petzing. \"kelvin sheppard\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"kelvin sheppard\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Pride Of Detroit and national outlets.",
-      "Top reported coverage includes: \"3 thoughts: The NFC North race, Kelvin Sheppard, Drew Petzing\" and \"Deep dive: How Detroit Lions’ injury situation stacks up against other 9 NFC contenders\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Pride Of Detroit.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.prideofdetroit.com/detroit-lions-analysis/185382/3-thoughts-nfc-north-drew-petzing-kelvin-sheppard-minnesota-vikings",
-    "sponsored": false
-  },
-  {
-    "slug": "prince-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "prince",
-    "secondaryKeywords": [
-      "prince",
-      "prince news",
-      "prince today"
-    ],
-    "tags": [
-      "prince",
-      "us trends",
-      "tech-gaming",
-      "bbc"
-    ],
-    "title": "prince: Why It Is Trending in the US Today (10000+ Searches)",
-    "excerpt": "William drags Christmas tree as family laugh in festive photos. \"prince\" reached 10000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"prince\" surged across United States search engines today, reaching 10000+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"William drags Christmas tree as family laugh in festive photos\" and \"Kate Middleton and Prince William’s Christmas Card with Their 3 Kids Features a New Detail for the First Time Ever\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 10000+ US searches.",
-      "Primary coverage: BBC.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 90,
-    "searchVolume": "10000+ Searches",
-    "searchNumeric": 10000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/news/articles/cwp99rzv8p3ro",
-    "sponsored": false
-  },
-  {
-    "slug": "nevada-basketball-us-trend",
+    "slug": "indiana-fever-us-trend",
     "category": "sports",
-    "focusKeyword": "nevada basketball",
+    "focusKeyword": "indiana fever",
     "secondaryKeywords": [
-      "nevada basketball",
-      "nevada basketball news",
-      "nevada basketball today"
+      "indiana fever",
+      "indiana fever news",
+      "indiana fever today"
     ],
     "tags": [
-      "nevada basketball",
+      "indiana fever",
       "us trends",
       "sports",
-      "sportsgambler"
+      "indystar"
     ],
-    "title": "nevada basketball: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Nevada vs Loyola Chicago Prediction, Picks & Odds | 20 Dec 2026. \"nevada basketball\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "indiana fever: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Who could the Indiana Fever target in free agency? MVP candidates, hometown favorites. \"indiana fever\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"nevada basketball\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Sportsgambler and national outlets.",
-      "Top reported coverage includes: \"Nevada vs Loyola Chicago Prediction, Picks & Odds | 20 Dec 2026\" and \"Nevada vs Loyola Chicago Prediction 12/20/2026 Today’s College Basketball Picks\".",
+      "\"indiana fever\" surged across United States search engines today, reaching 200+ searches as readers followed updates from IndyStar and national outlets.",
+      "Top reported coverage includes: \"Who could the Indiana Fever target in free agency? MVP candidates, hometown favorites\" and \"Potential Landing Spots for Kelsey Mitchell\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Sportsgambler.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: IndyStar.",
       "Category: sports."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/nevada-wolf-pack-vs-loyola-chicago-ramblers-prediction-odds-2026-12-20/",
-    "sponsored": false
-  },
-  {
-    "slug": "beyonc-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "beyoncé",
-    "secondaryKeywords": [
-      "beyoncé",
-      "beyoncé news",
-      "beyoncé today"
-    ],
-    "tags": [
-      "beyoncé",
-      "us trends",
-      "entertainment",
-      "billboard"
-    ],
-    "title": "beyoncé: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes. \"beyoncé\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"beyoncé\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Billboard and national outlets.",
-      "Top reported coverage includes: \"Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes\" and \"This BeyHive Devotee Bought an Empty Wooden Box From Beyoncé and Got a Vinyl Gold Mine Instead\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Billboard.",
-      "Category: entertainment."
-    ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:40:00.000Z",
+    "publishedAt": "2026-12-21T11:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
+    "sourceUrl": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/21/who-could-indiana-fever-target-in-wnba-free-agency/92384831007/",
     "sponsored": false
   },
   {
-    "slug": "byron-murphy-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "byron murphy",
-    "secondaryKeywords": [
-      "byron murphy",
-      "byron murphy news",
-      "byron murphy today"
-    ],
-    "tags": [
-      "byron murphy",
-      "us trends",
-      "entertainment",
-      "seattle seahawks"
-    ],
-    "title": "byron murphy: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Defensive Tackle Byron Murphy II Playing At ‘All-Pro Level&apos; For Seahawks in Year 3. \"byron murphy\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"byron murphy\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Seattle Seahawks and national outlets.",
-      "Top reported coverage includes: \"Defensive Tackle Byron Murphy II Playing At ‘All-Pro Level&apos; For Seahawks in Year 3\" and \"Seahawks’ Byron Murphy II having ‘All-Pro level’ season\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Seattle Seahawks.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.seahawks.com/news/defensive-tackle-byron-murphy-ii-playing-at-all-pro-level-for-seahawks",
-    "sponsored": false
-  },
-  {
-    "slug": "barry-sanders-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "barry sanders",
-    "secondaryKeywords": [
-      "barry sanders",
-      "barry sanders news",
-      "barry sanders today"
-    ],
-    "tags": [
-      "barry sanders",
-      "us trends",
-      "tech-gaming",
-      "ct insider"
-    ],
-    "title": "barry sanders: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Today in Sports - Barry Sanders becomes the third player to rush for 2,000 yards in a season. \"barry sanders\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"barry sanders\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from CT Insider and national outlets.",
-      "Top reported coverage includes: \"Today in Sports - Barry Sanders becomes the third player to rush for 2,000 yards in a season\" and \"Can&apos;t-Miss Play: Jamhyr Gibbs&apos; 57-yard TD gives Lions the lead on &apos;SNF&apos; against Vikes\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: CT Insider.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.ctinsider.com/sports/article/today-in-sports-barry-sanders-becomes-the-third-22590305.php",
-    "sponsored": false
-  },
-  {
-    "slug": "avalanche-us-trend",
+    "slug": "buffalo-bills-news-us-trend",
     "category": "sports",
-    "focusKeyword": "avalanche",
+    "focusKeyword": "buffalo bills news",
     "secondaryKeywords": [
-      "avalanche",
-      "avalanche news",
-      "avalanche today"
+      "buffalo bills news",
+      "buffalo bills news news",
+      "buffalo bills news today"
     ],
     "tags": [
-      "avalanche",
+      "buffalo bills news",
       "us trends",
       "sports",
       "espn"
     ],
-    "title": "avalanche: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Avalanche&apos;s MacKinnon ramps up timeline, returns to lineup after 16 games out. \"avalanche\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "buffalo bills news: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North. \"buffalo bills news\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"avalanche\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Avalanche&apos;s MacKinnon ramps up timeline, returns to lineup after 16 games out\" and \"MacKinnon will return from injury for Avalanche against Kraken\".",
+      "\"buffalo bills news\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North\" and \"Ben Johnson defends onside kick decision: Gave us the opportunity to control the game\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
+      "Search volume: 5000+ US searches.",
       "Primary coverage: ESPN.",
       "Category: sports."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:30:00.000Z",
+    "publishedAt": "2026-12-21T11:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
     "sponsored": false
   },
   {
-    "slug": "openai-bsd-conjecture-us-trend",
+    "slug": "ukraine-news-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "openai bsd conjecture",
+    "focusKeyword": "ukraine news",
     "secondaryKeywords": [
-      "openai bsd conjecture",
-      "openai bsd conjecture news",
-      "openai bsd conjecture today"
+      "ukraine news",
+      "ukraine news news",
+      "ukraine news today"
     ],
     "tags": [
-      "openai bsd conjecture",
+      "ukraine news",
       "us trends",
       "tech-gaming",
-      "scientific american"
+      "bbc"
     ],
-    "title": "openai bsd conjecture: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "OpenAI just solved another million-dollar math problem. \"openai bsd conjecture\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ukraine news: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Fresh strikes on Putin&apos;s Crimean Bridge halt rail traffic, Ukraine says. \"ukraine news\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"openai bsd conjecture\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Scientific American and national outlets.",
-      "Top reported coverage includes: \"OpenAI just solved another million-dollar math problem\" and \"OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics\".",
+      "\"ukraine news\" surged across United States search engines today, reaching 500+ searches as readers followed updates from BBC and national outlets.",
+      "Top reported coverage includes: \"Fresh strikes on Putin&apos;s Crimean Bridge halt rail traffic, Ukraine says\" and \"Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Scientific American.",
+      "Primary coverage: BBC.",
       "Category: tech-gaming."
     ],
     "heatScore": 86,
@@ -294,73 +109,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:30:00.000Z",
+    "publishedAt": "2026-12-21T11:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+    "sourceUrl": "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
     "sponsored": false
   },
   {
-    "slug": "norwegian-cruise-line-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "norwegian cruise line",
+    "slug": "ted-lasso-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "ted lasso",
     "secondaryKeywords": [
-      "norwegian cruise line",
-      "norwegian cruise line news",
-      "norwegian cruise line today"
+      "ted lasso",
+      "ted lasso news",
+      "ted lasso today"
     ],
     "tags": [
-      "norwegian cruise line",
+      "ted lasso",
       "us trends",
-      "entertainment",
-      "fox news"
+      "tech-gaming",
+      "slate"
     ],
-    "title": "norwegian cruise line: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Cruise passengers risk losing entire fare under strict new cancellation deadlines from major line. \"norwegian cruise line\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ted lasso: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Apple TV Has Plenty of Buzzy Shows. But I Find Myself Reaching For One Underrated Gem.. \"ted lasso\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"norwegian cruise line\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Fox News and national outlets.",
-      "Top reported coverage includes: \"Cruise passengers risk losing entire fare under strict new cancellation deadlines from major line\" and \"Major cruise line shakes up fares, forcing travelers to pay extra for flexibility\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Fox News.",
-      "Category: entertainment."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.foxnews.com/travel/cruise-passengers-risk-losing-fare-under-strict-cancellation-deadlines-from-major-line",
-    "sponsored": false
-  },
-  {
-    "slug": "taylor-sheridan-tulsa-king-spin-off-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "taylor sheridan tulsa king spin-off",
-    "secondaryKeywords": [
-      "taylor sheridan tulsa king spin-off",
-      "taylor sheridan tulsa king spin-off news",
-      "taylor sheridan tulsa king spin-off today"
-    ],
-    "tags": [
-      "taylor sheridan tulsa king spin-off",
-      "us trends",
-      "entertainment",
-      "collider"
-    ],
-    "title": "taylor sheridan tulsa king spin-off: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Taylor Sheridan’s New ‘Tulsa King’ Spin-Off Suffers a Major Setback. \"taylor sheridan tulsa king spin-off\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"taylor sheridan tulsa king spin-off\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Collider and national outlets.",
-      "Top reported coverage includes: \"Taylor Sheridan’s New ‘Tulsa King’ Spin-Off Suffers a Major Setback\" and \"Samuel L. Jackson&apos;s &apos;Frisco King&apos; Co-Stars Open Up About Working With The Iconic Actor\".",
+      "\"ted lasso\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Slate and national outlets.",
+      "Top reported coverage includes: \"Apple TV Has Plenty of Buzzy Shows. But I Find Myself Reaching For One Underrated Gem.\" and \"Vince Vaughn’s Near-Perfect Apple TV Crime Thriller Makes ‘MobLand’ Feel Small\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Collider.",
+      "Primary coverage: Slate.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-21T10:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://slate.com/culture/2026/12/bad-monkey-season-2-apple-tv-show-vince-vaughn.html",
+    "sponsored": false
+  },
+  {
+    "slug": "school-closings-and-delays-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "school closings and delays",
+    "secondaryKeywords": [
+      "school closings and delays",
+      "school closings and delays news",
+      "school closings and delays today"
+    ],
+    "tags": [
+      "school closings and delays",
+      "us trends",
+      "entertainment",
+      "wbir"
+    ],
+    "title": "school closings and delays: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "List: School closings and delays in East Tennessee and Kentucky. \"school closings and delays\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"school closings and delays\" surged across United States search engines today, reaching 200+ searches as readers followed updates from WBIR and national outlets.",
+      "Top reported coverage includes: \"List: School closings and delays in East Tennessee and Kentucky\" and \"CLOSINGS & DELAYS: Several districts delaying start due to early morning snow showers\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: WBIR.",
       "Category: entertainment."
     ],
     "heatScore": 85,
@@ -368,9 +183,194 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-21T03:20:00.000Z",
+    "publishedAt": "2026-12-21T10:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://collider.com/taylor-sheridan-frisco-king-rotten-tomatoes-score-samuel-l-jackson/",
+    "sourceUrl": "https://www.wbir.com/article/weather/closings/school-closings-and-delays-in-east-tennessee-and-kentucky/51-d1393135-cb85-4a03-9c90-63fa649f8b8d",
+    "sponsored": false
+  },
+  {
+    "slug": "-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "易炼红",
+    "secondaryKeywords": [
+      "易炼红",
+      "易炼红 news",
+      "易炼红 today"
+    ],
+    "tags": [
+      "易炼红",
+      "us trends",
+      "entertainment",
+      "凤凰网"
+    ],
+    "title": "易炼红: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "易炼红被“双开”：阅看有严重政治问题书籍、助长统计造假. \"易炼红\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"易炼红\" surged across United States search engines today, reaching 200+ searches as readers followed updates from 凤凰网 and national outlets.",
+      "Top reported coverage includes: \"易炼红被“双开”：阅看有严重政治问题书籍、助长统计造假\" and \"浙江前書記易煉紅被雙開：私閱嚴重政治問題書籍\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: 凤凰网.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-21T10:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://news.ifeng.com/c/8z2YTw63hJa",
+    "sponsored": false
+  },
+  {
+    "slug": "epstein-files-released-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "epstein files released",
+    "secondaryKeywords": [
+      "epstein files released",
+      "epstein files released news",
+      "epstein files released today"
+    ],
+    "tags": [
+      "epstein files released",
+      "us trends",
+      "entertainment",
+      "politico"
+    ],
+    "title": "epstein files released: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Johnson defends Epstein veto override vote. \"epstein files released\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"epstein files released\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Politico and national outlets.",
+      "Top reported coverage includes: \"Johnson defends Epstein veto override vote\" and \"Trump, DOJ eye constitutional battle over Epstein law\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Politico.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-21T10:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.politico.com/news/2026/12/20/johnson-defends-epstein-veto-override-law-01222240",
+    "sponsored": false
+  },
+  {
+    "slug": "yemen-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "yemen",
+    "secondaryKeywords": [
+      "yemen",
+      "yemen news",
+      "yemen today"
+    ],
+    "tags": [
+      "yemen",
+      "us trends",
+      "entertainment",
+      "cnbc"
+    ],
+    "title": "yemen: Why It Is Trending in the US Today (100+ Searches)",
+    "excerpt": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says. \"yemen\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"yemen\" surged across United States search engines today, reaching 100+ searches as readers followed updates from CNBC and national outlets.",
+      "Top reported coverage includes: \"Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says\" and \"Saudi-led coalition releases video of Houthi missile interceptions\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 100+ US searches.",
+      "Primary coverage: CNBC.",
+      "Category: entertainment."
+    ],
+    "heatScore": 84,
+    "searchVolume": "100+ Searches",
+    "searchNumeric": 100,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-21T10:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+    "sponsored": false
+  },
+  {
+    "slug": "president-trump-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "president trump",
+    "secondaryKeywords": [
+      "president trump",
+      "president trump news",
+      "president trump today"
+    ],
+    "tags": [
+      "president trump",
+      "us trends",
+      "tech-gaming",
+      "wsj"
+    ],
+    "title": "president trump: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked. \"president trump\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"president trump\" surged across United States search engines today, reaching 500+ searches as readers followed updates from WSJ and national outlets.",
+      "Top reported coverage includes: \"Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked\" and \"Russia pitches joint fund for Ukraine rebuild with US\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: WSJ.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-21T10:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4",
+    "sponsored": false
+  },
+  {
+    "slug": "snow-storm-weather-forecast-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "snow storm weather forecast",
+    "secondaryKeywords": [
+      "snow storm weather forecast",
+      "snow storm weather forecast news",
+      "snow storm weather forecast today"
+    ],
+    "tags": [
+      "snow storm weather forecast",
+      "us trends",
+      "weather-alerts",
+      "cnn"
+    ],
+    "title": "snow storm weather forecast: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes. \"snow storm weather forecast\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"snow storm weather forecast\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from CNN and national outlets.",
+      "Top reported coverage includes: \"A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes\" and \"Winter storm watch issued for Twin Cities, Greater Minnesota with 6+ inches of snow possible\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: CNN.",
+      "Category: weather-alerts."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-21T10:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
     "sponsored": false
   }
 ];
