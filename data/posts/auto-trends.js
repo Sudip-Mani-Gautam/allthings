@@ -1,107 +1,107 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-22T05:28:57.345Z
+ * Last synced: 2026-12-22T15:32:35.648Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "broncos-schedule-us-trend",
-    "category": "sports",
-    "focusKeyword": "broncos schedule",
+    "slug": "iran-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "iran",
     "secondaryKeywords": [
-      "broncos schedule",
-      "broncos schedule news",
-      "broncos schedule today"
+      "iran",
+      "iran news",
+      "iran today"
     ],
     "tags": [
-      "broncos schedule",
+      "iran",
       "us trends",
-      "sports",
-      "nfl.com"
+      "tech-gaming",
+      "politico"
     ],
-    "title": "broncos schedule: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Former New England Patriots defensive backs Devin & Jason McCourty join Peyton and Eli Manning | &apos;ManningCast&apos;. \"broncos schedule\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "iran: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Israeli PM Eisenkot says he was not aware of Netanyahu&apos;s Iran attack plan. \"iran\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"broncos schedule\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NFL.com and national outlets.",
-      "Top reported coverage includes: \"Former New England Patriots defensive backs Devin & Jason McCourty join Peyton and Eli Manning | &apos;ManningCast&apos;\" and \"Chiefs vs. Patriots: NFL icon to appear on ManningCast &apos;MNF&apos; broadcast\".",
+      "\"iran\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Politico and national outlets.",
+      "Top reported coverage includes: \"Israeli PM Eisenkot says he was not aware of Netanyahu&apos;s Iran attack plan\" and \"Hours before Trump-Eisenkot meeting, Netanyahu repeats Iran strike claim to Fox News\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: NFL.com.",
-      "Category: sports."
+      "Primary coverage: Politico.",
+      "Category: tech-gaming."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-22T05:10:00.000Z",
+    "publishedAt": "2026-12-22T15:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nfl.com/videos/devin-jason-mccourty-join-peyton-and-eli-manningcast",
+    "sourceUrl": "https://www.politico.com/news/2026/12/22/israels-new-pm-eisenkot-says-he-was-not-aware-of-iran-attack-plan",
     "sponsored": false
   },
   {
-    "slug": "walker-kessler-us-trend",
-    "category": "sports",
-    "focusKeyword": "walker kessler",
+    "slug": "stock-market-futures-us-trend",
+    "category": "finance-economy",
+    "focusKeyword": "stock market futures",
     "secondaryKeywords": [
-      "walker kessler",
-      "walker kessler news",
-      "walker kessler today"
+      "stock market futures",
+      "stock market futures news",
+      "stock market futures today"
     ],
     "tags": [
-      "walker kessler",
+      "stock market futures",
       "us trends",
-      "sports",
-      "espn"
+      "finance-economy",
+      "yahoo finance"
     ],
-    "title": "walker kessler: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Lakers 114-106 Nuggets (Dec 19, 2026) Game Recap. \"walker kessler\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "stock market futures: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses. \"stock market futures\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"walker kessler\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Lakers 114-106 Nuggets (Dec 19, 2026) Game Recap\" and \"Lakers’ ‘relentless’ culture puts NBA on notice\".",
+      "\"stock market futures\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Finance and national outlets.",
+      "Top reported coverage includes: \"Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses\" and \"Chip stocks fall on US export curbs\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
+      "Primary coverage: Yahoo Finance.",
+      "Category: finance-economy."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "publishedAt": "2026-12-22T15:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nba/recap/_/gameId/401910148",
+    "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
     "sponsored": false
   },
   {
-    "slug": "javier-bardem-us-trend",
+    "slug": "aikman-espn-crew-exchange-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "javier bardem",
+    "focusKeyword": "aikman espn crew exchange",
     "secondaryKeywords": [
-      "javier bardem",
-      "javier bardem news",
-      "javier bardem today"
+      "aikman espn crew exchange",
+      "aikman espn crew exchange news",
+      "aikman espn crew exchange today"
     ],
     "tags": [
-      "javier bardem",
+      "aikman espn crew exchange",
       "us trends",
       "tech-gaming",
-      "deadline"
+      "cleveland.com"
     ],
-    "title": "javier bardem: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Javier Bardem On &apos;Dune&apos; & His Tip For The Next James Bond Villain. \"javier bardem\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "aikman espn crew exchange: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Troy Aikman finally tells ESPN crew what it wanted to hear after awkward moment. \"aikman espn crew exchange\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"javier bardem\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Deadline and national outlets.",
-      "Top reported coverage includes: \"Javier Bardem On &apos;Dune&apos; & His Tip For The Next James Bond Villain\" and \"Javier Bardem Pitches Wife Penélope Cruz as Next Bond Villain: ‘She Could Be Very Dangerous’\".",
+      "\"aikman espn crew exchange\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Cleveland.com and national outlets.",
+      "Top reported coverage includes: \"Troy Aikman finally tells ESPN crew what it wanted to hear after awkward moment\" and \"Jason Kelce Fires Back at Claims He and Pat McAfee Were Trash-Talking Troy Aikman on ESPN: ‘Utter S---’\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Deadline.",
+      "Primary coverage: Cleveland.com.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -109,73 +109,110 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-22T05:00:00.000Z",
+    "publishedAt": "2026-12-22T15:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://deadline.com/2026/12/javier-bardem-interview-dune-next-bond-villain-politics-1237255521/",
+    "sourceUrl": "https://www.cleveland.com/news/2026/12/troy-aikman-finally-tells-espn-crew-what-it-wanted-to-hear-after-awkward-moment.html",
     "sponsored": false
   },
   {
-    "slug": "indiana-pacers-us-trend",
-    "category": "sports",
-    "focusKeyword": "indiana pacers",
+    "slug": "shang-chi-sequel-after-doomsday-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "shang-chi sequel after doomsday",
     "secondaryKeywords": [
-      "indiana pacers",
-      "indiana pacers news",
-      "indiana pacers today"
+      "shang-chi sequel after doomsday",
+      "shang-chi sequel after doomsday news",
+      "shang-chi sequel after doomsday today"
     ],
     "tags": [
-      "indiana pacers",
+      "shang-chi sequel after doomsday",
       "us trends",
-      "sports",
-      "espn"
+      "entertainment",
+      "forbes"
     ],
-    "title": "indiana pacers: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Pacers 132-124 Clippers (Dec 20, 2026) Game Recap. \"indiana pacers\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "shang-chi sequel after doomsday: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "The Status Of ‘Shang-Chi 2’ After His ‘Avengers: Doomsday’ MVP Role. \"shang-chi sequel after doomsday\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"indiana pacers\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Pacers 132-124 Clippers (Dec 20, 2026) Game Recap\" and \"Pacers vs Clippers Prediction, Pick, NBA Odds for Sunday, December 20\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-22T04:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nba/recap/_/gameId/401910158",
-    "sponsored": false
-  },
-  {
-    "slug": "cleveland-browns-schedule-us-trend",
-    "category": "sports",
-    "focusKeyword": "cleveland browns schedule",
-    "secondaryKeywords": [
-      "cleveland browns schedule",
-      "cleveland browns schedule news",
-      "cleveland browns schedule today"
-    ],
-    "tags": [
-      "cleveland browns schedule",
-      "us trends",
-      "sports",
-      "yahoo sports"
-    ],
-    "title": "cleveland browns schedule: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "5 momentous plays in Week 15: Giants grabbed NFC East momentum right when Commanders were blowing it. \"cleveland browns schedule\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"cleveland browns schedule\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"5 momentous plays in Week 15: Giants grabbed NFC East momentum right when Commanders were blowing it\" and \"🏈 Game Balls: Key performances from Week 15 win\".",
+      "\"shang-chi sequel after doomsday\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Forbes and national outlets.",
+      "Top reported coverage includes: \"The Status Of ‘Shang-Chi 2’ After His ‘Avengers: Doomsday’ MVP Role\" and \"Simu Liu Finally Got His Second Marvel Film After Five Years: Shang-Chi Is in Doomsday, and the Actor Says Secret Wars Is Next\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
+      "Primary coverage: Forbes.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-22T15:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.forbes.com/sites/paultassi/2026/12/22/the-status-of-shang-chi-2-after-his-avengers-doomsday-mvp-role/",
+    "sponsored": false
+  },
+  {
+    "slug": "bmw-us-instrument-panel-recall-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "bmw us instrument panel recall",
+    "secondaryKeywords": [
+      "bmw us instrument panel recall",
+      "bmw us instrument panel recall news",
+      "bmw us instrument panel recall today"
+    ],
+    "tags": [
+      "bmw us instrument panel recall",
+      "us trends",
+      "tech-gaming",
+      "us news money"
+    ],
+    "title": "bmw us instrument panel recall: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "BMW Recalls Over 106,400 US Vehicles Due to Instrument Panel Display Failure, NHTSA Says. \"bmw us instrument panel recall\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"bmw us instrument panel recall\" surged across United States search engines today, reaching 200+ searches as readers followed updates from US News Money and national outlets.",
+      "Top reported coverage includes: \"BMW Recalls Over 106,400 US Vehicles Due to Instrument Panel Display Failure, NHTSA Says\" and \"BMW recalling over 106,000 vehicles over faulty display panel\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: US News Money.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-22T15:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://money.usnews.com/investing/news/articles/2026-12-22/bmw-recalls-over-106-400-us-vehicles-due-to-instrument-panel-display-failure-nhtsa-says",
+    "sponsored": false
+  },
+  {
+    "slug": "playstation-physical-games-us-trend",
+    "category": "sports",
+    "focusKeyword": "playstation physical games",
+    "secondaryKeywords": [
+      "playstation physical games",
+      "playstation physical games news",
+      "playstation physical games today"
+    ],
+    "tags": [
+      "playstation physical games",
+      "us trends",
+      "sports",
+      "tom&apos;s hardware"
+    ],
+    "title": "playstation physical games: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans — reply calling out Sony&apos;s disc cutoff hits nearly 160,000 likes. \"playstation physical games\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"playstation physical games\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Tom&apos;s Hardware and national outlets.",
+      "Top reported coverage includes: \"PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans — reply calling out Sony&apos;s disc cutoff hits nearly 160,000 likes\" and \"PlayStation socials delete nostalgic Christmas post after it&apos;s pointed out the incoming no-disk mandate has killed that experience for good\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Tom&apos;s Hardware.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -183,194 +220,157 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-22T04:40:00.000Z",
+    "publishedAt": "2026-12-22T14:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nfl/article/5-momentous-plays-in-week-15-giants-grabbed-nfc-east-momentum-right-when-commanders-were-blowing-it-020343942.html",
+    "sourceUrl": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
     "sponsored": false
   },
   {
-    "slug": "nfl-playoff-picture-us-trend",
-    "category": "sports",
-    "focusKeyword": "nfl playoff picture",
+    "slug": "rare-stock-market-warning-signal-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "rare stock market warning signal",
     "secondaryKeywords": [
-      "nfl playoff picture",
-      "nfl playoff picture news",
-      "nfl playoff picture today"
+      "rare stock market warning signal",
+      "rare stock market warning signal news",
+      "rare stock market warning signal today"
     ],
     "tags": [
-      "nfl playoff picture",
+      "rare stock market warning signal",
       "us trends",
-      "sports",
-      "yahoo sports"
+      "retail-deals",
+      "bloomberg.com"
     ],
-    "title": "nfl playoff picture: Why It Is Trending in the US Today (50000+ Searches)",
-    "excerpt": "Jaguars, Panthers clinch their divisions in Week 15 while Cowboys, 7 other teams were eliminated from playoff contention. \"nfl playoff picture\" reached 50000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "rare stock market warning signal: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal. \"rare stock market warning signal\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"nfl playoff picture\" surged across United States search engines today, reaching 50000+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Jaguars, Panthers clinch their divisions in Week 15 while Cowboys, 7 other teams were eliminated from playoff contention\" and \"What happened behind the Bills in the AFC playoff standings Sunday?\".",
+      "\"rare stock market warning signal\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Bloomberg.com and national outlets.",
+      "Top reported coverage includes: \"Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal\" and \"Is USA Rare Earth the Next Millionaire-Maker Stock? Here&apos;s What Has to Go Right.\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 50000+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: sports."
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Bloomberg.com.",
+      "Category: retail-deals."
     ],
-    "heatScore": 92,
-    "searchVolume": "50000+ Searches",
-    "searchNumeric": 50000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-22T04:30:00.000Z",
+    "publishedAt": "2026-12-22T14:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nfl/breaking-news/article/jaguars-panthers-clinch-their-divisions-in-week-15-while-cowboys-7-other-teams-were-eliminated-from-playoff-contention-045109699.html",
+    "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
     "sponsored": false
   },
   {
-    "slug": "clippers-us-trend",
-    "category": "sports",
-    "focusKeyword": "clippers",
+    "slug": "jake-garrison-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "jake garrison",
     "secondaryKeywords": [
-      "clippers",
-      "clippers news",
-      "clippers today"
+      "jake garrison",
+      "jake garrison news",
+      "jake garrison today"
     ],
     "tags": [
-      "clippers",
+      "jake garrison",
       "us trends",
-      "sports",
-      "sportsgambler"
+      "entertainment",
+      "people.com"
     ],
-    "title": "clippers: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Denver Nuggets vs LA Clippers Prediction, Picks & Odds | NBA Monday. \"clippers\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jake garrison: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Lala Kent Goes Instagram Official with Boyfriend Jake Garrison. \"jake garrison\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"clippers\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Sportsgambler and national outlets.",
-      "Top reported coverage includes: \"Denver Nuggets vs LA Clippers Prediction, Picks & Odds | NBA Monday\" and \"Preview: Nuggets travel to Los Angeles to face Aaron Gordon and the Clippers\".",
+      "\"jake garrison\" surged across United States search engines today, reaching 200+ searches as readers followed updates from People.com and national outlets.",
+      "Top reported coverage includes: \"Lala Kent Goes Instagram Official with Boyfriend Jake Garrison\" and \"See Lala Kent Hard Launch Romance With Boyfriend Jake Garrison\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Sportsgambler.",
-      "Category: sports."
+      "Search volume: 200+ US searches.",
+      "Primary coverage: People.com.",
+      "Category: entertainment."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-22T04:30:00.000Z",
+    "publishedAt": "2026-12-22T14:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/denver-nuggets-vs-la-clippers-prediction-odds-6020001/",
+    "sourceUrl": "https://people.com/lala-kent-goes-instagram-official-with-boyfriend-jake-garrison-12405424",
     "sponsored": false
   },
   {
-    "slug": "week-16-fantasy-rankings-us-trend",
-    "category": "sports",
-    "focusKeyword": "week 16 fantasy rankings",
-    "secondaryKeywords": [
-      "week 16 fantasy rankings",
-      "week 16 fantasy rankings news",
-      "week 16 fantasy rankings today"
-    ],
-    "tags": [
-      "week 16 fantasy rankings",
-      "us trends",
-      "sports",
-      "nfl.com"
-    ],
-    "title": "week 16 fantasy rankings: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "2026 NFL fantasy football waiver wire, Week 16: WR Harrison Wallace III headlines top 15 targets. \"week 16 fantasy rankings\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"week 16 fantasy rankings\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NFL.com and national outlets.",
-      "Top reported coverage includes: \"2026 NFL fantasy football waiver wire, Week 16: WR Harrison Wallace III headlines top 15 targets\" and \"Fantasy defenses to pick up for Week 16\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: NFL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-22T04:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-16-wr-harrison-wallace-iii-headlines-top-15-targets",
-    "sponsored": false
-  },
-  {
-    "slug": "nfl-wild-card-standings-us-trend",
-    "category": "sports",
-    "focusKeyword": "nfl wild card standings",
-    "secondaryKeywords": [
-      "nfl wild card standings",
-      "nfl wild card standings news",
-      "nfl wild card standings today"
-    ],
-    "tags": [
-      "nfl wild card standings",
-      "us trends",
-      "sports",
-      "yahoo sports"
-    ],
-    "title": "nfl wild card standings: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Packers nightmare playoff scenario with 4 weeks left in 2026 NFL regular season. \"nfl wild card standings\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"nfl wild card standings\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Packers nightmare playoff scenario with 4 weeks left in 2026 NFL regular season\" and \"Will the Packers make the playoffs in 2026?\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-22T04:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nfl/articles/packers-nightmare-playoff-scenario-4-163943834.html",
-    "sponsored": false
-  },
-  {
-    "slug": "mahomes-pass-bounces-kelce-helmet-us-trend",
+    "slug": "kxan-weather-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "mahomes pass bounces kelce helmet",
+    "focusKeyword": "kxan weather",
     "secondaryKeywords": [
-      "mahomes pass bounces kelce helmet",
-      "mahomes pass bounces kelce helmet news",
-      "mahomes pass bounces kelce helmet today"
+      "kxan weather",
+      "kxan weather news",
+      "kxan weather today"
     ],
     "tags": [
-      "mahomes pass bounces kelce helmet",
+      "kxan weather",
       "us trends",
       "tech-gaming",
-      "fox news"
+      "fox 4 news dallas-fort worth"
     ],
-    "title": "mahomes pass bounces kelce helmet: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Taylor Swift hides after Patrick Mahomes&apos; pass to Travis Kelce bounces off tight end&apos;s helmet. \"mahomes pass bounces kelce helmet\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "kxan weather: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Dallas Weather: Storms and strong cold front to bring holiday chill. \"kxan weather\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"mahomes pass bounces kelce helmet\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Fox News and national outlets.",
-      "Top reported coverage includes: \"Taylor Swift hides after Patrick Mahomes&apos; pass to Travis Kelce bounces off tight end&apos;s helmet\" and \"Kelce & Taylor Swift’s reactions as Mahomes’ toss smacks Travis in helmet go viral\".",
+      "\"kxan weather\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from FOX 4 News Dallas-Fort Worth and national outlets.",
+      "Top reported coverage includes: \"Dallas Weather: Storms and strong cold front to bring holiday chill\" and \"Flooding, large hail and damaging winds possible across North Texas Tuesday ahead of Christmas\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Fox News.",
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: FOX 4 News Dallas-Fort Worth.",
       "Category: tech-gaming."
     ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-22T04:30:00.000Z",
+    "publishedAt": "2026-12-22T14:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.foxnews.com/outkick-sports/taylor-swift-hides-patrick-mahomes-pass-travis-kelce-bounces-tight-end-helmet",
+    "sourceUrl": "https://www.fox4news.com/weather/dallas-weather-storms-strong-cold-front-bring-holiday-chill",
+    "sponsored": false
+  },
+  {
+    "slug": "harry-potter-series-fan-reactions-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "harry potter series fan reactions",
+    "secondaryKeywords": [
+      "harry potter series fan reactions",
+      "harry potter series fan reactions news",
+      "harry potter series fan reactions today"
+    ],
+    "tags": [
+      "harry potter series fan reactions",
+      "us trends",
+      "tech-gaming",
+      "the guardian"
+    ],
+    "title": "harry potter series fan reactions: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’. \"harry potter series fan reactions\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"harry potter series fan reactions\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Guardian and national outlets.",
+      "Top reported coverage includes: \"Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’\" and \"JK Rowling and the world’s most pathetic protest\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The Guardian.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-22T14:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
     "sponsored": false
   }
 ];
