@@ -1,28 +1,65 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-23T15:29:12.933Z
+ * Last synced: 2026-12-23T21:03:12.240Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "al-ahli-vs-al-nassr-us-trend",
-    "category": "sports",
-    "focusKeyword": "al-ahli vs al-nassr",
+    "slug": "poe-2-patch-notes-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "poe 2 patch notes",
     "secondaryKeywords": [
-      "al-ahli vs al-nassr",
-      "al-ahli vs al-nassr news",
-      "al-ahli vs al-nassr today"
+      "poe 2 patch notes",
+      "poe 2 patch notes news",
+      "poe 2 patch notes today"
     ],
     "tags": [
-      "al-ahli vs al-nassr",
+      "poe 2 patch notes",
+      "us trends",
+      "tech-gaming",
+      "game informer"
+    ],
+    "title": "poe 2 patch notes: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Path of Exile 2 Review: Action With Intent. \"poe 2 patch notes\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"poe 2 patch notes\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Game Informer and national outlets.",
+      "Top reported coverage includes: \"Path of Exile 2 Review: Action With Intent\" and \"Upcoming Improvements To The Patch 1.0\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Game Informer.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-23T20:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://gameinformer.com/review/path-of-exile-2/action-with-intent",
+    "sponsored": false
+  },
+  {
+    "slug": "why-did-taylor-swift-give-cash-gifts-to-arrowhead-stadium-worker-us-trend",
+    "category": "sports",
+    "focusKeyword": "why did taylor swift give cash gifts to arrowhead stadium workers",
+    "secondaryKeywords": [
+      "why did taylor swift give cash gifts to arrowhead stadium workers",
+      "why did taylor swift give cash gifts to arrowhead stadium workers news",
+      "why did taylor swift give cash gifts to arrowhead stadium workers today"
+    ],
+    "tags": [
+      "why did taylor swift give cash gifts to arrowhead stadium workers",
       "us trends",
       "sports",
       "sports illustrated"
     ],
-    "title": "al-ahli vs al-nassr: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "How to Watch Cristiano Ronaldo Chase Trophy History for Al Nassr vs. Al Ahli. \"al-ahli vs al-nassr\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "why did taylor swift give cash gifts to arrowhead stadium workers: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Taylor Swift Fuels Pregnancy Rumors in Festive Red Coat at Chiefs Game. \"why did taylor swift give cash gifts to arrowhead stadium workers\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"al-ahli vs al-nassr\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Sports Illustrated and national outlets.",
-      "Top reported coverage includes: \"How to Watch Cristiano Ronaldo Chase Trophy History for Al Nassr vs. Al Ahli\" and \"Saudi Super Cup Final Preview: Al Ahli vs Al Nassr in Kuwait\".",
+      "\"why did taylor swift give cash gifts to arrowhead stadium workers\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Sports Illustrated and national outlets.",
+      "Top reported coverage includes: \"Taylor Swift Fuels Pregnancy Rumors in Festive Red Coat at Chiefs Game\" and \"Taylor Swift doles out holiday cash to Chiefs stadium crew\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
@@ -35,184 +72,147 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T15:10:00.000Z",
+    "publishedAt": "2026-12-23T20:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.si.com/soccer/how-to-watch-cristiano-ronaldo-trophy-history-al-nassr-vs-al-ahli",
+    "sourceUrl": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-fuels-pregnancy-rumors-in-festive-red-coat-at-chiefs-game",
     "sponsored": false
   },
   {
-    "slug": "nancy-sinatra-frankie-valli-friendship-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "nancy sinatra frankie valli friendship",
+    "slug": "boise-state-vs-new-mexico-us-trend",
+    "category": "sports",
+    "focusKeyword": "boise state vs new mexico",
     "secondaryKeywords": [
-      "nancy sinatra frankie valli friendship",
-      "nancy sinatra frankie valli friendship news",
-      "nancy sinatra frankie valli friendship today"
+      "boise state vs new mexico",
+      "boise state vs new mexico news",
+      "boise state vs new mexico today"
     ],
     "tags": [
-      "nancy sinatra frankie valli friendship",
+      "boise state vs new mexico",
       "us trends",
-      "entertainment",
-      "the new york times"
+      "sports",
+      "sportsgambler"
     ],
-    "title": "nancy sinatra frankie valli friendship: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway. \"nancy sinatra frankie valli friendship\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "boise state vs new mexico: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "New Mexico vs Boise State Prediction, Picks & Odds | 23 Dec 2026. \"boise state vs new mexico\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"nancy sinatra frankie valli friendship\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway\" and \"Nancy Sinatra Says Goodbye to Her ‘Great Friend of Over 50 Years’\".",
+      "\"boise state vs new mexico\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Sportsgambler and national outlets.",
+      "Top reported coverage includes: \"New Mexico vs Boise State Prediction, Picks & Odds | 23 Dec 2026\" and \"New Mexico Lobos square off against the Boise State Broncos\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: The New York Times.",
-      "Category: entertainment."
+      "Primary coverage: Sportsgambler.",
+      "Category: sports."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T15:00:00.000Z",
+    "publishedAt": "2026-12-23T20:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/2026/12/21/theater/jersey-boys-frankie-valli-broadway.html",
+    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/new-mexico-lobos-vs-boise-state-broncos-prediction-odds-2026-12-23/",
     "sponsored": false
   },
   {
-    "slug": "miniseries-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "miniseries",
+    "slug": "judge-halts-somali-refugee-removal-us-trend",
+    "category": "finance-economy",
+    "focusKeyword": "judge halts somali refugee removal",
     "secondaryKeywords": [
-      "miniseries",
-      "miniseries news",
-      "miniseries today"
+      "judge halts somali refugee removal",
+      "judge halts somali refugee removal news",
+      "judge halts somali refugee removal today"
     ],
     "tags": [
-      "miniseries",
+      "judge halts somali refugee removal",
       "us trends",
-      "entertainment",
-      "yahoo"
+      "finance-economy",
+      "cnn"
     ],
-    "title": "miniseries: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "8-Part Netflix Miniseries Is The Unofficial Third Part In Mike Flanagan&apos;s &apos;The Haunting Of&apos; Franchise. \"miniseries\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "judge halts somali refugee removal: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Judge temporarily blocks Trump administration plan to remove Somali refugees from US. \"judge halts somali refugee removal\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"miniseries\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"8-Part Netflix Miniseries Is The Unofficial Third Part In Mike Flanagan&apos;s &apos;The Haunting Of&apos; Franchise\" and \"Vera Ćetković and Hajduk u Beogradu film\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-23T15:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/entertainment/tv/articles/8-part-netflix-miniseries-unofficial-140018311.html",
-    "sponsored": false
-  },
-  {
-    "slug": "discord-downdetector-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "discord downdetector",
-    "secondaryKeywords": [
-      "discord downdetector",
-      "discord downdetector news",
-      "discord downdetector today"
-    ],
-    "tags": [
-      "discord downdetector",
-      "us trends",
-      "entertainment",
-      "treasure coast news"
-    ],
-    "title": "discord downdetector: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Discord users reporting problems, outage with messaging platform. \"discord downdetector\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"discord downdetector\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Treasure Coast News and national outlets.",
-      "Top reported coverage includes: \"Discord users reporting problems, outage with messaging platform\" and \"Discord Not Working? Fixes for Loading, Voice and Phone\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Treasure Coast News.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-23T14:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.tcpalm.com/story/news/state/2026/12/23/discord-outage-users-complain-platform-down/93358570007/",
-    "sponsored": false
-  },
-  {
-    "slug": "stephanie-ruhle-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "stephanie ruhle",
-    "secondaryKeywords": [
-      "stephanie ruhle",
-      "stephanie ruhle news",
-      "stephanie ruhle today"
-    ],
-    "tags": [
-      "stephanie ruhle",
-      "us trends",
-      "entertainment",
-      "yahoo finance"
-    ],
-    "title": "stephanie ruhle: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Trump says chip export control bill could ignite a trade war. \"stephanie ruhle\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"stephanie ruhle\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from Yahoo Finance and national outlets.",
-      "Top reported coverage includes: \"Trump says chip export control bill could ignite a trade war\" and \"Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip\".",
+      "\"judge halts somali refugee removal\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from CNN and national outlets.",
+      "Top reported coverage includes: \"Judge temporarily blocks Trump administration plan to remove Somali refugees from US\" and \"Federal judge pauses Trump’s Somali refugee deportation plan\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 5000+ US searches.",
-      "Primary coverage: Yahoo Finance.",
-      "Category: entertainment."
+      "Primary coverage: CNN.",
+      "Category: finance-economy."
     ],
     "heatScore": 89,
     "searchVolume": "5000+ Searches",
     "searchNumeric": 5000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T14:50:00.000Z",
+    "publishedAt": "2026-12-23T20:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://finance.yahoo.com/markets/article/trump-says-chip-export-control-bill-could-ignite-a-trade-war-131045871.html",
+    "sourceUrl": "https://www.cnn.com/2026/12/23/politics/judge-blocks-trump-admin-remove-somali-refugees",
     "sponsored": false
   },
   {
-    "slug": "voyager-1-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "voyager 1",
+    "slug": "uconn-men-apos-s-basketball-us-trend",
+    "category": "sports",
+    "focusKeyword": "uconn men&apos;s basketball",
     "secondaryKeywords": [
-      "voyager 1",
-      "voyager 1 news",
-      "voyager 1 today"
+      "uconn men&apos;s basketball",
+      "uconn men&apos;s basketball news",
+      "uconn men&apos;s basketball today"
     ],
     "tags": [
-      "voyager 1",
+      "uconn men&apos;s basketball",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "uconn men&apos;s basketball: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "UConn&apos;s Silas Demary Jr. set for hand surgery, out at least 4-6 weeks. \"uconn men&apos;s basketball\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"uconn men&apos;s basketball\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"UConn&apos;s Silas Demary Jr. set for hand surgery, out at least 4-6 weeks\" and \"UConn All-American PG Silas Demary Jr. out with broken left hand: Injuries piling up for No. 21 Huskies\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-23T20:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice",
+    "sponsored": false
+  },
+  {
+    "slug": "xerox-stock-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "xerox stock",
+    "secondaryKeywords": [
+      "xerox stock",
+      "xerox stock news",
+      "xerox stock today"
+    ],
+    "tags": [
+      "xerox stock",
       "us trends",
       "tech-gaming",
-      "cnn"
+      "reuters"
     ],
-    "title": "voyager 1: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Voyager 1 is sending science data again, thanks to a 45-year-old fix. \"voyager 1\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "xerox stock: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets. \"xerox stock\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"voyager 1\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CNN and national outlets.",
-      "Top reported coverage includes: \"Voyager 1 is sending science data again, thanks to a 45-year-old fix\" and \"NASA’s Voyager 1 Returns Science Data to Earth Again\".",
+      "\"xerox stock\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Reuters and national outlets.",
+      "Top reported coverage includes: \"Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets\" and \"Xerox stock is up more than 100% on cybersecurity concerns: Is the rally built to last or paper thin?\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: CNN.",
+      "Primary coverage: Reuters.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -220,73 +220,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T14:50:00.000Z",
+    "publishedAt": "2026-12-23T20:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnn.com/2026/12/23/science/voyager-1-resumes-science-data",
+    "sourceUrl": "https://www.reuters.com/markets/europe/retail-traders-flock-xerox-kodak-cyberattack-fears-revive-analog-bets-2026-12-23/",
     "sponsored": false
   },
   {
-    "slug": "keegan-cook-us-trend",
+    "slug": "georgetown-vs-uconn-us-trend",
     "category": "sports",
-    "focusKeyword": "keegan cook",
+    "focusKeyword": "georgetown vs uconn",
     "secondaryKeywords": [
-      "keegan cook",
-      "keegan cook news",
-      "keegan cook today"
+      "georgetown vs uconn",
+      "georgetown vs uconn news",
+      "georgetown vs uconn today"
     ],
     "tags": [
-      "keegan cook",
+      "georgetown vs uconn",
       "us trends",
       "sports",
-      "pitt volleyball"
+      "ct insider"
     ],
-    "title": "keegan cook: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Keegan Cook Named Pitt Volleyball Associate Head Coach / General Manager. \"keegan cook\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "georgetown vs uconn: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "3 keys to the game: UConn men&apos;s basketball team vs. Georgetown. \"georgetown vs uconn\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"keegan cook\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Pitt Volleyball and national outlets.",
-      "Top reported coverage includes: \"Keegan Cook Named Pitt Volleyball Associate Head Coach / General Manager\" and \"Fisher, Babcock react to departure of top Pitt Volleyball assistant\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Pitt Volleyball.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-23T14:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://pittsburghpanthers.com/news/2026/12/23/keegan-cook-named-pitt-volleyball-associate-head-coach-general-manager",
-    "sponsored": false
-  },
-  {
-    "slug": "supreme-court-of-the-united-states-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "supreme court of the united states",
-    "secondaryKeywords": [
-      "supreme court of the united states",
-      "supreme court of the united states news",
-      "supreme court of the united states today"
-    ],
-    "tags": [
-      "supreme court of the united states",
-      "us trends",
-      "tech-gaming",
-      "u.s. senate (.gov)"
-    ],
-    "title": "supreme court of the united states: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Slotkin Introduces Legislation to Reform Supreme Court, Adding Term Limits and Age Limits. \"supreme court of the united states\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"supreme court of the united states\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from U.S. Senate (.gov) and national outlets.",
-      "Top reported coverage includes: \"Slotkin Introduces Legislation to Reform Supreme Court, Adding Term Limits and Age Limits\" and \"What the Democrats poised to lead Congress have said about court reform\".",
+      "\"georgetown vs uconn\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from CT Insider and national outlets.",
+      "Top reported coverage includes: \"3 keys to the game: UConn men&apos;s basketball team vs. Georgetown\" and \"Georgetown vs UConn Predictions, Start Time, Odds: NCAAB Picks for Wednesday\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: U.S. Senate (.gov).",
+      "Primary coverage: CT Insider.",
+      "Category: sports."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.ctinsider.com/sports/uconn-mens-basketball/article/georgetown-vs-uconn-3-keys-to-the-game-big-east-22594338.php",
+    "sponsored": false
+  },
+  {
+    "slug": "russo-brothers-avengers-doomsday-interview-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "russo brothers avengers doomsday interview",
+    "secondaryKeywords": [
+      "russo brothers avengers doomsday interview",
+      "russo brothers avengers doomsday interview news",
+      "russo brothers avengers doomsday interview today"
+    ],
+    "tags": [
+      "russo brothers avengers doomsday interview",
+      "us trends",
+      "tech-gaming",
+      "comic book resources"
+    ],
+    "title": "russo brothers avengers doomsday interview: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut. \"russo brothers avengers doomsday interview\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"russo brothers avengers doomsday interview\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Comic Book Resources and national outlets.",
+      "Top reported coverage includes: \"Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut\" and \"Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Comic Book Resources.",
       "Category: tech-gaming."
     ],
     "heatScore": 88,
@@ -294,73 +294,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T14:40:00.000Z",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.slotkin.senate.gov/2026/12/21/slotkin-introduces-legislation-to-reform-supreme-court-adding-term-limits-and-age-limits/",
+    "sourceUrl": "https://www.cbr.com/russo-brothers-officially-address-possible-avengers-doomsday-directors-cut/",
     "sponsored": false
   },
   {
-    "slug": "fidelity-international-data-theft-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "fidelity international data theft",
-    "secondaryKeywords": [
-      "fidelity international data theft",
-      "fidelity international data theft news",
-      "fidelity international data theft today"
-    ],
-    "tags": [
-      "fidelity international data theft",
-      "us trends",
-      "tech-gaming",
-      "the guardian"
-    ],
-    "title": "fidelity international data theft: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Pension provider Fidelity says customer data stolen in cyber-attack. \"fidelity international data theft\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"fidelity international data theft\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Guardian and national outlets.",
-      "Top reported coverage includes: \"Pension provider Fidelity says customer data stolen in cyber-attack\" and \"1.2 million Fidelity customers’ details at risk after cyberattack\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: The Guardian.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-23T14:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-    "sponsored": false
-  },
-  {
-    "slug": "kiyomi-mcmiller-us-trend",
+    "slug": "faizon-brandon-us-trend",
     "category": "sports",
-    "focusKeyword": "kiyomi mcmiller",
+    "focusKeyword": "faizon brandon",
     "secondaryKeywords": [
-      "kiyomi mcmiller",
-      "kiyomi mcmiller news",
-      "kiyomi mcmiller today"
+      "faizon brandon",
+      "faizon brandon news",
+      "faizon brandon today"
     ],
     "tags": [
-      "kiyomi mcmiller",
+      "faizon brandon",
       "us trends",
       "sports",
-      "usa today"
+      "247sports"
     ],
-    "title": "kiyomi mcmiller: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Kiyomi McMiller debuts in China after dismissal from Florida women&apos;s basketball. \"kiyomi mcmiller\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "faizon brandon: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Tennessee LB Jordan Burns plans to enter transfer portal. \"faizon brandon\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"kiyomi mcmiller\" surged across United States search engines today, reaching 500+ searches as readers followed updates from USA Today and national outlets.",
-      "Top reported coverage includes: \"Kiyomi McMiller debuts in China after dismissal from Florida women&apos;s basketball\" and \"Three Weeks After Dismissal Over Physical Altercation With Teammate, Florida Star Kiyomi McMiller Lands Job Outside USA\".",
+      "\"faizon brandon\" surged across United States search engines today, reaching 500+ searches as readers followed updates from 247Sports and national outlets.",
+      "Top reported coverage includes: \"Tennessee LB Jordan Burns plans to enter transfer portal\" and \"Tennessee Football Loses Another Linebacker to the Transfer Portal\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: USA Today.",
+      "Primary coverage: 247Sports.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -368,9 +331,46 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T14:30:00.000Z",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.usatoday.com/story/sports/ncaaw/2026/12/22/kiyomi-mcmiller-china-debut-florida-womens-basketball-dismissal/93351599007/",
+    "sourceUrl": "https://247sports.com/college/tennessee/article/jordan-burns-tennessee-vols-linebacker-plans-to-enter-transfer-portal-294798224/",
+    "sponsored": false
+  },
+  {
+    "slug": "news-leak-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "news leak",
+    "secondaryKeywords": [
+      "news leak",
+      "news leak news",
+      "news leak today"
+    ],
+    "tags": [
+      "news leak",
+      "us trends",
+      "tech-gaming",
+      "the new york times"
+    ],
+    "title": "news leak: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry. \"news leak\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"news leak\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry\" and \"The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
     "sponsored": false
   }
 ];
