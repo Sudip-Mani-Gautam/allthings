@@ -1,107 +1,70 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-23T21:03:12.240Z
+ * Last synced: 2026-12-24T04:49:40.563Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "poe-2-patch-notes-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "poe 2 patch notes",
+    "slug": "general-hospital-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "general hospital",
     "secondaryKeywords": [
-      "poe 2 patch notes",
-      "poe 2 patch notes news",
-      "poe 2 patch notes today"
+      "general hospital",
+      "general hospital news",
+      "general hospital today"
     ],
     "tags": [
-      "poe 2 patch notes",
+      "general hospital",
       "us trends",
-      "tech-gaming",
-      "game informer"
+      "entertainment",
+      "imdb"
     ],
-    "title": "poe 2 patch notes: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Path of Exile 2 Review: Action With Intent. \"poe 2 patch notes\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "general hospital: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘General Hospital’ Spoilers Wednesday, December 23: Monet Stirs Trouble, Sonny’s Power Play, Josslyn Explodes & Heather’s Holiday Heartache. \"general hospital\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"poe 2 patch notes\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Game Informer and national outlets.",
-      "Top reported coverage includes: \"Path of Exile 2 Review: Action With Intent\" and \"Upcoming Improvements To The Patch 1.0\".",
+      "\"general hospital\" surged across United States search engines today, reaching 200+ searches as readers followed updates from IMDb and national outlets.",
+      "Top reported coverage includes: \"‘General Hospital’ Spoilers Wednesday, December 23: Monet Stirs Trouble, Sonny’s Power Play, Josslyn Explodes & Heather’s Holiday Heartache\" and \"General Hospital Spoilers Video: Josslyn Goes On a Christmas Rant\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Game Informer.",
-      "Category: tech-gaming."
+      "Primary coverage: IMDb.",
+      "Category: entertainment."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:50:00.000Z",
+    "publishedAt": "2026-12-24T04:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://gameinformer.com/review/path-of-exile-2/action-with-intent",
+    "sourceUrl": "https://www.imdb.com/news/ni66164743/?ref_=nm_nwr_2",
     "sponsored": false
   },
   {
-    "slug": "why-did-taylor-swift-give-cash-gifts-to-arrowhead-stadium-worker-us-trend",
+    "slug": "rockstar-games-gta-vi-us-trend",
     "category": "sports",
-    "focusKeyword": "why did taylor swift give cash gifts to arrowhead stadium workers",
+    "focusKeyword": "rockstar games gta vi",
     "secondaryKeywords": [
-      "why did taylor swift give cash gifts to arrowhead stadium workers",
-      "why did taylor swift give cash gifts to arrowhead stadium workers news",
-      "why did taylor swift give cash gifts to arrowhead stadium workers today"
+      "rockstar games gta vi",
+      "rockstar games gta vi news",
+      "rockstar games gta vi today"
     ],
     "tags": [
-      "why did taylor swift give cash gifts to arrowhead stadium workers",
+      "rockstar games gta vi",
       "us trends",
       "sports",
-      "sports illustrated"
+      "fox 13 tampa bay"
     ],
-    "title": "why did taylor swift give cash gifts to arrowhead stadium workers: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Taylor Swift Fuels Pregnancy Rumors in Festive Red Coat at Chiefs Game. \"why did taylor swift give cash gifts to arrowhead stadium workers\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "rockstar games gta vi: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence. \"rockstar games gta vi\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"why did taylor swift give cash gifts to arrowhead stadium workers\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Sports Illustrated and national outlets.",
-      "Top reported coverage includes: \"Taylor Swift Fuels Pregnancy Rumors in Festive Red Coat at Chiefs Game\" and \"Taylor Swift doles out holiday cash to Chiefs stadium crew\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Sports Illustrated.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-fuels-pregnancy-rumors-in-festive-red-coat-at-chiefs-game",
-    "sponsored": false
-  },
-  {
-    "slug": "boise-state-vs-new-mexico-us-trend",
-    "category": "sports",
-    "focusKeyword": "boise state vs new mexico",
-    "secondaryKeywords": [
-      "boise state vs new mexico",
-      "boise state vs new mexico news",
-      "boise state vs new mexico today"
-    ],
-    "tags": [
-      "boise state vs new mexico",
-      "us trends",
-      "sports",
-      "sportsgambler"
-    ],
-    "title": "boise state vs new mexico: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "New Mexico vs Boise State Prediction, Picks & Odds | 23 Dec 2026. \"boise state vs new mexico\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"boise state vs new mexico\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Sportsgambler and national outlets.",
-      "Top reported coverage includes: \"New Mexico vs Boise State Prediction, Picks & Odds | 23 Dec 2026\" and \"New Mexico Lobos square off against the Boise State Broncos\".",
+      "\"rockstar games gta vi\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from FOX 13 Tampa Bay and national outlets.",
+      "Top reported coverage includes: \"Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence\" and \"Emergency room doctors contend GTA 6 puts hospital workers, patients at risk\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: Sportsgambler.",
+      "Primary coverage: FOX 13 Tampa Bay.",
       "Category: sports."
     ],
     "heatScore": 87,
@@ -109,73 +72,110 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:40:00.000Z",
+    "publishedAt": "2026-12-24T04:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/new-mexico-lobos-vs-boise-state-broncos-prediction-odds-2026-12-23/",
+    "sourceUrl": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence",
     "sponsored": false
   },
   {
-    "slug": "judge-halts-somali-refugee-removal-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "judge halts somali refugee removal",
-    "secondaryKeywords": [
-      "judge halts somali refugee removal",
-      "judge halts somali refugee removal news",
-      "judge halts somali refugee removal today"
-    ],
-    "tags": [
-      "judge halts somali refugee removal",
-      "us trends",
-      "finance-economy",
-      "cnn"
-    ],
-    "title": "judge halts somali refugee removal: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Judge temporarily blocks Trump administration plan to remove Somali refugees from US. \"judge halts somali refugee removal\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"judge halts somali refugee removal\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from CNN and national outlets.",
-      "Top reported coverage includes: \"Judge temporarily blocks Trump administration plan to remove Somali refugees from US\" and \"Federal judge pauses Trump’s Somali refugee deportation plan\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 5000+ US searches.",
-      "Primary coverage: CNN.",
-      "Category: finance-economy."
-    ],
-    "heatScore": 89,
-    "searchVolume": "5000+ Searches",
-    "searchNumeric": 5000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnn.com/2026/12/23/politics/judge-blocks-trump-admin-remove-somali-refugees",
-    "sponsored": false
-  },
-  {
-    "slug": "uconn-men-apos-s-basketball-us-trend",
+    "slug": "ziaire-williams-us-trend",
     "category": "sports",
-    "focusKeyword": "uconn men&apos;s basketball",
+    "focusKeyword": "ziaire williams",
     "secondaryKeywords": [
-      "uconn men&apos;s basketball",
-      "uconn men&apos;s basketball news",
-      "uconn men&apos;s basketball today"
+      "ziaire williams",
+      "ziaire williams news",
+      "ziaire williams today"
     ],
     "tags": [
-      "uconn men&apos;s basketball",
+      "ziaire williams",
       "us trends",
       "sports",
       "espn"
     ],
-    "title": "uconn men&apos;s basketball: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "UConn&apos;s Silas Demary Jr. set for hand surgery, out at least 4-6 weeks. \"uconn men&apos;s basketball\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ziaire williams: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Lakers 109-108 Pacers (Dec 21, 2026) Game Recap. \"ziaire williams\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"uconn men&apos;s basketball\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"UConn&apos;s Silas Demary Jr. set for hand surgery, out at least 4-6 weeks\" and \"UConn All-American PG Silas Demary Jr. out with broken left hand: Injuries piling up for No. 21 Huskies\".",
+      "\"ziaire williams\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Lakers 109-108 Pacers (Dec 21, 2026) Game Recap\" and \"Luka Doncic and Lakers edge Pacers in a thriller for their fifth straight win\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T04:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/nba/recap/_/gameId/401910167",
+    "sponsored": false
+  },
+  {
+    "slug": "yanic-konan-niederhauser-us-trend",
+    "category": "sports",
+    "focusKeyword": "yanic konan niederhauser",
+    "secondaryKeywords": [
+      "yanic konan niederhauser",
+      "yanic konan niederhauser news",
+      "yanic konan niederhauser today"
+    ],
+    "tags": [
+      "yanic konan niederhauser",
+      "us trends",
+      "sports",
+      "cbs sports"
+    ],
+    "title": "yanic konan niederhauser: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Clippers&apos; Yanic Konan Niederhauser: Starting Wednesday. \"yanic konan niederhauser\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"yanic konan niederhauser\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS Sports and national outlets.",
+      "Top reported coverage includes: \"Clippers&apos; Yanic Konan Niederhauser: Starting Wednesday\" and \"In his NHL debut, Carter George certainly looked the part between the pipes for the LA Kings\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: CBS Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T04:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.cbssports.com/fantasy/basketball/news/clippers-yanic-konan-niederhauser-starting-wednesday/",
+    "sponsored": false
+  },
+  {
+    "slug": "darius-garland-us-trend",
+    "category": "sports",
+    "focusKeyword": "darius garland",
+    "secondaryKeywords": [
+      "darius garland",
+      "darius garland news",
+      "darius garland today"
+    ],
+    "tags": [
+      "darius garland",
+      "us trends",
+      "sports",
+      "sports illustrated"
+    ],
+    "title": "darius garland: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "The top Memphis Grizzlies NBA trade season option may be Jamal Murray. \"darius garland\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"darius garland\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Sports Illustrated and national outlets.",
+      "Top reported coverage includes: \"The top Memphis Grizzlies NBA trade season option may be Jamal Murray\" and \"Grizzlies’ Potential Trade Package For Darius Garland Gives Clippers Valuable Rebuilding Assets\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: ESPN.",
+      "Primary coverage: Sports Illustrated.",
       "Category: sports."
     ],
     "heatScore": 87,
@@ -183,147 +183,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:30:00.000Z",
+    "publishedAt": "2026-12-24T04:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice",
+    "sourceUrl": "https://www.si.com/nba/grizzlies/onsi/the-top-memphis-grizzlies-nba-trade-season-option-01m9zjjb7g9d",
     "sponsored": false
   },
   {
-    "slug": "xerox-stock-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "xerox stock",
-    "secondaryKeywords": [
-      "xerox stock",
-      "xerox stock news",
-      "xerox stock today"
-    ],
-    "tags": [
-      "xerox stock",
-      "us trends",
-      "tech-gaming",
-      "reuters"
-    ],
-    "title": "xerox stock: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets. \"xerox stock\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"xerox stock\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Reuters and national outlets.",
-      "Top reported coverage includes: \"Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets\" and \"Xerox stock is up more than 100% on cybersecurity concerns: Is the rally built to last or paper thin?\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Reuters.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.reuters.com/markets/europe/retail-traders-flock-xerox-kodak-cyberattack-fears-revive-analog-bets-2026-12-23/",
-    "sponsored": false
-  },
-  {
-    "slug": "georgetown-vs-uconn-us-trend",
+    "slug": "blake-griffin-us-trend",
     "category": "sports",
-    "focusKeyword": "georgetown vs uconn",
+    "focusKeyword": "blake griffin",
     "secondaryKeywords": [
-      "georgetown vs uconn",
-      "georgetown vs uconn news",
-      "georgetown vs uconn today"
+      "blake griffin",
+      "blake griffin news",
+      "blake griffin today"
     ],
     "tags": [
-      "georgetown vs uconn",
+      "blake griffin",
       "us trends",
       "sports",
-      "ct insider"
+      "broadwayworld"
     ],
-    "title": "georgetown vs uconn: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "3 keys to the game: UConn men&apos;s basketball team vs. Georgetown. \"georgetown vs uconn\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "blake griffin: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Blake Griffin Names Kevin Garnett His Favorite NBA Opponent. \"blake griffin\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"georgetown vs uconn\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from CT Insider and national outlets.",
-      "Top reported coverage includes: \"3 keys to the game: UConn men&apos;s basketball team vs. Georgetown\" and \"Georgetown vs UConn Predictions, Start Time, Odds: NCAAB Picks for Wednesday\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: CT Insider.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.ctinsider.com/sports/uconn-mens-basketball/article/georgetown-vs-uconn-3-keys-to-the-game-big-east-22594338.php",
-    "sponsored": false
-  },
-  {
-    "slug": "russo-brothers-avengers-doomsday-interview-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "russo brothers avengers doomsday interview",
-    "secondaryKeywords": [
-      "russo brothers avengers doomsday interview",
-      "russo brothers avengers doomsday interview news",
-      "russo brothers avengers doomsday interview today"
-    ],
-    "tags": [
-      "russo brothers avengers doomsday interview",
-      "us trends",
-      "tech-gaming",
-      "comic book resources"
-    ],
-    "title": "russo brothers avengers doomsday interview: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut. \"russo brothers avengers doomsday interview\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"russo brothers avengers doomsday interview\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Comic Book Resources and national outlets.",
-      "Top reported coverage includes: \"Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut\" and \"Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Comic Book Resources.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cbr.com/russo-brothers-officially-address-possible-avengers-doomsday-directors-cut/",
-    "sponsored": false
-  },
-  {
-    "slug": "faizon-brandon-us-trend",
-    "category": "sports",
-    "focusKeyword": "faizon brandon",
-    "secondaryKeywords": [
-      "faizon brandon",
-      "faizon brandon news",
-      "faizon brandon today"
-    ],
-    "tags": [
-      "faizon brandon",
-      "us trends",
-      "sports",
-      "247sports"
-    ],
-    "title": "faizon brandon: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Tennessee LB Jordan Burns plans to enter transfer portal. \"faizon brandon\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"faizon brandon\" surged across United States search engines today, reaching 500+ searches as readers followed updates from 247Sports and national outlets.",
-      "Top reported coverage includes: \"Tennessee LB Jordan Burns plans to enter transfer portal\" and \"Tennessee Football Loses Another Linebacker to the Transfer Portal\".",
+      "\"blake griffin\" surged across United States search engines today, reaching 500+ searches as readers followed updates from BroadwayWorld and national outlets.",
+      "Top reported coverage includes: \"Blake Griffin Names Kevin Garnett His Favorite NBA Opponent\" and \"Diana Taurasi, Derrick Rose among first-time Hall of Fame candidates\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: 247Sports.",
+      "Primary coverage: BroadwayWorld.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -331,36 +220,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "publishedAt": "2026-12-24T04:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://247sports.com/college/tennessee/article/jordan-burns-tennessee-vols-linebacker-plans-to-enter-transfer-portal-294798224/",
+    "sourceUrl": "https://www.broadwayworld.com/bwwtv/article/Blake-Griffin-Names-Kevin-Garnett-His-Favorite-NBA-Opponent-20261223",
     "sponsored": false
   },
   {
-    "slug": "news-leak-us-trend",
+    "slug": "keira-knightley-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "news leak",
+    "focusKeyword": "keira knightley",
     "secondaryKeywords": [
-      "news leak",
-      "news leak news",
-      "news leak today"
+      "keira knightley",
+      "keira knightley news",
+      "keira knightley today"
     ],
     "tags": [
-      "news leak",
+      "keira knightley",
       "us trends",
       "tech-gaming",
-      "the new york times"
+      "far out magazine"
     ],
-    "title": "news leak: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry. \"news leak\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "keira knightley: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "From damsel in distress to pirate king: How Keira Knightley challenged Hollywood’s female action hero stereotypes. \"keira knightley\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"news leak\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry\" and \"The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts\".",
+      "\"keira knightley\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Far Out Magazine and national outlets.",
+      "Top reported coverage includes: \"From damsel in distress to pirate king: How Keira Knightley challenged Hollywood’s female action hero stereotypes\" and \"Keira Knightley Won Sword Fighting Scenes in Pirates of the Caribbean\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: The New York Times.",
+      "Primary coverage: Far Out Magazine.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -368,9 +257,120 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "publishedAt": "2026-12-24T04:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+    "sourceUrl": "https://faroutmagazine.co.uk/how-keira-knightley-challenged-hollywoods-female-action-hero-stereotypes/",
+    "sponsored": false
+  },
+  {
+    "slug": "jamal-murray-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "jamal murray",
+    "secondaryKeywords": [
+      "jamal murray",
+      "jamal murray news",
+      "jamal murray today"
+    ],
+    "tags": [
+      "jamal murray",
+      "us trends",
+      "entertainment",
+      "yahoo sports"
+    ],
+    "title": "jamal murray: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Toronto Raptors Reportedly Prepared to Make Major Gamble on Nuggets Star. \"jamal murray\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"jamal murray\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Toronto Raptors Reportedly Prepared to Make Major Gamble on Nuggets Star\" and \"Why Rockets may be best trade fit for Nuggets&apos; Jamal Murray amid rumors\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/nba/articles/toronto-raptors-reportedly-prepared-major-233227207.html",
+    "sponsored": false
+  },
+  {
+    "slug": "bre-tiesi-before-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "bre tiesi before",
+    "secondaryKeywords": [
+      "bre tiesi before",
+      "bre tiesi before news",
+      "bre tiesi before today"
+    ],
+    "tags": [
+      "bre tiesi before",
+      "us trends",
+      "entertainment",
+      "the tab"
+    ],
+    "title": "bre tiesi before: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Before and after: Bre Tiesi has spent over $100k completely transforming how she looks. \"bre tiesi before\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"bre tiesi before\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Tab and national outlets.",
+      "Top reported coverage includes: \"Before and after: Bre Tiesi has spent over $100k completely transforming how she looks\" and \"Bre Tiesi Reveals Cosmetic Procedures Amid Lanisha Cole Feud\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The Tab.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://thetab.com/2026/12/21/before-and-after-bre-tiesi-has-spent-over-100k-completely-transforming-how-she-looks",
+    "sponsored": false
+  },
+  {
+    "slug": "amanda-bynes-nitrous-oxide-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "amanda bynes nitrous oxide",
+    "secondaryKeywords": [
+      "amanda bynes nitrous oxide",
+      "amanda bynes nitrous oxide news",
+      "amanda bynes nitrous oxide today"
+    ],
+    "tags": [
+      "amanda bynes nitrous oxide",
+      "us trends",
+      "entertainment",
+      "tmz"
+    ],
+    "title": "amanda bynes nitrous oxide: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Amanda Bynes Seen With Apparent Nitrous Oxide Canister in New Video. \"amanda bynes nitrous oxide\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"amanda bynes nitrous oxide\" surged across United States search engines today, reaching 200+ searches as readers followed updates from TMZ and national outlets.",
+      "Top reported coverage includes: \"Amanda Bynes Seen With Apparent Nitrous Oxide Canister in New Video\" and \"Amanda Bynes speaks out amid photos of actress with canister\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: TMZ.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.tmz.com/2026/12/22/amanda-bynes-spotted-with-alleged-nitrous-oxide-canister/",
     "sponsored": false
   }
 ];
