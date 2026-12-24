@@ -1,255 +1,144 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-24T04:49:40.563Z
+ * Last synced: 2026-12-24T15:24:57.248Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "general-hospital-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "general hospital",
+    "slug": "football-today-us-trend",
+    "category": "sports",
+    "focusKeyword": "football today",
     "secondaryKeywords": [
-      "general hospital",
-      "general hospital news",
-      "general hospital today"
+      "football today",
+      "football today news",
+      "football today today"
     ],
     "tags": [
-      "general hospital",
+      "football today",
+      "us trends",
+      "sports",
+      "ncaa.com"
+    ],
+    "title": "football today: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "2026-27 college football bowl game schedule, scores, TV channels, times. \"football today\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"football today\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from NCAA.com and national outlets.",
+      "Top reported coverage includes: \"2026-27 college football bowl game schedule, scores, TV channels, times\" and \"College football bowl game predictions: Picks for Pop-Tarts, Holiday and Duke&apos;s Mayo Bowl among others\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: NCAA.com.",
+      "Category: sports."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T15:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-23/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+    "sponsored": false
+  },
+  {
+    "slug": "kevin-mccallister-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "kevin mccallister",
+    "secondaryKeywords": [
+      "kevin mccallister",
+      "kevin mccallister news",
+      "kevin mccallister today"
+    ],
+    "tags": [
+      "kevin mccallister",
       "us trends",
       "entertainment",
       "imdb"
     ],
-    "title": "general hospital: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "‘General Hospital’ Spoilers Wednesday, December 23: Monet Stirs Trouble, Sonny’s Power Play, Josslyn Explodes & Heather’s Holiday Heartache. \"general hospital\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "kevin mccallister: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "‘Home Alone’ Stars Reunite for McCallister Family Video 36 Years Later. \"kevin mccallister\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"general hospital\" surged across United States search engines today, reaching 200+ searches as readers followed updates from IMDb and national outlets.",
-      "Top reported coverage includes: \"‘General Hospital’ Spoilers Wednesday, December 23: Monet Stirs Trouble, Sonny’s Power Play, Josslyn Explodes & Heather’s Holiday Heartache\" and \"General Hospital Spoilers Video: Josslyn Goes On a Christmas Rant\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: IMDb.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.imdb.com/news/ni66164743/?ref_=nm_nwr_2",
-    "sponsored": false
-  },
-  {
-    "slug": "rockstar-games-gta-vi-us-trend",
-    "category": "sports",
-    "focusKeyword": "rockstar games gta vi",
-    "secondaryKeywords": [
-      "rockstar games gta vi",
-      "rockstar games gta vi news",
-      "rockstar games gta vi today"
-    ],
-    "tags": [
-      "rockstar games gta vi",
-      "us trends",
-      "sports",
-      "fox 13 tampa bay"
-    ],
-    "title": "rockstar games gta vi: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence. \"rockstar games gta vi\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"rockstar games gta vi\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from FOX 13 Tampa Bay and national outlets.",
-      "Top reported coverage includes: \"Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence\" and \"Emergency room doctors contend GTA 6 puts hospital workers, patients at risk\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: FOX 13 Tampa Bay.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence",
-    "sponsored": false
-  },
-  {
-    "slug": "ziaire-williams-us-trend",
-    "category": "sports",
-    "focusKeyword": "ziaire williams",
-    "secondaryKeywords": [
-      "ziaire williams",
-      "ziaire williams news",
-      "ziaire williams today"
-    ],
-    "tags": [
-      "ziaire williams",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "ziaire williams: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Lakers 109-108 Pacers (Dec 21, 2026) Game Recap. \"ziaire williams\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"ziaire williams\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Lakers 109-108 Pacers (Dec 21, 2026) Game Recap\" and \"Luka Doncic and Lakers edge Pacers in a thriller for their fifth straight win\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nba/recap/_/gameId/401910167",
-    "sponsored": false
-  },
-  {
-    "slug": "yanic-konan-niederhauser-us-trend",
-    "category": "sports",
-    "focusKeyword": "yanic konan niederhauser",
-    "secondaryKeywords": [
-      "yanic konan niederhauser",
-      "yanic konan niederhauser news",
-      "yanic konan niederhauser today"
-    ],
-    "tags": [
-      "yanic konan niederhauser",
-      "us trends",
-      "sports",
-      "cbs sports"
-    ],
-    "title": "yanic konan niederhauser: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Clippers&apos; Yanic Konan Niederhauser: Starting Wednesday. \"yanic konan niederhauser\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"yanic konan niederhauser\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS Sports and national outlets.",
-      "Top reported coverage includes: \"Clippers&apos; Yanic Konan Niederhauser: Starting Wednesday\" and \"In his NHL debut, Carter George certainly looked the part between the pipes for the LA Kings\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: CBS Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cbssports.com/fantasy/basketball/news/clippers-yanic-konan-niederhauser-starting-wednesday/",
-    "sponsored": false
-  },
-  {
-    "slug": "darius-garland-us-trend",
-    "category": "sports",
-    "focusKeyword": "darius garland",
-    "secondaryKeywords": [
-      "darius garland",
-      "darius garland news",
-      "darius garland today"
-    ],
-    "tags": [
-      "darius garland",
-      "us trends",
-      "sports",
-      "sports illustrated"
-    ],
-    "title": "darius garland: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "The top Memphis Grizzlies NBA trade season option may be Jamal Murray. \"darius garland\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"darius garland\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Sports Illustrated and national outlets.",
-      "Top reported coverage includes: \"The top Memphis Grizzlies NBA trade season option may be Jamal Murray\" and \"Grizzlies’ Potential Trade Package For Darius Garland Gives Clippers Valuable Rebuilding Assets\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Sports Illustrated.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.si.com/nba/grizzlies/onsi/the-top-memphis-grizzlies-nba-trade-season-option-01m9zjjb7g9d",
-    "sponsored": false
-  },
-  {
-    "slug": "blake-griffin-us-trend",
-    "category": "sports",
-    "focusKeyword": "blake griffin",
-    "secondaryKeywords": [
-      "blake griffin",
-      "blake griffin news",
-      "blake griffin today"
-    ],
-    "tags": [
-      "blake griffin",
-      "us trends",
-      "sports",
-      "broadwayworld"
-    ],
-    "title": "blake griffin: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Blake Griffin Names Kevin Garnett His Favorite NBA Opponent. \"blake griffin\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"blake griffin\" surged across United States search engines today, reaching 500+ searches as readers followed updates from BroadwayWorld and national outlets.",
-      "Top reported coverage includes: \"Blake Griffin Names Kevin Garnett His Favorite NBA Opponent\" and \"Diana Taurasi, Derrick Rose among first-time Hall of Fame candidates\".",
+      "\"kevin mccallister\" surged across United States search engines today, reaching 500+ searches as readers followed updates from IMDb and national outlets.",
+      "Top reported coverage includes: \"‘Home Alone’ Stars Reunite for McCallister Family Video 36 Years Later\" and \"‘Home Alone’ Cast Then and Now: Where They Are 26 Years Later\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: BroadwayWorld.",
-      "Category: sports."
+      "Primary coverage: IMDb.",
+      "Category: entertainment."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:10:00.000Z",
+    "publishedAt": "2026-12-24T15:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.broadwayworld.com/bwwtv/article/Blake-Griffin-Names-Kevin-Garnett-His-Favorite-NBA-Opponent-20261223",
+    "sourceUrl": "https://www.imdb.com/news/ni66165610/?ref_=nwc_art_perm",
     "sponsored": false
   },
   {
-    "slug": "keira-knightley-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "keira knightley",
+    "slug": "nfl-game-today-us-trend",
+    "category": "sports",
+    "focusKeyword": "nfl game today",
     "secondaryKeywords": [
-      "keira knightley",
-      "keira knightley news",
-      "keira knightley today"
+      "nfl game today",
+      "nfl game today news",
+      "nfl game today today"
     ],
     "tags": [
-      "keira knightley",
+      "nfl game today",
+      "us trends",
+      "sports",
+      "the new york times"
+    ],
+    "title": "nfl game today: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "The best way to spread Christmas cheer is previewing high-stakes NFL games for all to hear. \"nfl game today\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nfl game today\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"The best way to spread Christmas cheer is previewing high-stakes NFL games for all to hear\" and \"NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T15:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/athletic/7884121/2026/12/24/nfl-playoffs-odds-christmas-bears-packers/",
+    "sponsored": false
+  },
+  {
+    "slug": "paige-spiranac-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "paige spiranac",
+    "secondaryKeywords": [
+      "paige spiranac",
+      "paige spiranac news",
+      "paige spiranac today"
+    ],
+    "tags": [
+      "paige spiranac",
       "us trends",
       "tech-gaming",
-      "far out magazine"
+      "fox news"
     ],
-    "title": "keira knightley: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "From damsel in distress to pirate king: How Keira Knightley challenged Hollywood’s female action hero stereotypes. \"keira knightley\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "paige spiranac: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Paige Spiranac kicks off the holidays with Christmas costumes that definitely bring the holiday cheer. \"paige spiranac\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"keira knightley\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Far Out Magazine and national outlets.",
-      "Top reported coverage includes: \"From damsel in distress to pirate king: How Keira Knightley challenged Hollywood’s female action hero stereotypes\" and \"Keira Knightley Won Sword Fighting Scenes in Pirates of the Caribbean\".",
+      "\"paige spiranac\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Fox News and national outlets.",
+      "Top reported coverage includes: \"Paige Spiranac kicks off the holidays with Christmas costumes that definitely bring the holiday cheer\" and \"Paige Spiranac&apos;s &apos;Happy Holidays&apos; Photo Is Guranteed To Go Viral\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Far Out Magazine.",
+      "Primary coverage: Fox News.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -257,73 +146,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:10:00.000Z",
+    "publishedAt": "2026-12-24T15:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://faroutmagazine.co.uk/how-keira-knightley-challenged-hollywoods-female-action-hero-stereotypes/",
+    "sourceUrl": "https://www.foxnews.com/outkick-sports/paige-spiranac-kicks-off-holidays-christmas-costumes-bring-holiday-cheer",
     "sponsored": false
   },
   {
-    "slug": "jamal-murray-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "jamal murray",
+    "slug": "dunkin-bears-tote-us-trend",
+    "category": "sports",
+    "focusKeyword": "dunkin bears tote",
     "secondaryKeywords": [
-      "jamal murray",
-      "jamal murray news",
-      "jamal murray today"
+      "dunkin bears tote",
+      "dunkin bears tote news",
+      "dunkin bears tote today"
     ],
     "tags": [
-      "jamal murray",
+      "dunkin bears tote",
       "us trends",
-      "entertainment",
-      "yahoo sports"
+      "sports",
+      "time out worldwide"
     ],
-    "title": "jamal murray: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Toronto Raptors Reportedly Prepared to Make Major Gamble on Nuggets Star. \"jamal murray\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "dunkin bears tote: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Dunkin’ is giving away free limited-edition Chicago Bears tote bags today only—here’s how to score one. \"dunkin bears tote\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"jamal murray\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Toronto Raptors Reportedly Prepared to Make Major Gamble on Nuggets Star\" and \"Why Rockets may be best trade fit for Nuggets&apos; Jamal Murray amid rumors\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nba/articles/toronto-raptors-reportedly-prepared-major-233227207.html",
-    "sponsored": false
-  },
-  {
-    "slug": "bre-tiesi-before-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "bre tiesi before",
-    "secondaryKeywords": [
-      "bre tiesi before",
-      "bre tiesi before news",
-      "bre tiesi before today"
-    ],
-    "tags": [
-      "bre tiesi before",
-      "us trends",
-      "entertainment",
-      "the tab"
-    ],
-    "title": "bre tiesi before: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Before and after: Bre Tiesi has spent over $100k completely transforming how she looks. \"bre tiesi before\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"bre tiesi before\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Tab and national outlets.",
-      "Top reported coverage includes: \"Before and after: Bre Tiesi has spent over $100k completely transforming how she looks\" and \"Bre Tiesi Reveals Cosmetic Procedures Amid Lanisha Cole Feud\".",
+      "\"dunkin bears tote\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Time Out Worldwide and national outlets.",
+      "Top reported coverage includes: \"Dunkin’ is giving away free limited-edition Chicago Bears tote bags today only—here’s how to score one\" and \"Free Bears x Dunkin’ tote bags drop tomorrow across Chicagoland\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: The Tab.",
+      "Primary coverage: Time Out Worldwide.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T15:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.timeout.com/chicago/news/dunkin-is-giving-away-free-limited-edition-chicago-bears-tote-bags-today-onlyheres-how-to-score-one-122426",
+    "sponsored": false
+  },
+  {
+    "slug": "bridgerton-season-5-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "bridgerton season 5",
+    "secondaryKeywords": [
+      "bridgerton season 5",
+      "bridgerton season 5 news",
+      "bridgerton season 5 today"
+    ],
+    "tags": [
+      "bridgerton season 5",
+      "us trends",
+      "entertainment",
+      "town & country magazine"
+    ],
+    "title": "bridgerton season 5: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Bridgerton Reveals Season 5 Premiere Date, First Look Images. \"bridgerton season 5\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"bridgerton season 5\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Town & Country Magazine and national outlets.",
+      "Top reported coverage includes: \"Bridgerton Reveals Season 5 Premiere Date, First Look Images\" and \"When does season 5 of ‘Bridgerton’ come out?\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Town & Country Magazine.",
       "Category: entertainment."
     ],
     "heatScore": 85,
@@ -331,36 +220,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:00:00.000Z",
+    "publishedAt": "2026-12-24T15:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://thetab.com/2026/12/21/before-and-after-bre-tiesi-has-spent-over-100k-completely-transforming-how-she-looks",
+    "sourceUrl": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74774379/bridgerton-season-5-first-look-trailer-premiere-date/",
     "sponsored": false
   },
   {
-    "slug": "amanda-bynes-nitrous-oxide-us-trend",
+    "slug": "james-o-apos-halloran-price-is-right-us-trend",
     "category": "entertainment",
-    "focusKeyword": "amanda bynes nitrous oxide",
+    "focusKeyword": "james o&apos;halloran price is right",
     "secondaryKeywords": [
-      "amanda bynes nitrous oxide",
-      "amanda bynes nitrous oxide news",
-      "amanda bynes nitrous oxide today"
+      "james o&apos;halloran price is right",
+      "james o&apos;halloran price is right news",
+      "james o&apos;halloran price is right today"
     ],
     "tags": [
-      "amanda bynes nitrous oxide",
+      "james o&apos;halloran price is right",
       "us trends",
       "entertainment",
-      "tmz"
+      "tv insider"
     ],
-    "title": "amanda bynes nitrous oxide: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Amanda Bynes Seen With Apparent Nitrous Oxide Canister in New Video. \"amanda bynes nitrous oxide\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "james o&apos;halloran price is right: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘The Price Is Right’ Model James O’Halloran Shares Behind the Scenes Footage of Live Episode. \"james o&apos;halloran price is right\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"amanda bynes nitrous oxide\" surged across United States search engines today, reaching 200+ searches as readers followed updates from TMZ and national outlets.",
-      "Top reported coverage includes: \"Amanda Bynes Seen With Apparent Nitrous Oxide Canister in New Video\" and \"Amanda Bynes speaks out amid photos of actress with canister\".",
+      "\"james o&apos;halloran price is right\" surged across United States search engines today, reaching 200+ searches as readers followed updates from TV Insider and national outlets.",
+      "Top reported coverage includes: \"‘The Price Is Right’ Model James O’Halloran Shares Behind the Scenes Footage of Live Episode\" and \"‘The Price Is Right’ Model James O’Halloran Shares Behind the Scenes Footage of Live Episode\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: TMZ.",
+      "Primary coverage: TV Insider.",
       "Category: entertainment."
     ],
     "heatScore": 85,
@@ -368,9 +257,120 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-24T04:00:00.000Z",
+    "publishedAt": "2026-12-24T14:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.tmz.com/2026/12/22/amanda-bynes-spotted-with-alleged-nitrous-oxide-canister/",
+    "sourceUrl": "https://www.tvinsider.com/1345840/the-price-is-right-james-ohalloran-shares-behind-the-scenes-footage-live-episode/",
+    "sponsored": false
+  },
+  {
+    "slug": "paapa-essiedu-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "paapa essiedu",
+    "secondaryKeywords": [
+      "paapa essiedu",
+      "paapa essiedu news",
+      "paapa essiedu today"
+    ],
+    "tags": [
+      "paapa essiedu",
+      "us trends",
+      "entertainment",
+      "fox news"
+    ],
+    "title": "paapa essiedu: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "HBO&apos;s &apos;Harry Potter&apos; series director shares plans for Triwizard Tournament and season two timeline. \"paapa essiedu\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"paapa essiedu\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Fox News and national outlets.",
+      "Top reported coverage includes: \"HBO&apos;s &apos;Harry Potter&apos; series director shares plans for Triwizard Tournament and season two timeline\" and \"‘Harry Potter’ Star Paapa Essiedu Says He’s Drawing from Books More Than Movies for His Portrayal of Snape (Exclusive)\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Fox News.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T14:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.foxnews.com/outkick-culture/hbo-harry-potter-series-director-shares-plans-triwizard-tournament-season-two-timeline",
+    "sponsored": false
+  },
+  {
+    "slug": "tinubu-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "tinubu",
+    "secondaryKeywords": [
+      "tinubu",
+      "tinubu news",
+      "tinubu today"
+    ],
+    "tags": [
+      "tinubu",
+      "us trends",
+      "entertainment",
+      "chronicleonline.com"
+    ],
+    "title": "tinubu: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Nigeria Christmas. \"tinubu\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"tinubu\" surged across United States search engines today, reaching 200+ searches as readers followed updates from chronicleonline.com and national outlets.",
+      "Top reported coverage includes: \"Nigeria Christmas\" and \"Everlasting Peace & Joy\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: chronicleonline.com.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T14:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.chronicleonline.com/news/world/nigeria-christmas/image_c83089e0-1fd3-5606-9771-1d52438a9455.html",
+    "sponsored": false
+  },
+  {
+    "slug": "500000-scratch-off-sold-before-christmas-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "500000 scratch off sold before christmas",
+    "secondaryKeywords": [
+      "500000 scratch off sold before christmas",
+      "500000 scratch off sold before christmas news",
+      "500000 scratch off sold before christmas today"
+    ],
+    "tags": [
+      "500000 scratch off sold before christmas",
+      "us trends",
+      "entertainment",
+      "fox 8 news"
+    ],
+    "title": "500000 scratch off sold before christmas: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Local store sells $500K scratch-off just before Christmas. \"500000 scratch off sold before christmas\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"500000 scratch off sold before christmas\" surged across United States search engines today, reaching 200+ searches as readers followed updates from FOX 8 News and national outlets.",
+      "Top reported coverage includes: \"Local store sells $500K scratch-off just before Christmas\" and \"A Customer Told an Ohio Man He&apos;d Quit Buying Casino Cash Scratch-Offs Because He Never Won. The Ohio Man Bought Some Anyway, Thought He&apos;d Won $500 and Then Saw More Zeros\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: FOX 8 News.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-24T14:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://fox8.com/news/local-store-sells-500k-scratch-off-just-before-christmas/",
     "sponsored": false
   }
 ];
