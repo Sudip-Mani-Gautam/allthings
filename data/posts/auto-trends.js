@@ -1,218 +1,144 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-25T15:27:35.433Z
+ * Last synced: 2026-12-25T21:06:02.557Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "robert-irwin-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "robert irwin",
+    "slug": "kurt-russell-us-trend",
+    "category": "weather-alerts",
+    "focusKeyword": "kurt russell",
     "secondaryKeywords": [
-      "robert irwin",
-      "robert irwin news",
-      "robert irwin today"
+      "kurt russell",
+      "kurt russell news",
+      "kurt russell today"
     ],
     "tags": [
-      "robert irwin",
+      "kurt russell",
       "us trends",
-      "finance-economy",
-      "the west australian"
+      "weather-alerts",
+      "yahoo"
     ],
-    "title": "robert irwin: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Australian celebrities Christmas: Kylie Minouge, Jules Neale, Robert Irwin all celebrate in style. \"robert irwin\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "kurt russell: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Kurt Russell, 75, cuts a stylish figure in snowy Aspen — inside his cherished life with Goldie Hawn. \"kurt russell\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"robert irwin\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The West Australian and national outlets.",
-      "Top reported coverage includes: \"Australian celebrities Christmas: Kylie Minouge, Jules Neale, Robert Irwin all celebrate in style\".",
+      "\"kurt russell\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo and national outlets.",
+      "Top reported coverage includes: \"Kurt Russell, 75, cuts a stylish figure in snowy Aspen — inside his cherished life with Goldie Hawn\" and \"Kurt Russell going for a Morning Walk ❤️😍 #kurtrussell\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Yahoo.",
+      "Category: weather-alerts."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-25T20:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/articles/kurt-russell-75-cuts-stylish-065915961.html",
+    "sponsored": false
+  },
+  {
+    "slug": "aaron-banks-us-trend",
+    "category": "sports",
+    "focusKeyword": "aaron banks",
+    "secondaryKeywords": [
+      "aaron banks",
+      "aaron banks news",
+      "aaron banks today"
+    ],
+    "tags": [
+      "aaron banks",
+      "us trends",
+      "sports",
+      "green bay packers – packers.com"
+    ],
+    "title": "aaron banks: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "DT Warren Brinson active for Green Bay | Packers-Bears inactives. \"aaron banks\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"aaron banks\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Green Bay Packers – packers.com and national outlets.",
+      "Top reported coverage includes: \"DT Warren Brinson active for Green Bay | Packers-Bears inactives\" and \"Green Bay Packers rule out three; Warren Brinson is questionable vs. Bears\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: The West Australian.",
-      "Category: finance-economy."
+      "Primary coverage: Green Bay Packers – packers.com.",
+      "Category: sports."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T15:00:00.000Z",
+    "publishedAt": "2026-12-25T20:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://thewest.com.au/entertainment/celebrity/australian-celebrities-christmas-kylie-minouge-jules-neale-robert-irwin-all-celebrate-in-style-c-23340462",
+    "sourceUrl": "https://www.packers.com/news/packers-bears-week-16-inactives-dec-25-2026",
     "sponsored": false
   },
   {
-    "slug": "reese-witherspoon-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "reese witherspoon",
-    "secondaryKeywords": [
-      "reese witherspoon",
-      "reese witherspoon news",
-      "reese witherspoon today"
-    ],
-    "tags": [
-      "reese witherspoon",
-      "us trends",
-      "tech-gaming",
-      "entertainment weekly"
-    ],
-    "title": "reese witherspoon: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Reese Witherspoon says her production company couldn’t keep the lights on despite hit Hollywood projects. \"reese witherspoon\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"reese witherspoon\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Entertainment Weekly and national outlets.",
-      "Top reported coverage includes: \"Reese Witherspoon says her production company couldn’t keep the lights on despite hit Hollywood projects\" and \"Reese Witherspoon tears up while talking about her grandmother: ‘I think I’m living my grandmother’s life’\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Entertainment Weekly.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-25T15:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://ew.com/reese-witherspoon-production-company-financial-struggles-hello-sunshine-12361258",
-    "sponsored": false
-  },
-  {
-    "slug": "clarence-munyai-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "clarence munyai",
-    "secondaryKeywords": [
-      "clarence munyai",
-      "clarence munyai news",
-      "clarence munyai today"
-    ],
-    "tags": [
-      "clarence munyai",
-      "us trends",
-      "tech-gaming",
-      "reuters"
-    ],
-    "title": "clarence munyai: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "South African sprinter Munyai dies aged 28. \"clarence munyai\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"clarence munyai\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Reuters and national outlets.",
-      "Top reported coverage includes: \"South African sprinter Munyai dies aged 28\" and \"Tragedy as 200m record holder, 28, dies suddenly leaving athletics in mourning\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Reuters.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-25T14:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.reuters.com/sports/south-african-sprinter-munyai-dies-aged-28-2026-12-25/",
-    "sponsored": false
-  },
-  {
-    "slug": "mookie-betts-us-trend",
+    "slug": "goldie-hawn-us-trend",
     "category": "entertainment",
-    "focusKeyword": "mookie betts",
+    "focusKeyword": "goldie hawn",
     "secondaryKeywords": [
-      "mookie betts",
-      "mookie betts news",
-      "mookie betts today"
+      "goldie hawn",
+      "goldie hawn news",
+      "goldie hawn today"
     ],
     "tags": [
-      "mookie betts",
+      "goldie hawn",
       "us trends",
       "entertainment",
-      "athlon sports"
+      "homes and gardens"
     ],
-    "title": "mookie betts: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Dodgers and Reds Agreed to a Trade After Mookie Betts&apos; All-Star Season. \"mookie betts\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "goldie hawn: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Goldie Hawn and Kurt Russell’s Old-Money Cabinets Are a Study in Wavy Glass and Vintage Patina. \"goldie hawn\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"mookie betts\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Athlon Sports and national outlets.",
-      "Top reported coverage includes: \"Dodgers and Reds Agreed to a Trade After Mookie Betts&apos; All-Star Season\" and \"Local News & Breaking News - Find out what’s happening in your neighborhood and across the country\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Athlon Sports.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-25T14:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://athlonsports.com/mlb/los-angeles-dodgers/mookie-betts-dodgers-gavin-lux-trade-reds-2025-shortstop",
-    "sponsored": false
-  },
-  {
-    "slug": "toronto-blue-jays-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "toronto blue jays",
-    "secondaryKeywords": [
-      "toronto blue jays",
-      "toronto blue jays news",
-      "toronto blue jays today"
-    ],
-    "tags": [
-      "toronto blue jays",
-      "us trends",
-      "tech-gaming",
-      "fangraphs"
-    ],
-    "title": "toronto blue jays: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "2027 ZiPS Projections: Toronto Blue Jays. \"toronto blue jays\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"toronto blue jays\" surged across United States search engines today, reaching 500+ searches as readers followed updates from FanGraphs and national outlets.",
-      "Top reported coverage includes: \"2027 ZiPS Projections: Toronto Blue Jays\" and \"Toronto Blue Jays: Here How Projection Models Anticipate Team&apos;s Starting Rotation Performing\".",
+      "\"goldie hawn\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Homes and Gardens and national outlets.",
+      "Top reported coverage includes: \"Goldie Hawn and Kurt Russell’s Old-Money Cabinets Are a Study in Wavy Glass and Vintage Patina\" and \"Goldie Hawn and Kurt Russell’s Old-Money Cabinets Are a Study in Wavy Glass and Vintage Patina\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: FanGraphs.",
-      "Category: tech-gaming."
+      "Primary coverage: Homes and Gardens.",
+      "Category: entertainment."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T14:40:00.000Z",
+    "publishedAt": "2026-12-25T20:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://blogs.fangraphs.com/2027-zips-projections-toronto-blue-jays/",
+    "sourceUrl": "https://www.homesandgardens.com/celebrity-homes/goldie-hawn-kurt-russell-old-money-cabinets",
     "sponsored": false
   },
   {
-    "slug": "iphone-15-us-trend",
+    "slug": "rj-harvey-us-trend",
     "category": "sports",
-    "focusKeyword": "iphone 15",
+    "focusKeyword": "rj harvey",
     "secondaryKeywords": [
-      "iphone 15",
-      "iphone 15 news",
-      "iphone 15 today"
+      "rj harvey",
+      "rj harvey news",
+      "rj harvey today"
     ],
     "tags": [
-      "iphone 15",
+      "rj harvey",
       "us trends",
       "sports",
-      "yahoo tech"
+      "fanduel"
     ],
-    "title": "iphone 15: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Ultimate Gaming Phone iPhone 18 Pro vs 17 Pro. \"iphone 15\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "rj harvey: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "R.J. Harvey Fantasy Football Week 16: Stats and Projections vs. Bills. \"rj harvey\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"iphone 15\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Tech and national outlets.",
-      "Top reported coverage includes: \"Ultimate Gaming Phone iPhone 18 Pro vs 17 Pro\" and \"iPhone 12 vs iPhone 18 Pro: What Changes, What Still Fits\".",
+      "\"rj harvey\" surged across United States search engines today, reaching 200+ searches as readers followed updates from FanDuel and national outlets.",
+      "Top reported coverage includes: \"R.J. Harvey Fantasy Football Week 16: Stats and Projections vs. Bills\" and \"RJ Harvey Week 16 Outlook - Bills at Broncos\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Tech.",
+      "Primary coverage: FanDuel.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -220,73 +146,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T14:40:00.000Z",
+    "publishedAt": "2026-12-25T20:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://tech.yahoo.com/videos/ultimate-gaming-phone-iphone-18-170000403.html",
+    "sourceUrl": "https://www.fanduel.com/research/r-j-harvey-nfl-fantasy-week-16-vs-bills-2026",
     "sponsored": false
   },
   {
-    "slug": "kelly-ripa-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "kelly ripa",
-    "secondaryKeywords": [
-      "kelly ripa",
-      "kelly ripa news",
-      "kelly ripa today"
-    ],
-    "tags": [
-      "kelly ripa",
-      "us trends",
-      "entertainment",
-      "parade magazine"
-    ],
-    "title": "kelly ripa: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Kelly Ripa Reveals the ‘Arcane’ Soap Opera Rule for Intimate Bed Scenes: ‘Always Awkward’. \"kelly ripa\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"kelly ripa\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Parade Magazine and national outlets.",
-      "Top reported coverage includes: \"Kelly Ripa Reveals the ‘Arcane’ Soap Opera Rule for Intimate Bed Scenes: ‘Always Awkward’\" and \"Kelly Ripa fell in love with Mark Consuelos on set — but their love scenes were &apos;always awkward&apos;\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Parade Magazine.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-25T14:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://parade.com/news/kelly-ripa-reveals-the-arcane-soap-opera-rule-for-intimate-bed-scenes-always-awkward",
-    "sponsored": false
-  },
-  {
-    "slug": "star-wars-old-republic-remake-us-trend",
+    "slug": "if-packers-lose-today-what-happens-us-trend",
     "category": "sports",
-    "focusKeyword": "star wars old republic remake",
+    "focusKeyword": "if packers lose today what happens",
     "secondaryKeywords": [
-      "star wars old republic remake",
-      "star wars old republic remake news",
-      "star wars old republic remake today"
+      "if packers lose today what happens",
+      "if packers lose today what happens news",
+      "if packers lose today what happens today"
     ],
     "tags": [
-      "star wars old republic remake",
+      "if packers lose today what happens",
       "us trends",
       "sports",
-      "game file | stephen totilo"
+      "green bay packers – packers.com"
     ],
-    "title": "star wars old republic remake: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more. \"star wars old republic remake\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "if packers lose today what happens: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Inbox: That would be the greatest present of all. \"if packers lose today what happens\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"star wars old republic remake\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Game File | Stephen Totilo and national outlets.",
-      "Top reported coverage includes: \"Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more\" and \"Knights of the Old Republic Remake took 5 years to resurface because it &apos;was too big&apos; for its original devs, Saber CEO says\".",
+      "\"if packers lose today what happens\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Green Bay Packers – packers.com and national outlets.",
+      "Top reported coverage includes: \"Inbox: That would be the greatest present of all\" and \"NFL playoff scenarios, here are teams Packers fans should root for in Week 16\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Game File | Stephen Totilo.",
+      "Primary coverage: Green Bay Packers – packers.com.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -294,83 +183,194 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T14:30:00.000Z",
+    "publishedAt": "2026-12-25T20:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
+    "sourceUrl": "https://www.packers.com/news/inbox-that-would-be-the-greatest-present-of-all-dec-25-2026",
     "sponsored": false
   },
   {
-    "slug": "nyc-flooding-us-trend",
+    "slug": "democrats-student-loan-borrower-aid-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "nyc flooding",
+    "focusKeyword": "democrats student loan borrower aid",
     "secondaryKeywords": [
-      "nyc flooding",
-      "nyc flooding news",
-      "nyc flooding today"
+      "democrats student loan borrower aid",
+      "democrats student loan borrower aid news",
+      "democrats student loan borrower aid today"
     ],
     "tags": [
-      "nyc flooding",
+      "democrats student loan borrower aid",
       "us trends",
       "tech-gaming",
-      "cnn"
+      "business insider"
     ],
-    "title": "nyc flooding: Why It Is Trending in the US Today (500000+ Searches)",
-    "excerpt": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide. \"nyc flooding\" reached 500000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "democrats student loan borrower aid: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Student-debt relief is on Democratic lawmakers&apos; minds as they take the majority in the new year. \"democrats student loan borrower aid\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"nyc flooding\" surged across United States search engines today, reaching 500000+ searches as readers followed updates from CNN and national outlets.",
-      "Top reported coverage includes: \"Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide\" and \"US storms leave over 200,000 without power and travel disrupted on Christmas Day\".",
+      "\"democrats student loan borrower aid\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Business Insider and national outlets.",
+      "Top reported coverage includes: \"Student-debt relief is on Democratic lawmakers&apos; minds as they take the majority in the new year\" and \"What Congress can do about changes to higher education and student loans under Trump\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 500000+ US searches.",
-      "Primary coverage: CNN.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Business Insider.",
       "Category: tech-gaming."
     ],
-    "heatScore": 95,
-    "searchVolume": "500000+ Searches",
-    "searchNumeric": 500000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T14:20:00.000Z",
+    "publishedAt": "2026-12-25T20:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
+    "sourceUrl": "https://www.businessinsider.com/student-loan-forgiveness-democrats-majority-new-year-debt-relief-repayment-2026-12",
     "sponsored": false
   },
   {
-    "slug": "vladimir-putin-us-trend",
+    "slug": "nsync-us-trend",
     "category": "entertainment",
-    "focusKeyword": "vladimir putin",
+    "focusKeyword": "nsync",
     "secondaryKeywords": [
-      "vladimir putin",
-      "vladimir putin news",
-      "vladimir putin today"
+      "nsync",
+      "nsync news",
+      "nsync today"
     ],
     "tags": [
-      "vladimir putin",
+      "nsync",
       "us trends",
       "entertainment",
-      "the moscow times"
+      "yahoo"
     ],
-    "title": "vladimir putin: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Putin Orders Conscription of 286,000 New Recruits in 2027. \"vladimir putin\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "nsync: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’. \"nsync\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"vladimir putin\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Moscow Times and national outlets.",
-      "Top reported coverage includes: \"Putin Orders Conscription of 286,000 New Recruits in 2027\" and \"Russia is drafting 25,000 more citizens than in 2026\".",
+      "\"nsync\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo and national outlets.",
+      "Top reported coverage includes: \"‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’\" and \"*NSYNC Reunion: Why the Stadium Tour Did Not Happen\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-25T20:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.yahoo.com/entertainment/music/articles/nsync-were-planning-stadium-tour-174457644.html",
+    "sponsored": false
+  },
+  {
+    "slug": "kevin-zeitler-us-trend",
+    "category": "sports",
+    "focusKeyword": "kevin zeitler",
+    "secondaryKeywords": [
+      "kevin zeitler",
+      "kevin zeitler news",
+      "kevin zeitler today"
+    ],
+    "tags": [
+      "kevin zeitler",
+      "us trends",
+      "sports",
+      "green bay packers – packers.com"
+    ],
+    "title": "kevin zeitler: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Packers G Kevin Zeitler ‘just gets the job done’. \"kevin zeitler\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"kevin zeitler\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Green Bay Packers – packers.com and national outlets.",
+      "Top reported coverage includes: \"Packers G Kevin Zeitler ‘just gets the job done’\" and \"Packers guard Kevin Zeitler says Bears game will be ‘all-or-nothing’\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Green Bay Packers – packers.com.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-25T20:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.packers.com/news/packers-g-kevin-zeitler-just-gets-the-job-done-dec-23-2026",
+    "sponsored": false
+  },
+  {
+    "slug": "simmons-bears-us-trend",
+    "category": "sports",
+    "focusKeyword": "simmons bears",
+    "secondaryKeywords": [
+      "simmons bears",
+      "simmons bears news",
+      "simmons bears today"
+    ],
+    "tags": [
+      "simmons bears",
+      "us trends",
+      "sports",
+      "yahoo sports"
+    ],
+    "title": "simmons bears: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Packers right guard Kevin Zeitler exits Bears game in fourth quarter. \"simmons bears\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"simmons bears\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Packers right guard Kevin Zeitler exits Bears game in fourth quarter\" and \"What Happened to Kevin Zeitler? Injury Update on Packers RG\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: The Moscow Times.",
-      "Category: entertainment."
+      "Primary coverage: Yahoo Sports.",
+      "Category: sports."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T14:20:00.000Z",
+    "publishedAt": "2026-12-25T20:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+    "sourceUrl": "https://sports.yahoo.com/nfl/articles/packers-guard-kevin-zeitler-exits-205008607.html",
+    "sponsored": false
+  },
+  {
+    "slug": "trent-mcduffie-us-trend",
+    "category": "sports",
+    "focusKeyword": "trent mcduffie",
+    "secondaryKeywords": [
+      "trent mcduffie",
+      "trent mcduffie news",
+      "trent mcduffie today"
+    ],
+    "tags": [
+      "trent mcduffie",
+      "us trends",
+      "sports",
+      "cbs sports"
+    ],
+    "title": "trent mcduffie: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Can Trent McDuffie Limit JSN in Rams vs. Seahawks?. \"trent mcduffie\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"trent mcduffie\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS Sports and national outlets.",
+      "Top reported coverage includes: \"Can Trent McDuffie Limit JSN in Rams vs. Seahawks?\" and \"Trent McDuffie on Jaxon Smith-Njigba: I’ve seen it from a distance, excited for the challenge\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: CBS Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-25T20:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.cbssports.com/watch/nfl/video/can-trent-mcduffie-limit-jsn-in-rams-vs-seahawks",
     "sponsored": false
   }
 ];
