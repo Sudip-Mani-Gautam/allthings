@@ -1,70 +1,144 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-25T21:06:02.557Z
+ * Last synced: 2026-12-26T04:32:03.540Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "kurt-russell-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "kurt russell",
+    "slug": "al-horford-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "al horford",
     "secondaryKeywords": [
-      "kurt russell",
-      "kurt russell news",
-      "kurt russell today"
+      "al horford",
+      "al horford news",
+      "al horford today"
     ],
     "tags": [
-      "kurt russell",
+      "al horford",
       "us trends",
-      "weather-alerts",
-      "yahoo"
+      "entertainment",
+      "yahoo sports"
     ],
-    "title": "kurt russell: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Kurt Russell, 75, cuts a stylish figure in snowy Aspen — inside his cherished life with Goldie Hawn. \"kurt russell\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "al horford: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "\"We&apos;re trading for Moses and Jimmy. And giving nothing up\" – Steve Kerr on Warriors&apos; plan amid trade rumors. \"al horford\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"kurt russell\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"Kurt Russell, 75, cuts a stylish figure in snowy Aspen — inside his cherished life with Goldie Hawn\" and \"Kurt Russell going for a Morning Walk ❤️😍 #kurtrussell\".",
+      "\"al horford\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"\"We&apos;re trading for Moses and Jimmy. And giving nothing up\" – Steve Kerr on Warriors&apos; plan amid trade rumors\" and \"Steve Kerr shares Warriors trade stance that pours cold water on fans&apos; hopes\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Yahoo.",
-      "Category: weather-alerts."
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: entertainment."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:40:00.000Z",
+    "publishedAt": "2026-12-26T04:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/articles/kurt-russell-75-cuts-stylish-065915961.html",
+    "sourceUrl": "https://sports.yahoo.com/nba/articles/were-trading-moses-jimmy-giving-154000303.html",
     "sponsored": false
   },
   {
-    "slug": "aaron-banks-us-trend",
-    "category": "sports",
-    "focusKeyword": "aaron banks",
+    "slug": "aeropuerto-internacional-de-miami-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "aeropuerto internacional de miami",
     "secondaryKeywords": [
-      "aaron banks",
-      "aaron banks news",
-      "aaron banks today"
+      "aeropuerto internacional de miami",
+      "aeropuerto internacional de miami news",
+      "aeropuerto internacional de miami today"
     ],
     "tags": [
-      "aaron banks",
+      "aeropuerto internacional de miami",
+      "us trends",
+      "entertainment",
+      "el nuevo herald"
+    ],
+    "title": "aeropuerto internacional de miami: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Aeropuerto de Miami invierte $14,000 millones en renovaciones. Vea qué está cambiando. \"aeropuerto internacional de miami\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"aeropuerto internacional de miami\" surged across United States search engines today, reaching 200+ searches as readers followed updates from El Nuevo Herald and national outlets.",
+      "Top reported coverage includes: \"Aeropuerto de Miami invierte $14,000 millones en renovaciones. Vea qué está cambiando\" and \"Así se transforma el Aeropuerto de Miami con una inversión de 14,000 millones de dólares\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: El Nuevo Herald.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-26T04:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318716765.html",
+    "sponsored": false
+  },
+  {
+    "slug": "warriors-game-us-trend",
+    "category": "sports",
+    "focusKeyword": "warriors game",
+    "secondaryKeywords": [
+      "warriors game",
+      "warriors game news",
+      "warriors game today"
+    ],
+    "tags": [
+      "warriors game",
       "us trends",
       "sports",
-      "green bay packers – packers.com"
+      "yahoo sports"
     ],
-    "title": "aaron banks: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "DT Warren Brinson active for Green Bay | Packers-Bears inactives. \"aaron banks\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "warriors game: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Is Steph Curry playing today? Status for Nuggets-Warriors Christmas game. \"warriors game\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"aaron banks\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Green Bay Packers – packers.com and national outlets.",
-      "Top reported coverage includes: \"DT Warren Brinson active for Green Bay | Packers-Bears inactives\" and \"Green Bay Packers rule out three; Warren Brinson is questionable vs. Bears\".",
+      "\"warriors game\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Is Steph Curry playing today? Status for Nuggets-Warriors Christmas game\" and \"Steph Curry&apos;s &apos;Mysterious&apos; Injury Addressed by Warriors Star, Steve Kerr After Loss vs. Clippers\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-26T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/nba/articles/steph-curry-playing-today-status-022922383.html",
+    "sponsored": false
+  },
+  {
+    "slug": "if-the-rams-lose-today-are-they-out-of-the-playoffs-us-trend",
+    "category": "sports",
+    "focusKeyword": "if the rams lose today are they out of the playoffs",
+    "secondaryKeywords": [
+      "if the rams lose today are they out of the playoffs",
+      "if the rams lose today are they out of the playoffs news",
+      "if the rams lose today are they out of the playoffs today"
+    ],
+    "tags": [
+      "if the rams lose today are they out of the playoffs",
+      "us trends",
+      "sports",
+      "nbc sports"
+    ],
+    "title": "if the rams lose today are they out of the playoffs: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "The Rams and Commanders face elimination this weekend. \"if the rams lose today are they out of the playoffs\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"if the rams lose today are they out of the playoffs\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NBC Sports and national outlets.",
+      "Top reported coverage includes: \"The Rams and Commanders face elimination this weekend\" and \"NFL playoff picture: How the Rams can be eliminated in Week 16\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: Green Bay Packers – packers.com.",
+      "Primary coverage: NBC Sports.",
       "Category: sports."
     ],
     "heatScore": 87,
@@ -72,36 +146,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:40:00.000Z",
+    "publishedAt": "2026-12-26T04:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.packers.com/news/packers-bears-week-16-inactives-dec-25-2026",
+    "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rams-and-commanders-fact-elimination-this-weekend",
     "sponsored": false
   },
   {
-    "slug": "goldie-hawn-us-trend",
+    "slug": "tutu-atwell-us-trend",
     "category": "entertainment",
-    "focusKeyword": "goldie hawn",
+    "focusKeyword": "tutu atwell",
     "secondaryKeywords": [
-      "goldie hawn",
-      "goldie hawn news",
-      "goldie hawn today"
+      "tutu atwell",
+      "tutu atwell news",
+      "tutu atwell today"
     ],
     "tags": [
-      "goldie hawn",
+      "tutu atwell",
       "us trends",
       "entertainment",
-      "homes and gardens"
+      "rams wire"
     ],
-    "title": "goldie hawn: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Goldie Hawn and Kurt Russell’s Old-Money Cabinets Are a Study in Wavy Glass and Vintage Patina. \"goldie hawn\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "tutu atwell: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Matthew Stafford &apos;felt awful&apos; about throw that got Tutu Atwell leveled. \"tutu atwell\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"goldie hawn\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Homes and Gardens and national outlets.",
-      "Top reported coverage includes: \"Goldie Hawn and Kurt Russell’s Old-Money Cabinets Are a Study in Wavy Glass and Vintage Patina\" and \"Goldie Hawn and Kurt Russell’s Old-Money Cabinets Are a Study in Wavy Glass and Vintage Patina\".",
+      "\"tutu atwell\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Rams Wire and national outlets.",
+      "Top reported coverage includes: \"Matthew Stafford &apos;felt awful&apos; about throw that got Tutu Atwell leveled\" and \"Matthew Stafford Drops Honesty on What His Most ‘Awful’ 2026 Throw is\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Homes and Gardens.",
+      "Primary coverage: Rams Wire.",
       "Category: entertainment."
     ],
     "heatScore": 86,
@@ -109,36 +183,147 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:40:00.000Z",
+    "publishedAt": "2026-12-26T04:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.homesandgardens.com/celebrity-homes/goldie-hawn-kurt-russell-old-money-cabinets",
+    "sourceUrl": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/23/rams-matthew-stafford-tutu-atwell-hit-penalty/93350297007/",
     "sponsored": false
   },
   {
-    "slug": "rj-harvey-us-trend",
-    "category": "sports",
-    "focusKeyword": "rj harvey",
+    "slug": "dante-fowler-us-trend",
+    "category": "finance-economy",
+    "focusKeyword": "dante fowler",
     "secondaryKeywords": [
-      "rj harvey",
-      "rj harvey news",
-      "rj harvey today"
+      "dante fowler",
+      "dante fowler news",
+      "dante fowler today"
     ],
     "tags": [
-      "rj harvey",
+      "dante fowler",
       "us trends",
-      "sports",
-      "fanduel"
+      "finance-economy",
+      "central oregon daily"
     ],
-    "title": "rj harvey: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "R.J. Harvey Fantasy Football Week 16: Stats and Projections vs. Bills. \"rj harvey\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "dante fowler: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Seahawks benefitting from veteran edge rusher&apos;s encouraging surge. \"dante fowler\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"rj harvey\" surged across United States search engines today, reaching 200+ searches as readers followed updates from FanDuel and national outlets.",
-      "Top reported coverage includes: \"R.J. Harvey Fantasy Football Week 16: Stats and Projections vs. Bills\" and \"RJ Harvey Week 16 Outlook - Bills at Broncos\".",
+      "\"dante fowler\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Central Oregon Daily and national outlets.",
+      "Top reported coverage includes: \"Seahawks benefitting from veteran edge rusher&apos;s encouraging surge\" and \"4 Seahawks defensive players whose stock is soaring ahead of Week 15\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Central Oregon Daily.",
+      "Category: finance-economy."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-26T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.centraloregondaily.com/sports/seattle_seahawks/seahawks-benefitting-from-veteran-edge-rushers-encouraging-surge/article_50b92965-fe05-56f0-b9ca-675067ebc0d2.html",
+    "sponsored": false
+  },
+  {
+    "slug": "ty-simpson-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "ty simpson",
+    "secondaryKeywords": [
+      "ty simpson",
+      "ty simpson news",
+      "ty simpson today"
+    ],
+    "tags": [
+      "ty simpson",
+      "us trends",
+      "tech-gaming",
+      "cbs sports"
+    ],
+    "title": "ty simpson: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Rams&apos; Ty Simpson: Emergency QB again Friday. \"ty simpson\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ty simpson\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS Sports and national outlets.",
+      "Top reported coverage includes: \"Rams&apos; Ty Simpson: Emergency QB again Friday\" and \"Rams&apos; Ty Simpson: In usual role as emergency QB for Week 15\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: FanDuel.",
+      "Primary coverage: CBS Sports.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-26T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.cbssports.com/fantasy/football/news/rams-ty-simpson-emergency-qb-again-friday/",
+    "sponsored": false
+  },
+  {
+    "slug": "david-fincher-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "david fincher",
+    "secondaryKeywords": [
+      "david fincher",
+      "david fincher news",
+      "david fincher today"
+    ],
+    "tags": [
+      "david fincher",
+      "us trends",
+      "tech-gaming",
+      "wsj"
+    ],
+    "title": "david fincher: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’. \"david fincher\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"david fincher\" surged across United States search engines today, reaching 500+ searches as readers followed updates from WSJ and national outlets.",
+      "Top reported coverage includes: \"Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’\" and \"The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: WSJ.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-26T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.wsj.com/arts-culture/film/tarantino-fincher-interview-cliff-booth-netflix-ba57a3a2",
+    "sponsored": false
+  },
+  {
+    "slug": "matthew-stafford-wife-us-trend",
+    "category": "sports",
+    "focusKeyword": "matthew stafford wife",
+    "secondaryKeywords": [
+      "matthew stafford wife",
+      "matthew stafford wife news",
+      "matthew stafford wife today"
+    ],
+    "tags": [
+      "matthew stafford wife",
+      "us trends",
+      "sports",
+      "people.com"
+    ],
+    "title": "matthew stafford wife: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Matthew Stafford Says His Family Is Celebrating Christmas a Few Days After the Holiday Due to His Football Game. \"matthew stafford wife\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"matthew stafford wife\" surged across United States search engines today, reaching 200+ searches as readers followed updates from People.com and national outlets.",
+      "Top reported coverage includes: \"Matthew Stafford Says His Family Is Celebrating Christmas a Few Days After the Holiday Due to His Football Game\" and \"NFL player Matthew Stafford told his daughters he called Santa to reschedule their Christmas gift delivery\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: People.com.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -146,68 +331,31 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:40:00.000Z",
+    "publishedAt": "2026-12-26T04:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.fanduel.com/research/r-j-harvey-nfl-fantasy-week-16-vs-bills-2026",
+    "sourceUrl": "https://people.com/matthew-staffords-family-celebrating-christmas-late-12410795",
     "sponsored": false
   },
   {
-    "slug": "if-packers-lose-today-what-happens-us-trend",
-    "category": "sports",
-    "focusKeyword": "if packers lose today what happens",
-    "secondaryKeywords": [
-      "if packers lose today what happens",
-      "if packers lose today what happens news",
-      "if packers lose today what happens today"
-    ],
-    "tags": [
-      "if packers lose today what happens",
-      "us trends",
-      "sports",
-      "green bay packers – packers.com"
-    ],
-    "title": "if packers lose today what happens: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Inbox: That would be the greatest present of all. \"if packers lose today what happens\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"if packers lose today what happens\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Green Bay Packers – packers.com and national outlets.",
-      "Top reported coverage includes: \"Inbox: That would be the greatest present of all\" and \"NFL playoff scenarios, here are teams Packers fans should root for in Week 16\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Green Bay Packers – packers.com.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.packers.com/news/inbox-that-would-be-the-greatest-present-of-all-dec-25-2026",
-    "sponsored": false
-  },
-  {
-    "slug": "democrats-student-loan-borrower-aid-us-trend",
+    "slug": "ashton-kutcher-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "democrats student loan borrower aid",
+    "focusKeyword": "ashton kutcher",
     "secondaryKeywords": [
-      "democrats student loan borrower aid",
-      "democrats student loan borrower aid news",
-      "democrats student loan borrower aid today"
+      "ashton kutcher",
+      "ashton kutcher news",
+      "ashton kutcher today"
     ],
     "tags": [
-      "democrats student loan borrower aid",
+      "ashton kutcher",
       "us trends",
       "tech-gaming",
       "business insider"
     ],
-    "title": "democrats student loan borrower aid: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Student-debt relief is on Democratic lawmakers&apos; minds as they take the majority in the new year. \"democrats student loan borrower aid\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ashton kutcher: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Ashton Kutcher lays out &apos;devil’s advocate&apos; argument against the SaaSpocalypse. \"ashton kutcher\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"democrats student loan borrower aid\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Business Insider and national outlets.",
-      "Top reported coverage includes: \"Student-debt relief is on Democratic lawmakers&apos; minds as they take the majority in the new year\" and \"What Congress can do about changes to higher education and student loans under Trump\".",
+      "\"ashton kutcher\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Business Insider and national outlets.",
+      "Top reported coverage includes: \"Ashton Kutcher lays out &apos;devil’s advocate&apos; argument against the SaaSpocalypse\" and \"Ashton Kutcher: Self-built AI apps will send firms back to SaaS\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
@@ -220,157 +368,9 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:40:00.000Z",
+    "publishedAt": "2026-12-26T04:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.businessinsider.com/student-loan-forgiveness-democrats-majority-new-year-debt-relief-repayment-2026-12",
-    "sponsored": false
-  },
-  {
-    "slug": "nsync-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "nsync",
-    "secondaryKeywords": [
-      "nsync",
-      "nsync news",
-      "nsync today"
-    ],
-    "tags": [
-      "nsync",
-      "us trends",
-      "entertainment",
-      "yahoo"
-    ],
-    "title": "nsync: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’. \"nsync\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"nsync\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’\" and \"*NSYNC Reunion: Why the Stadium Tour Did Not Happen\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/entertainment/music/articles/nsync-were-planning-stadium-tour-174457644.html",
-    "sponsored": false
-  },
-  {
-    "slug": "kevin-zeitler-us-trend",
-    "category": "sports",
-    "focusKeyword": "kevin zeitler",
-    "secondaryKeywords": [
-      "kevin zeitler",
-      "kevin zeitler news",
-      "kevin zeitler today"
-    ],
-    "tags": [
-      "kevin zeitler",
-      "us trends",
-      "sports",
-      "green bay packers – packers.com"
-    ],
-    "title": "kevin zeitler: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Packers G Kevin Zeitler ‘just gets the job done’. \"kevin zeitler\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"kevin zeitler\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Green Bay Packers – packers.com and national outlets.",
-      "Top reported coverage includes: \"Packers G Kevin Zeitler ‘just gets the job done’\" and \"Packers guard Kevin Zeitler says Bears game will be ‘all-or-nothing’\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Green Bay Packers – packers.com.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.packers.com/news/packers-g-kevin-zeitler-just-gets-the-job-done-dec-23-2026",
-    "sponsored": false
-  },
-  {
-    "slug": "simmons-bears-us-trend",
-    "category": "sports",
-    "focusKeyword": "simmons bears",
-    "secondaryKeywords": [
-      "simmons bears",
-      "simmons bears news",
-      "simmons bears today"
-    ],
-    "tags": [
-      "simmons bears",
-      "us trends",
-      "sports",
-      "yahoo sports"
-    ],
-    "title": "simmons bears: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Packers right guard Kevin Zeitler exits Bears game in fourth quarter. \"simmons bears\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"simmons bears\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Packers right guard Kevin Zeitler exits Bears game in fourth quarter\" and \"What Happened to Kevin Zeitler? Injury Update on Packers RG\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nfl/articles/packers-guard-kevin-zeitler-exits-205008607.html",
-    "sponsored": false
-  },
-  {
-    "slug": "trent-mcduffie-us-trend",
-    "category": "sports",
-    "focusKeyword": "trent mcduffie",
-    "secondaryKeywords": [
-      "trent mcduffie",
-      "trent mcduffie news",
-      "trent mcduffie today"
-    ],
-    "tags": [
-      "trent mcduffie",
-      "us trends",
-      "sports",
-      "cbs sports"
-    ],
-    "title": "trent mcduffie: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Can Trent McDuffie Limit JSN in Rams vs. Seahawks?. \"trent mcduffie\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"trent mcduffie\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS Sports and national outlets.",
-      "Top reported coverage includes: \"Can Trent McDuffie Limit JSN in Rams vs. Seahawks?\" and \"Trent McDuffie on Jaxon Smith-Njigba: I’ve seen it from a distance, excited for the challenge\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: CBS Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-25T20:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cbssports.com/watch/nfl/video/can-trent-mcduffie-limit-jsn-in-rams-vs-seahawks",
+    "sourceUrl": "https://www.businessinsider.com/ashton-kutcher-saaspocalypse-fears-argument-2026-12",
     "sponsored": false
   }
 ];
