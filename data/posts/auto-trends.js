@@ -1,28 +1,287 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-26T23:23:10.483Z
+ * Last synced: 2026-12-27T04:14:25.721Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "islanders-vs-bruins-us-trend",
+    "slug": "nfc-east-us-trend",
     "category": "sports",
-    "focusKeyword": "islanders vs bruins",
+    "focusKeyword": "nfc east",
     "secondaryKeywords": [
-      "islanders vs bruins",
-      "islanders vs bruins news",
-      "islanders vs bruins today"
+      "nfc east",
+      "nfc east news",
+      "nfc east today"
     ],
     "tags": [
-      "islanders vs bruins",
+      "nfc east",
+      "us trends",
+      "sports",
+      "sb nation"
+    ],
+    "title": "nfc east: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "NFL playoff picture: How the Giants can clinch the NFC East in Week 16. \"nfc east\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nfc east\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from SB Nation and national outlets.",
+      "Top reported coverage includes: \"NFL playoff picture: How the Giants can clinch the NFC East in Week 16\" and \"John Harbaugh ‘has got the Giants believing’ as their playoff path comes into focus - The Athletic\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: SB Nation.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.sbnation.com/nfl/1140701/giants-playoff-picture-clinching-scenarios-tiebreakers-week-16",
+    "sponsored": false
+  },
+  {
+    "slug": "new-york-giants-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "new york giants",
+    "secondaryKeywords": [
+      "new york giants",
+      "new york giants news",
+      "new york giants today"
+    ],
+    "tags": [
+      "new york giants",
+      "us trends",
+      "tech-gaming",
+      "espn"
+    ],
+    "title": "new york giants: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions. \"new york giants\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"new york giants\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"First-place Giants will be without Deonte Banks, Paulson Adebo against Lions\" and \"Giants rule out CBs Deonte Banks, Paulson Adebo\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+    "sponsored": false
+  },
+  {
+    "slug": "giants-record-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "giants record",
+    "secondaryKeywords": [
+      "giants record",
+      "giants record news",
+      "giants record today"
+    ],
+    "tags": [
+      "giants record",
+      "us trends",
+      "tech-gaming",
+      "espn"
+    ],
+    "title": "giants record: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions. \"giants record\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"giants record\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"First-place Giants will be without Deonte Banks, Paulson Adebo against Lions\" and \"Giants rule out CBs Deonte Banks, Paulson Adebo\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+    "sponsored": false
+  },
+  {
+    "slug": "netflix-mature-thriller-weekly-views-us-trend",
+    "category": "sports",
+    "focusKeyword": "netflix mature thriller weekly views",
+    "secondaryKeywords": [
+      "netflix mature thriller weekly views",
+      "netflix mature thriller weekly views news",
+      "netflix mature thriller weekly views today"
+    ],
+    "tags": [
+      "netflix mature thriller weekly views",
+      "us trends",
+      "sports",
+      "movieweb"
+    ],
+    "title": "netflix mature thriller weekly views: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Netflix&apos;s (Very) R-Rated Smash Hit Thriller Scores 812 Million Minutes Viewed in 1 Week. \"netflix mature thriller weekly views\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"netflix mature thriller weekly views\" surged across United States search engines today, reaching 200+ searches as readers followed updates from MovieWeb and national outlets.",
+      "Top reported coverage includes: \"Netflix&apos;s (Very) R-Rated Smash Hit Thriller Scores 812 Million Minutes Viewed in 1 Week\" and \"Netflix&apos;s (Very) R-Rated Thriller Shoots to No. 1 on Streaming With 1.7 Billion Minutes\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: MovieWeb.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://movieweb.com/the-hunting-wives-netflix-nielsen-ratings-december-2026/",
+    "sponsored": false
+  },
+  {
+    "slug": "brook-lopez-us-trend",
+    "category": "finance-economy",
+    "focusKeyword": "brook lopez",
+    "secondaryKeywords": [
+      "brook lopez",
+      "brook lopez news",
+      "brook lopez today"
+    ],
+    "tags": [
+      "brook lopez",
+      "us trends",
+      "finance-economy",
+      "yahoo sports"
+    ],
+    "title": "brook lopez: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Three Clippers Players Who Could Be Playing Their Last Season in LA. \"brook lopez\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"brook lopez\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Three Clippers Players Who Could Be Playing Their Last Season in LA\" and \"3 players who should be spending their last Christmas with the Clippers\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: finance-economy."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/nba/articles/three-clippers-players-could-playing-000545898.html",
+    "sponsored": false
+  },
+  {
+    "slug": "rupert-grint-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "rupert grint",
+    "secondaryKeywords": [
+      "rupert grint",
+      "rupert grint news",
+      "rupert grint today"
+    ],
+    "tags": [
+      "rupert grint",
+      "us trends",
+      "entertainment",
+      "digital boom"
+    ],
+    "title": "rupert grint: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Rupert Grint on Broadway: Dates, Tickets, Cheapest Nights. \"rupert grint\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"rupert grint\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Digital Boom and national outlets.",
+      "Top reported coverage includes: \"Rupert Grint on Broadway: Dates, Tickets, Cheapest Nights\" and \"See the New Harry Potter Cast Side-by-Side with the Original Movie Stars at Their First Premieres\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Digital Boom.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://adigitalboom.com/culture/rupert-grint/",
+    "sponsored": false
+  },
+  {
+    "slug": "cam-spencer-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "cam spencer",
+    "secondaryKeywords": [
+      "cam spencer",
+      "cam spencer news",
+      "cam spencer today"
+    ],
+    "tags": [
+      "cam spencer",
+      "us trends",
+      "retail-deals",
+      "yahoo sports"
+    ],
+    "title": "cam spencer: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Miami Heat Should Seriously Consider Trading for Cam Spencer. \"cam spencer\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"cam spencer\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Miami Heat Should Seriously Consider Trading for Cam Spencer\" and \"One of these 2 potential Heat targets could be the missing piece this season\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: retail-deals."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/nba/articles/miami-heat-seriously-consider-trading-184435435.html",
+    "sponsored": false
+  },
+  {
+    "slug": "cooper-flagg-stats-us-trend",
+    "category": "sports",
+    "focusKeyword": "cooper flagg stats",
+    "secondaryKeywords": [
+      "cooper flagg stats",
+      "cooper flagg stats news",
+      "cooper flagg stats today"
+    ],
+    "tags": [
+      "cooper flagg stats",
       "us trends",
       "sports",
       "espn"
     ],
-    "title": "islanders vs bruins: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Islanders&apos; Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts. \"islanders vs bruins\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "cooper flagg stats: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Cooper Flagg becomes youngest NBA player with a 40+ point, 15-assist game. \"cooper flagg stats\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"islanders vs bruins\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Islanders&apos; Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts\" and \"Islanders at Bruins Gameday: Rematch\".",
+      "\"cooper flagg stats\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Cooper Flagg becomes youngest NBA player with a 40+ point, 15-assist game\" and \"‘Another Record Broken,’ ‘Kid Is So Fun to Watch’ – Hoops Fans Stunned as Mavericks Star Cooper Flagg Rewrites NBA History Once Again\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
@@ -35,110 +294,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-26T23:10:00.000Z",
+    "publishedAt": "2026-12-27T03:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
+    "sourceUrl": "https://www.espn.com/video/clip/_/id/50888796/cooper-flagg-becomes-youngest-nba-player-40-point-15-assist-game",
     "sponsored": false
   },
   {
-    "slug": "penguins-vs-hurricanes-us-trend",
-    "category": "sports",
-    "focusKeyword": "penguins vs hurricanes",
-    "secondaryKeywords": [
-      "penguins vs hurricanes",
-      "penguins vs hurricanes news",
-      "penguins vs hurricanes today"
-    ],
-    "tags": [
-      "penguins vs hurricanes",
-      "us trends",
-      "sports",
-      "nhl.com"
-    ],
-    "title": "penguins vs hurricanes: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Projected Lineup: December 26 vs. Pittsburgh. \"penguins vs hurricanes\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"penguins vs hurricanes\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NHL.com and national outlets.",
-      "Top reported coverage includes: \"Projected Lineup: December 26 vs. Pittsburgh\" and \"Game Preview: Pittsburgh Penguins @ Carolina Hurricanes 12/26/2026\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: NHL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-26T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nhl.com/hurricanes/news/projected-lineup-december-26-vs-pittsburgh",
-    "sponsored": false
-  },
-  {
-    "slug": "red-wings-vs-predators-us-trend",
-    "category": "sports",
-    "focusKeyword": "red wings vs predators",
-    "secondaryKeywords": [
-      "red wings vs predators",
-      "red wings vs predators news",
-      "red wings vs predators today"
-    ],
-    "tags": [
-      "red wings vs predators",
-      "us trends",
-      "sports",
-      "nhl.com"
-    ],
-    "title": "red wings vs predators: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Red Wings at Predators projected lineups. \"red wings vs predators\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"red wings vs predators\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NHL.com and national outlets.",
-      "Top reported coverage includes: \"Red Wings at Predators projected lineups\" and \"Detroit Red Wings vs Nashville Predators Prediction, Picks & Odds | 26 Dec 2026\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: NHL.com.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-26T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nhl.com/news/detroit-red-wings-nashville-predators-game-preview-december-26-2026",
-    "sponsored": false
-  },
-  {
-    "slug": "january-weather-forecast-us-trend",
+    "slug": "ozempic-us-trend",
     "category": "entertainment",
-    "focusKeyword": "january weather forecast",
+    "focusKeyword": "ozempic",
     "secondaryKeywords": [
-      "january weather forecast",
-      "january weather forecast news",
-      "january weather forecast today"
+      "ozempic",
+      "ozempic news",
+      "ozempic today"
     ],
     "tags": [
-      "january weather forecast",
+      "ozempic",
       "us trends",
       "entertainment",
-      "newsweek"
+      "newsnation"
     ],
-    "title": "january weather forecast: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Old Farmer’s Almanac Predicts January Weather Across US. \"january weather forecast\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ozempic: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "GLP-1 price changes are coming — here’s what to know before Jan. 1. \"ozempic\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"january weather forecast\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Newsweek and national outlets.",
-      "Top reported coverage includes: \"Old Farmer’s Almanac Predicts January Weather Across US\" and \"New NOAA Map Shows 11 States Facing Heavy Snow Over New Year’s\".",
+      "\"ozempic\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NewsNation and national outlets.",
+      "Top reported coverage includes: \"GLP-1 price changes are coming — here’s what to know before Jan. 1\" and \"Ozempic, Wegovy Among Medicare Drugs Getting Cheaper January 1: Full List\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Newsweek.",
+      "Primary coverage: NewsNation.",
       "Category: entertainment."
     ],
     "heatScore": 86,
@@ -146,110 +331,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-26T23:10:00.000Z",
+    "publishedAt": "2026-12-27T03:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.newsweek.com/old-farmers-almanac-predicts-january-weather-across-us-12875371",
+    "sourceUrl": "https://www.newsnationnow.com/health/jan-1-glp-1-price-changes/",
     "sponsored": false
   },
   {
-    "slug": "raptors-vs-magic-us-trend",
-    "category": "sports",
-    "focusKeyword": "raptors vs magic",
-    "secondaryKeywords": [
-      "raptors vs magic",
-      "raptors vs magic news",
-      "raptors vs magic today"
-    ],
-    "tags": [
-      "raptors vs magic",
-      "us trends",
-      "sports",
-      "nbc sports"
-    ],
-    "title": "raptors vs magic: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "NOR starts Fears, Green, Porter, Zion, Jordan. \"raptors vs magic\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"raptors vs magic\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from NBC Sports and national outlets.",
-      "Top reported coverage includes: \"NOR starts Fears, Green, Porter, Zion, Jordan\" and \"Is Jakob Poeltl playing tonight? Raptors vs. Magic injury report\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: NBC Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-26T23:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/nor-starts-fears-green-porter-zion-jordan",
-    "sponsored": false
-  },
-  {
-    "slug": "hbo-max-sci-fi-series-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "hbo max sci-fi series",
-    "secondaryKeywords": [
-      "hbo max sci-fi series",
-      "hbo max sci-fi series news",
-      "hbo max sci-fi series today"
-    ],
-    "tags": [
-      "hbo max sci-fi series",
-      "us trends",
-      "entertainment",
-      "collider"
-    ],
-    "title": "hbo max sci-fi series: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "‘Interstellar’ Meets ‘Annihilation’ in HBO Max’s 12-Episode Sci-Fi Masterpiece. \"hbo max sci-fi series\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"hbo max sci-fi series\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Collider and national outlets.",
-      "Top reported coverage includes: \"‘Interstellar’ Meets ‘Annihilation’ in HBO Max’s 12-Episode Sci-Fi Masterpiece\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Collider.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-26T23:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://collider.com/interstellar-annihilation-replacement-scavengers-reign-hbo-max-masterpiece/",
-    "sponsored": false
-  },
-  {
-    "slug": "netflix-new-releases-us-trend",
+    "slug": "cameron-boozer-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "netflix new releases",
+    "focusKeyword": "cameron boozer",
     "secondaryKeywords": [
-      "netflix new releases",
-      "netflix new releases news",
-      "netflix new releases today"
+      "cameron boozer",
+      "cameron boozer news",
+      "cameron boozer today"
     ],
     "tags": [
-      "netflix new releases",
+      "cameron boozer",
       "us trends",
       "tech-gaming",
-      "the boston globe"
+      "espn"
     ],
-    "title": "netflix new releases: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "10 new and classic movies and TV shows to stream this holiday weekend. \"netflix new releases\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "cameron boozer: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Grizzlies rookie Boozer on verge of return from ankle injury. \"cameron boozer\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"netflix new releases\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Boston Globe and national outlets.",
-      "Top reported coverage includes: \"10 new and classic movies and TV shows to stream this holiday weekend\" and \"What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More\".",
+      "\"cameron boozer\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Grizzlies rookie Boozer on verge of return from ankle injury\" and \"Injury Notes: Boozer, Wemby, Vassell, Nets, Bitadze, Isaac\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: The Boston Globe.",
+      "Primary coverage: ESPN.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -257,120 +368,9 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-26T23:00:00.000Z",
+    "publishedAt": "2026-12-27T03:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bostonglobe.com/2026/12/24/arts/movies-tv-streaming-christmas-weekend/",
-    "sponsored": false
-  },
-  {
-    "slug": "zac-taylor-us-trend",
-    "category": "sports",
-    "focusKeyword": "zac taylor",
-    "secondaryKeywords": [
-      "zac taylor",
-      "zac taylor news",
-      "zac taylor today"
-    ],
-    "tags": [
-      "zac taylor",
-      "us trends",
-      "sports",
-      "athlon sports"
-    ],
-    "title": "zac taylor: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Best and Worst Coaches in Cincinnati Bengals History. \"zac taylor\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"zac taylor\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Athlon Sports and national outlets.",
-      "Top reported coverage includes: \"Best and Worst Coaches in Cincinnati Bengals History\" and \"Bengals&apos; Chase Brown out vs. Colts; Samaje Perine to be RB1\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Athlon Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-26T22:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://athlonsports.com/nfl/cincinnati-bengals/best-worst-bengals-coaches",
-    "sponsored": false
-  },
-  {
-    "slug": "aaron-nesmith-us-trend",
-    "category": "sports",
-    "focusKeyword": "aaron nesmith",
-    "secondaryKeywords": [
-      "aaron nesmith",
-      "aaron nesmith news",
-      "aaron nesmith today"
-    ],
-    "tags": [
-      "aaron nesmith",
-      "us trends",
-      "sports",
-      "nbc sports"
-    ],
-    "title": "aaron nesmith: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "IND starts Nembhard, Nesmith, Oubre, Siakam, Zubac. \"aaron nesmith\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"aaron nesmith\" surged across United States search engines today, reaching 200+ searches as readers followed updates from NBC Sports and national outlets.",
-      "Top reported coverage includes: \"IND starts Nembhard, Nesmith, Oubre, Siakam, Zubac\" and \"Kyrie Irving (knee) remains out vs. Phoenix\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: NBC Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-26T22:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/ind-starts-nembhard-nesmith-oubre-siakam-zubac",
-    "sponsored": false
-  },
-  {
-    "slug": "don-coleman-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "don coleman",
-    "secondaryKeywords": [
-      "don coleman",
-      "don coleman news",
-      "don coleman today"
-    ],
-    "tags": [
-      "don coleman",
-      "us trends",
-      "entertainment",
-      "the detroit news"
-    ],
-    "title": "don coleman: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Former UM linebacker and pioneering ad exec dies at 74. \"don coleman\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"don coleman\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Detroit News and national outlets.",
-      "Top reported coverage includes: \"Former UM linebacker and pioneering ad exec dies at 74\" and \"Don Coleman, pioneering advertising executive and GlobalHue founder, dies at 74\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: The Detroit News.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-26T22:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.detroitnews.com/story/sports/college/university-michigan/2026/12/26/don-coleman-michigan-linebacker-advertising-executive-dies-at-74/93382368007/",
+    "sourceUrl": "https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury",
     "sponsored": false
   }
 ];
