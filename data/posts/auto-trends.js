@@ -1,329 +1,70 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-27T04:14:25.721Z
+ * Last synced: 2026-12-27T15:02:52.558Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "nfc-east-us-trend",
-    "category": "sports",
-    "focusKeyword": "nfc east",
-    "secondaryKeywords": [
-      "nfc east",
-      "nfc east news",
-      "nfc east today"
-    ],
-    "tags": [
-      "nfc east",
-      "us trends",
-      "sports",
-      "sb nation"
-    ],
-    "title": "nfc east: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "NFL playoff picture: How the Giants can clinch the NFC East in Week 16. \"nfc east\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"nfc east\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from SB Nation and national outlets.",
-      "Top reported coverage includes: \"NFL playoff picture: How the Giants can clinch the NFC East in Week 16\" and \"John Harbaugh ‘has got the Giants believing’ as their playoff path comes into focus - The Athletic\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: SB Nation.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-27T04:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sbnation.com/nfl/1140701/giants-playoff-picture-clinching-scenarios-tiebreakers-week-16",
-    "sponsored": false
-  },
-  {
-    "slug": "new-york-giants-us-trend",
+    "slug": "bernie-sanders-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "new york giants",
+    "focusKeyword": "bernie sanders",
     "secondaryKeywords": [
-      "new york giants",
-      "new york giants news",
-      "new york giants today"
+      "bernie sanders",
+      "bernie sanders news",
+      "bernie sanders today"
     ],
     "tags": [
-      "new york giants",
+      "bernie sanders",
       "us trends",
       "tech-gaming",
-      "espn"
+      "the washington post"
     ],
-    "title": "new york giants: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions. \"new york giants\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "bernie sanders: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.. \"bernie sanders\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"new york giants\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"First-place Giants will be without Deonte Banks, Paulson Adebo against Lions\" and \"Giants rule out CBs Deonte Banks, Paulson Adebo\".",
+      "\"bernie sanders\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Washington Post and national outlets.",
+      "Top reported coverage includes: \"He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.\" and \"2026 was the year AI pace-quitting became a thing\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: ESPN.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The Washington Post.",
       "Category: tech-gaming."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "publishedAt": "2026-12-27T14:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+    "sourceUrl": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
     "sponsored": false
   },
   {
-    "slug": "giants-record-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "giants record",
+    "slug": "gretchen-whitmer-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "gretchen whitmer",
     "secondaryKeywords": [
-      "giants record",
-      "giants record news",
-      "giants record today"
+      "gretchen whitmer",
+      "gretchen whitmer news",
+      "gretchen whitmer today"
     ],
     "tags": [
-      "giants record",
+      "gretchen whitmer",
       "us trends",
-      "tech-gaming",
-      "espn"
+      "entertainment",
+      "ms now"
     ],
-    "title": "giants record: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions. \"giants record\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "gretchen whitmer: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Gretchen Whitmer can’t stop being herself. \"gretchen whitmer\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"giants record\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"First-place Giants will be without Deonte Banks, Paulson Adebo against Lions\" and \"Giants rule out CBs Deonte Banks, Paulson Adebo\".",
+      "\"gretchen whitmer\" surged across United States search engines today, reaching 500+ searches as readers followed updates from MS NOW and national outlets.",
+      "Top reported coverage includes: \"Gretchen Whitmer can’t stop being herself\" and \"30 key moments from Gretchen Whitmer&apos;s time leading Michigan\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-27T04:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
-    "sponsored": false
-  },
-  {
-    "slug": "netflix-mature-thriller-weekly-views-us-trend",
-    "category": "sports",
-    "focusKeyword": "netflix mature thriller weekly views",
-    "secondaryKeywords": [
-      "netflix mature thriller weekly views",
-      "netflix mature thriller weekly views news",
-      "netflix mature thriller weekly views today"
-    ],
-    "tags": [
-      "netflix mature thriller weekly views",
-      "us trends",
-      "sports",
-      "movieweb"
-    ],
-    "title": "netflix mature thriller weekly views: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Netflix&apos;s (Very) R-Rated Smash Hit Thriller Scores 812 Million Minutes Viewed in 1 Week. \"netflix mature thriller weekly views\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"netflix mature thriller weekly views\" surged across United States search engines today, reaching 200+ searches as readers followed updates from MovieWeb and national outlets.",
-      "Top reported coverage includes: \"Netflix&apos;s (Very) R-Rated Smash Hit Thriller Scores 812 Million Minutes Viewed in 1 Week\" and \"Netflix&apos;s (Very) R-Rated Thriller Shoots to No. 1 on Streaming With 1.7 Billion Minutes\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: MovieWeb.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-27T04:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://movieweb.com/the-hunting-wives-netflix-nielsen-ratings-december-2026/",
-    "sponsored": false
-  },
-  {
-    "slug": "brook-lopez-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "brook lopez",
-    "secondaryKeywords": [
-      "brook lopez",
-      "brook lopez news",
-      "brook lopez today"
-    ],
-    "tags": [
-      "brook lopez",
-      "us trends",
-      "finance-economy",
-      "yahoo sports"
-    ],
-    "title": "brook lopez: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Three Clippers Players Who Could Be Playing Their Last Season in LA. \"brook lopez\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"brook lopez\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Three Clippers Players Who Could Be Playing Their Last Season in LA\" and \"3 players who should be spending their last Christmas with the Clippers\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: finance-economy."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-27T04:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nba/articles/three-clippers-players-could-playing-000545898.html",
-    "sponsored": false
-  },
-  {
-    "slug": "rupert-grint-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "rupert grint",
-    "secondaryKeywords": [
-      "rupert grint",
-      "rupert grint news",
-      "rupert grint today"
-    ],
-    "tags": [
-      "rupert grint",
-      "us trends",
-      "entertainment",
-      "digital boom"
-    ],
-    "title": "rupert grint: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Rupert Grint on Broadway: Dates, Tickets, Cheapest Nights. \"rupert grint\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"rupert grint\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Digital Boom and national outlets.",
-      "Top reported coverage includes: \"Rupert Grint on Broadway: Dates, Tickets, Cheapest Nights\" and \"See the New Harry Potter Cast Side-by-Side with the Original Movie Stars at Their First Premieres\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Digital Boom.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-27T04:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://adigitalboom.com/culture/rupert-grint/",
-    "sponsored": false
-  },
-  {
-    "slug": "cam-spencer-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "cam spencer",
-    "secondaryKeywords": [
-      "cam spencer",
-      "cam spencer news",
-      "cam spencer today"
-    ],
-    "tags": [
-      "cam spencer",
-      "us trends",
-      "retail-deals",
-      "yahoo sports"
-    ],
-    "title": "cam spencer: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Miami Heat Should Seriously Consider Trading for Cam Spencer. \"cam spencer\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"cam spencer\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Miami Heat Should Seriously Consider Trading for Cam Spencer\" and \"One of these 2 potential Heat targets could be the missing piece this season\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: retail-deals."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-27T04:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nba/articles/miami-heat-seriously-consider-trading-184435435.html",
-    "sponsored": false
-  },
-  {
-    "slug": "cooper-flagg-stats-us-trend",
-    "category": "sports",
-    "focusKeyword": "cooper flagg stats",
-    "secondaryKeywords": [
-      "cooper flagg stats",
-      "cooper flagg stats news",
-      "cooper flagg stats today"
-    ],
-    "tags": [
-      "cooper flagg stats",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "cooper flagg stats: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Cooper Flagg becomes youngest NBA player with a 40+ point, 15-assist game. \"cooper flagg stats\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"cooper flagg stats\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Cooper Flagg becomes youngest NBA player with a 40+ point, 15-assist game\" and \"‘Another Record Broken,’ ‘Kid Is So Fun to Watch’ – Hoops Fans Stunned as Mavericks Star Cooper Flagg Rewrites NBA History Once Again\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-27T03:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/video/clip/_/id/50888796/cooper-flagg-becomes-youngest-nba-player-40-point-15-assist-game",
-    "sponsored": false
-  },
-  {
-    "slug": "ozempic-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "ozempic",
-    "secondaryKeywords": [
-      "ozempic",
-      "ozempic news",
-      "ozempic today"
-    ],
-    "tags": [
-      "ozempic",
-      "us trends",
-      "entertainment",
-      "newsnation"
-    ],
-    "title": "ozempic: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "GLP-1 price changes are coming — here’s what to know before Jan. 1. \"ozempic\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"ozempic\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NewsNation and national outlets.",
-      "Top reported coverage includes: \"GLP-1 price changes are coming — here’s what to know before Jan. 1\" and \"Ozempic, Wegovy Among Medicare Drugs Getting Cheaper January 1: Full List\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: NewsNation.",
+      "Primary coverage: MS NOW.",
       "Category: entertainment."
     ],
     "heatScore": 86,
@@ -331,46 +72,305 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T03:50:00.000Z",
+    "publishedAt": "2026-12-27T14:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.newsnationnow.com/health/jan-1-glp-1-price-changes/",
+    "sourceUrl": "https://www.ms.now/news/gretchen-whitmer-2028-authenticity-profile",
     "sponsored": false
   },
   {
-    "slug": "cameron-boozer-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "cameron boozer",
+    "slug": "prince-george-tall-christmas-day-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "prince george tall christmas day",
     "secondaryKeywords": [
-      "cameron boozer",
-      "cameron boozer news",
-      "cameron boozer today"
+      "prince george tall christmas day",
+      "prince george tall christmas day news",
+      "prince george tall christmas day today"
     ],
     "tags": [
-      "cameron boozer",
+      "prince george tall christmas day",
       "us trends",
-      "tech-gaming",
-      "espn"
+      "entertainment",
+      "people.com"
     ],
-    "title": "cameron boozer: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Grizzlies rookie Boozer on verge of return from ankle injury. \"cameron boozer\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "prince george tall christmas day: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Prince George, 13, Has Grown So Tall That Dad Prince William Had to Point Him Out on Christmas Day. \"prince george tall christmas day\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"cameron boozer\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Grizzlies rookie Boozer on verge of return from ankle injury\" and \"Injury Notes: Boozer, Wemby, Vassell, Nets, Bitadze, Isaac\".",
+      "\"prince george tall christmas day\" surged across United States search engines today, reaching 200+ searches as readers followed updates from People.com and national outlets.",
+      "Top reported coverage includes: \"Prince George, 13, Has Grown So Tall That Dad Prince William Had to Point Him Out on Christmas Day\" and \"Prince George Is Nearly Dad Prince William&apos;s Height During Family&apos;s Royally Sweet Christmas Walk\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: tech-gaming."
+      "Primary coverage: People.com.",
+      "Category: entertainment."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T03:50:00.000Z",
+    "publishedAt": "2026-12-27T14:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury",
+    "sourceUrl": "https://people.com/prince-george-almost-tall-prince-william-christmas-day-photos-12389664",
+    "sponsored": false
+  },
+  {
+    "slug": "bimbo-ademoye-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "bimbo ademoye",
+    "secondaryKeywords": [
+      "bimbo ademoye",
+      "bimbo ademoye news",
+      "bimbo ademoye today"
+    ],
+    "tags": [
+      "bimbo ademoye",
+      "us trends",
+      "entertainment",
+      "punch newspapers"
+    ],
+    "title": "bimbo ademoye: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "ICYMI: Bimbo Ademoye’s new film hits 6.8m YouTube views in a day. \"bimbo ademoye\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"bimbo ademoye\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Punch Newspapers and national outlets.",
+      "Top reported coverage includes: \"ICYMI: Bimbo Ademoye’s new film hits 6.8m YouTube views in a day\" and \"Bimbo Ademoye Releases &apos;A Child Called Stay&apos; On YouTube, Unveils Official Poster\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Punch Newspapers.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T14:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://punchng.com/bimbo-ademoyes-new-film-hits-6-8m-youtube-views-in-a-day/",
+    "sponsored": false
+  },
+  {
+    "slug": "high-wind-gusts-snow-storm-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "high wind gusts snow storm",
+    "secondaryKeywords": [
+      "high wind gusts snow storm",
+      "high wind gusts snow storm news",
+      "high wind gusts snow storm today"
+    ],
+    "tags": [
+      "high wind gusts snow storm",
+      "us trends",
+      "tech-gaming",
+      "cnn"
+    ],
+    "title": "high wind gusts snow storm: Why It Is Trending in the US Today (10000+ Searches)",
+    "excerpt": "Potent nor’easter threatens heavy rain, snow and wind across Northeast. \"high wind gusts snow storm\" reached 10000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"high wind gusts snow storm\" surged across United States search engines today, reaching 10000+ searches as readers followed updates from CNN and national outlets.",
+      "Top reported coverage includes: \"Potent nor’easter threatens heavy rain, snow and wind across Northeast\" and \"Wind and flood watches in effect in Philadelphia area before a Monday nor&apos;easter. Here&apos;s the weather forecast.\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 10000+ US searches.",
+      "Primary coverage: CNN.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 90,
+    "searchVolume": "10000+ Searches",
+    "searchNumeric": 10000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T14:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
+    "sponsored": false
+  },
+  {
+    "slug": "serie-b-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "serie b",
+    "secondaryKeywords": [
+      "serie b",
+      "serie b news",
+      "serie b today"
+    ],
+    "tags": [
+      "serie b",
+      "us trends",
+      "entertainment",
+      "la gazzetta dello sport"
+    ],
+    "title": "serie b: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Un palermitano frena il Palermo! Montevago risponde a Vavassori, a Modena il big match di B finisce 1-1. \"serie b\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"serie b\" surged across United States search engines today, reaching 200+ searches as readers followed updates from La Gazzetta dello Sport and national outlets.",
+      "Top reported coverage includes: \"Un palermitano frena il Palermo! Montevago risponde a Vavassori, a Modena il big match di B finisce 1-1\" and \"Modena-Palermo: la photogallery\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: La Gazzetta dello Sport.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T14:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.gazzetta.it/calcio/squadre/modena/notizie/27-12-2026/modena-palermo-gol-vavassori-montevago.shtml",
+    "sponsored": false
+  },
+  {
+    "slug": "jo-o-pedro-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "joão pedro",
+    "secondaryKeywords": [
+      "joão pedro",
+      "joão pedro news",
+      "joão pedro today"
+    ],
+    "tags": [
+      "joão pedro",
+      "us trends",
+      "entertainment",
+      "懂球帝"
+    ],
+    "title": "joão pedro: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "João Pedro marca primeiro gol após retorno de lesão e chega ao sexto na Premier League na temporada. \"joão pedro\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"joão pedro\" surged across United States search engines today, reaching 200+ searches as readers followed updates from 懂球帝 and national outlets.",
+      "Top reported coverage includes: \"João Pedro marca primeiro gol após retorno de lesão e chega ao sexto na Premier League na temporada\" and \"Chelsea recupera João Pedro e Lacroix para enfrentar o Coventry\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: 懂球帝.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T14:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://m.dongqiudi.com/pt/article/100107625",
+    "sponsored": false
+  },
+  {
+    "slug": "jack-nicklaus-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "jack nicklaus",
+    "secondaryKeywords": [
+      "jack nicklaus",
+      "jack nicklaus news",
+      "jack nicklaus today"
+    ],
+    "tags": [
+      "jack nicklaus",
+      "us trends",
+      "tech-gaming",
+      "yahoo sports"
+    ],
+    "title": "jack nicklaus: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Fred Ridley Joins Nicklaus And Palmer With Historic Old Tom Morris Award. \"jack nicklaus\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"jack nicklaus\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Fred Ridley Joins Nicklaus And Palmer With Historic Old Tom Morris Award\" and \"Jack Nicklaus, 86, announces birth of 11th great-grandchild: \"Look who showed up under the tree\"\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T14:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/golf/articles/fred-ridley-joins-nicklaus-palmer-170408505.html",
+    "sponsored": false
+  },
+  {
+    "slug": "jeff-bezos-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "jeff bezos",
+    "secondaryKeywords": [
+      "jeff bezos",
+      "jeff bezos news",
+      "jeff bezos today"
+    ],
+    "tags": [
+      "jeff bezos",
+      "us trends",
+      "entertainment",
+      "ars technica"
+    ],
+    "title": "jeff bezos: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Slate starts truck production, says deliveries will start in 2026. \"jeff bezos\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"jeff bezos\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Ars Technica and national outlets.",
+      "Top reported coverage includes: \"Slate starts truck production, says deliveries will start in 2026\" and \"Slate Auto starts production of its low-cost analog EV pickup truck\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Ars Technica.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T14:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+    "sponsored": false
+  },
+  {
+    "slug": "joni-ernst-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "joni ernst",
+    "secondaryKeywords": [
+      "joni ernst",
+      "joni ernst news",
+      "joni ernst today"
+    ],
+    "tags": [
+      "joni ernst",
+      "us trends",
+      "entertainment",
+      "the new york times"
+    ],
+    "title": "joni ernst: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Opinion | These Two Haunted Republicans Are a Warning to Their Colleagues. \"joni ernst\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"joni ernst\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"Opinion | These Two Haunted Republicans Are a Warning to Their Colleagues\" and \"Ernst: ‘I bit my tongue’ when it came to Trump many times while in office\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-27T14:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
     "sponsored": false
   }
 ];
