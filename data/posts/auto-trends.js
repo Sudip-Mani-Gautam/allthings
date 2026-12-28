@@ -1,107 +1,107 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-27T20:20:45.166Z
+ * Last synced: 2026-12-28T04:43:08.632Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "spencer-rattler-us-trend",
+    "slug": "is-amon-ra-playing-this-week-us-trend",
     "category": "sports",
-    "focusKeyword": "spencer rattler",
+    "focusKeyword": "is amon ra playing this week",
     "secondaryKeywords": [
-      "spencer rattler",
-      "spencer rattler news",
-      "spencer rattler today"
+      "is amon ra playing this week",
+      "is amon ra playing this week news",
+      "is amon ra playing this week today"
     ],
     "tags": [
-      "spencer rattler",
+      "is amon ra playing this week",
       "us trends",
       "sports",
-      "the new york times"
+      "detroit lions"
     ],
-    "title": "spencer rattler: Why It Is Trending in the US Today (20000+ Searches)",
-    "excerpt": "NFL Week 16 live scores and updates: Latest highlights, analysis from today’s games with Jets dominating Patriots. \"spencer rattler\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "is amon ra playing this week: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "NOTEBOOK: St. Brown questionable for Lions-Giants. \"is amon ra playing this week\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"spencer rattler\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"NFL Week 16 live scores and updates: Latest highlights, analysis from today’s games with Jets dominating Patriots\" and \"NFL week 16 live: Browns v Ravens, Panthers v Steelers, Patriots v Jets and more – live\".",
+      "\"is amon ra playing this week\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Detroit Lions and national outlets.",
+      "Top reported coverage includes: \"NOTEBOOK: St. Brown questionable for Lions-Giants\" and \"Amon-Ra St. Brown injury update adds another layer to Lions-Giants game\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 20000+ US searches.",
-      "Primary coverage: The New York Times.",
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Detroit Lions.",
       "Category: sports."
     ],
-    "heatScore": 91,
-    "searchVolume": "20000+ Searches",
-    "searchNumeric": 20000,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T20:00:00.000Z",
+    "publishedAt": "2026-12-28T04:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/athletic/live-blogs/nfl-week-16-scores-live-updates-standings-playoff-picture/mrHNB3fmsHzB/",
+    "sourceUrl": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
     "sponsored": false
   },
   {
-    "slug": "josiah-trotter-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "josiah trotter",
+    "slug": "brook-lopez-us-trend",
+    "category": "sports",
+    "focusKeyword": "brook lopez",
     "secondaryKeywords": [
-      "josiah trotter",
-      "josiah trotter news",
-      "josiah trotter today"
+      "brook lopez",
+      "brook lopez news",
+      "brook lopez today"
     ],
     "tags": [
-      "josiah trotter",
+      "brook lopez",
       "us trends",
-      "entertainment",
+      "sports",
       "cbs sports"
     ],
-    "title": "josiah trotter: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Buccaneers&apos; Josiah Trotter: Won&apos;t return Sunday. \"josiah trotter\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "brook lopez: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Clippers&apos; Brook Lopez: Starting Sunday. \"brook lopez\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"josiah trotter\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS Sports and national outlets.",
-      "Top reported coverage includes: \"Buccaneers&apos; Josiah Trotter: Won&apos;t return Sunday\" and \"Buccaneers breakout rookie Josiah Trotter carted off after non-contact injury\".",
+      "\"brook lopez\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS Sports and national outlets.",
+      "Top reported coverage includes: \"Clippers&apos; Brook Lopez: Starting Sunday\" and \"Brook Lopez News: Starting Sunday\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
       "Primary coverage: CBS Sports.",
-      "Category: entertainment."
+      "Category: sports."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T20:00:00.000Z",
+    "publishedAt": "2026-12-28T04:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cbssports.com/fantasy/football/news/buccaneers-josiah-trotter-wont-return-sunday/",
+    "sourceUrl": "https://www.cbssports.com/fantasy/basketball/news/clippers-brook-lopez-starting-sunday/",
     "sponsored": false
   },
   {
-    "slug": "elijah-sarratt-us-trend",
+    "slug": "jim-hiller-us-trend",
     "category": "sports",
-    "focusKeyword": "elijah sarratt",
+    "focusKeyword": "jim hiller",
     "secondaryKeywords": [
-      "elijah sarratt",
-      "elijah sarratt news",
-      "elijah sarratt today"
+      "jim hiller",
+      "jim hiller news",
+      "jim hiller today"
     ],
     "tags": [
-      "elijah sarratt",
+      "jim hiller",
       "us trends",
       "sports",
-      "rotoballer"
+      "nhl.com"
     ],
-    "title": "elijah sarratt: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Elijah Sarratt or Hunter Long: Who Should I Start in Week 16? Fantasy Football. \"elijah sarratt\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jim hiller: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Gerard Gallant named interim head coach; Jim Hiller relieved of duties | Toronto Maple Leafs. \"jim hiller\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"elijah sarratt\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from RotoBaller and national outlets.",
-      "Top reported coverage includes: \"Elijah Sarratt or Hunter Long: Who Should I Start in Week 16? Fantasy Football\" and \"Deven Thompkins or Elijah Sarratt: Who Should I Start in Week 16? Fantasy Football\".",
+      "\"jim hiller\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from NHL.com and national outlets.",
+      "Top reported coverage includes: \"Gerard Gallant named interim head coach; Jim Hiller relieved of duties | Toronto Maple Leafs\" and \"Maple Leafs fire Jim Hiller, hire Gerard Gallant as interim head coach\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: RotoBaller.",
+      "Primary coverage: NHL.com.",
       "Category: sports."
     ],
     "heatScore": 88,
@@ -109,36 +109,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T19:50:00.000Z",
+    "publishedAt": "2026-12-28T04:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-elijah-sarratt-hunter-long",
+    "sourceUrl": "https://www.nhl.com/mapleleafs/news/maple-leafs-announce-changes-to-coaching-staff",
     "sponsored": false
   },
   {
-    "slug": "adonai-mitchell-us-trend",
-    "category": "sports",
-    "focusKeyword": "adonai mitchell",
+    "slug": "keaton-wagler-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "keaton wagler",
     "secondaryKeywords": [
-      "adonai mitchell",
-      "adonai mitchell news",
-      "adonai mitchell today"
+      "keaton wagler",
+      "keaton wagler news",
+      "keaton wagler today"
     ],
     "tags": [
-      "adonai mitchell",
+      "keaton wagler",
+      "us trends",
+      "entertainment",
+      "yahoo sports"
+    ],
+    "title": "keaton wagler: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Aaron Gordon Sends Hopeful Message to Keaton Wagler After Recent Struggles. \"keaton wagler\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"keaton wagler\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Aaron Gordon Sends Hopeful Message to Keaton Wagler After Recent Struggles\" and \"Clippers Get Bad News From Franchise Cornerstone Rookie\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-28T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/nba/articles/aaron-gordon-sends-hopeful-message-232907648.html",
+    "sponsored": false
+  },
+  {
+    "slug": "sunrise-on-the-reaping-digital-release-date-us-trend",
+    "category": "sports",
+    "focusKeyword": "sunrise on the reaping digital release date",
+    "secondaryKeywords": [
+      "sunrise on the reaping digital release date",
+      "sunrise on the reaping digital release date news",
+      "sunrise on the reaping digital release date today"
+    ],
+    "tags": [
+      "sunrise on the reaping digital release date",
       "us trends",
       "sports",
-      "abc10"
+      "screenrant"
     ],
-    "title": "adonai mitchell: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Are New York Jets Closer To Success Than Fans Realize?. \"adonai mitchell\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "sunrise on the reaping digital release date: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Hunger Games: Sunrise On The Reaping Confirms Digital Release Date. \"sunrise on the reaping digital release date\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"adonai mitchell\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ABC10 and national outlets.",
-      "Top reported coverage includes: \"Are New York Jets Closer To Success Than Fans Realize?\" and \"New York Jets May Be Closer to Success Than Their Record Suggests\".",
+      "\"sunrise on the reaping digital release date\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ScreenRant and national outlets.",
+      "Top reported coverage includes: \"Hunger Games: Sunrise On The Reaping Confirms Digital Release Date\" and \"Jennifer Lawrence’s $573M Prequel Drops at Box Office After Losing 500+ Theaters\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: ABC10.",
+      "Primary coverage: ScreenRant.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -146,110 +183,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T19:50:00.000Z",
+    "publishedAt": "2026-12-28T04:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.abc10.com/video/sports/locked-on/lo-new-york/ny-jets-show/are-new-york-jets-closer-to-success-than-fans-realize/535-585b58ab-346b-4e72-b9ea-e3526357880f",
+    "sourceUrl": "https://screenrant.com/the-hunger-games-sunrise-on-the-reaping-movie-digital-release-date-confirmed/",
     "sponsored": false
   },
   {
-    "slug": "marcus-freeman-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "marcus freeman",
-    "secondaryKeywords": [
-      "marcus freeman",
-      "marcus freeman news",
-      "marcus freeman today"
-    ],
-    "tags": [
-      "marcus freeman",
-      "us trends",
-      "tech-gaming",
-      "yahoo sports"
-    ],
-    "title": "marcus freeman: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Notre Dame WR Jordan Faison Sends Message to Departing Teammates Ahead of CFP. \"marcus freeman\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"marcus freeman\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Notre Dame WR Jordan Faison Sends Message to Departing Teammates Ahead of CFP\" and \"Marcus Freeman&apos;s portal policy could help Notre Dame avoid an unnecessary CFP distraction\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-27T19:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/college-football/articles/notre-dame-wr-jordan-faison-150500259.html",
-    "sponsored": false
-  },
-  {
-    "slug": "tamyra-mensah-stock-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "tamyra mensah stock",
-    "secondaryKeywords": [
-      "tamyra mensah stock",
-      "tamyra mensah stock news",
-      "tamyra mensah stock today"
-    ],
-    "tags": [
-      "tamyra mensah stock",
-      "us trends",
-      "tech-gaming",
-      "fox news"
-    ],
-    "title": "tamyra mensah stock: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: &apos;Smut rewarding industry&apos;. \"tamyra mensah stock\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"tamyra mensah stock\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Fox News and national outlets.",
-      "Top reported coverage includes: \"Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: &apos;Smut rewarding industry&apos;\" and \"Wrestlers React To Tamyra Mensah Stock Claiming The Wrestling Industry ‘Prioritizes Megalomaniacal Thots’\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Fox News.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-27T19:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.foxnews.com/outkick-sports/ex-olympian-former-wwe-prospect-fires-critical-essay-pro-wrestling-smut-rewarding-industry",
-    "sponsored": false
-  },
-  {
-    "slug": "david-krumholtz-us-trend",
+    "slug": "tom-felton-us-trend",
     "category": "entertainment",
-    "focusKeyword": "david krumholtz",
+    "focusKeyword": "tom felton",
     "secondaryKeywords": [
-      "david krumholtz",
-      "david krumholtz news",
-      "david krumholtz today"
+      "tom felton",
+      "tom felton news",
+      "tom felton today"
     ],
     "tags": [
-      "david krumholtz",
+      "tom felton",
       "us trends",
       "entertainment",
-      "page six"
+      "yahoo"
     ],
-    "title": "david krumholtz: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "‘Mr. Irrelevant’ star David Krumholtz reveals the real reason he wanted a break from acting. \"david krumholtz\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "tom felton: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Tom Felton Advises New Draco Malfoy to Capture Set Memories and Enjoy the Role. \"tom felton\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"david krumholtz\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Page Six and national outlets.",
-      "Top reported coverage includes: \"‘Mr. Irrelevant’ star David Krumholtz reveals the real reason he wanted a break from acting\" and \"‘The Santa Clause’ Star David Krumholtz Says He Wants ‘Something New’ for His Life After Taking a Big Step Away from Acting\".",
+      "\"tom felton\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo and national outlets.",
+      "Top reported coverage includes: \"Tom Felton Advises New Draco Malfoy to Capture Set Memories and Enjoy the Role\" and \"Lox Pratt takes on Draco Malfoy in Harry Potter series\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Page Six.",
+      "Primary coverage: Yahoo.",
       "Category: entertainment."
     ],
     "heatScore": 85,
@@ -257,36 +220,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T19:40:00.000Z",
+    "publishedAt": "2026-12-28T04:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://pagesix.com/2026/12/27/celebrity-news/david-krumholtz-reveals-the-real-reason-he-wanted-a-break-from-acting/",
+    "sourceUrl": "https://www.yahoo.com/entertainment/tv/articles/tom-felton-advises-draco-malfoy-154600577.html",
     "sponsored": false
   },
   {
-    "slug": "kyle-pitts-us-trend",
+    "slug": "warriors-game-today-us-trend",
     "category": "sports",
-    "focusKeyword": "kyle pitts",
+    "focusKeyword": "warriors game today",
     "secondaryKeywords": [
-      "kyle pitts",
-      "kyle pitts news",
-      "kyle pitts today"
+      "warriors game today",
+      "warriors game today news",
+      "warriors game today today"
     ],
     "tags": [
-      "kyle pitts",
+      "warriors game today",
       "us trends",
       "sports",
-      "rotoballer"
+      "nba.com"
     ],
-    "title": "kyle pitts: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Kyle Pitts Sr. or Ted Hurst III: Who Should I Start in Week 16? Fantasy Football. \"kyle pitts\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "warriors game today: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "NBA Christmas Day 2026: Recaps, scores and highlights. \"warriors game today\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"kyle pitts\" surged across United States search engines today, reaching 200+ searches as readers followed updates from RotoBaller and national outlets.",
-      "Top reported coverage includes: \"Kyle Pitts Sr. or Ted Hurst III: Who Should I Start in Week 16? Fantasy Football\" and \"Kyle Pitts Sr. Avoids injury designation\".",
+      "\"warriors game today\" surged across United States search engines today, reaching 200+ searches as readers followed updates from NBA.com and national outlets.",
+      "Top reported coverage includes: \"NBA Christmas Day 2026: Recaps, scores and highlights\" and \"Nuggets 116-108 Warriors (Dec 25, 2026) Game Recap\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: RotoBaller.",
+      "Primary coverage: NBA.com.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -294,83 +257,120 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T19:40:00.000Z",
+    "publishedAt": "2026-12-28T04:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-kyle-pittssr-ted-hurstiii",
+    "sourceUrl": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights",
     "sponsored": false
   },
   {
-    "slug": "thunder-vs-rockets-us-trend",
+    "slug": "steph-curry-injury-us-trend",
     "category": "sports",
-    "focusKeyword": "thunder vs rockets",
+    "focusKeyword": "steph curry injury",
     "secondaryKeywords": [
-      "thunder vs rockets",
-      "thunder vs rockets news",
-      "thunder vs rockets today"
+      "steph curry injury",
+      "steph curry injury news",
+      "steph curry injury today"
     ],
     "tags": [
-      "thunder vs rockets",
+      "steph curry injury",
       "us trends",
       "sports",
-      "hoops rumors"
+      "bleacher report"
     ],
-    "title": "thunder vs rockets: Why It Is Trending in the US Today (20000+ Searches)",
-    "excerpt": "Injury Notes: Thunder, Wemby, Hornets, Wizards. \"thunder vs rockets\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "steph curry injury: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Stephen Curry Injured, Latest News on Warriors Star&apos;s Return Timeline and Status for Suns Game. \"steph curry injury\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"thunder vs rockets\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from Hoops Rumors and national outlets.",
-      "Top reported coverage includes: \"Injury Notes: Thunder, Wemby, Hornets, Wizards\" and \"Thunder vs. Rockets: Live updates, highlights for Sunday&apos;s game\".",
+      "\"steph curry injury\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Bleacher Report and national outlets.",
+      "Top reported coverage includes: \"Stephen Curry Injured, Latest News on Warriors Star&apos;s Return Timeline and Status for Suns Game\" and \"Warriors Notes: Curry, Green, Kerr, Davis\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 20000+ US searches.",
-      "Primary coverage: Hoops Rumors.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Bleacher Report.",
       "Category: sports."
     ],
-    "heatScore": 91,
-    "searchVolume": "20000+ Searches",
-    "searchNumeric": 20000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T19:30:00.000Z",
+    "publishedAt": "2026-12-28T03:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.hoopsrumors.com/2026/12/injury-notes-thunder-wemby-hornets-wizards.html",
+    "sourceUrl": "https://bleacherreport.com/articles/25548764-stephen-curry-injured-latest-news-warriors-stars-return-timeline-and-status-suns-game",
     "sponsored": false
   },
   {
-    "slug": "will-howard-us-trend",
-    "category": "sports",
-    "focusKeyword": "will howard",
+    "slug": "handels-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "handels",
     "secondaryKeywords": [
-      "will howard",
-      "will howard news",
-      "will howard today"
+      "handels",
+      "handels news",
+      "handels today"
     ],
     "tags": [
-      "will howard",
+      "handels",
       "us trends",
-      "sports",
-      "steelers.com"
+      "tech-gaming",
+      "n-tv.de"
     ],
-    "title": "will howard: Why It Is Trending in the US Today (20000+ Searches)",
-    "excerpt": "Asked and Answered: Dec. 27. \"will howard\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "handels: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Verkürzter Handel: Wall Street verabschiedet sich mit Gewinnen in die Feiertage. \"handels\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"will howard\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from Steelers.com and national outlets.",
-      "Top reported coverage includes: \"Asked and Answered: Dec. 27\" and \"It took no time for Steelers’ Will Howard to throw first career interception vs. Panthers\".",
+      "\"handels\" surged across United States search engines today, reaching 200+ searches as readers followed updates from n-tv.de and national outlets.",
+      "Top reported coverage includes: \"Verkürzter Handel: Wall Street verabschiedet sich mit Gewinnen in die Feiertage\" and \"Wall Street legt vor Weihnachten zu, Markt uneins über die Aussichten für 2027.\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 20000+ US searches.",
-      "Primary coverage: Steelers.com.",
-      "Category: sports."
+      "Search volume: 200+ US searches.",
+      "Primary coverage: n-tv.de.",
+      "Category: tech-gaming."
     ],
-    "heatScore": 91,
-    "searchVolume": "20000+ Searches",
-    "searchNumeric": 20000,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-27T19:30:00.000Z",
+    "publishedAt": "2026-12-28T03:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.steelers.com/news/asked-and-answered-dec-27-x2662",
+    "sourceUrl": "https://www.n-tv.de/wirtschaft/Wall-Street-verabschiedet-sich-mit-Gewinnen-in-die-Feiertage-id31678179.html",
+    "sponsored": false
+  },
+  {
+    "slug": "robert-eggers-werwulf-movie-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "robert eggers werwulf movie",
+    "secondaryKeywords": [
+      "robert eggers werwulf movie",
+      "robert eggers werwulf movie news",
+      "robert eggers werwulf movie today"
+    ],
+    "tags": [
+      "robert eggers werwulf movie",
+      "us trends",
+      "entertainment",
+      "the new york times"
+    ],
+    "title": "robert eggers werwulf movie: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "‘Werwulf’ Review: Death and Destruction in Medieval England. \"robert eggers werwulf movie\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"robert eggers werwulf movie\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"‘Werwulf’ Review: Death and Destruction in Medieval England\" and \"Robert Eggers on Why Werwulf&apos;s Ending Was Always Going to Be &apos;Incredibly Bleak and Merciless&apos;\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: entertainment."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-28T03:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/2026/12/23/movies/werwulf-review.html",
     "sponsored": false
   }
 ];
