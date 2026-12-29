@@ -1,33 +1,33 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-28T18:31:12.256Z
+ * Last synced: 2026-12-29T02:44:51.761Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "golden-knights-vs-wild-us-trend",
+    "slug": "timberwolves-vs-nuggets-us-trend",
     "category": "sports",
-    "focusKeyword": "golden knights vs wild",
+    "focusKeyword": "timberwolves vs nuggets",
     "secondaryKeywords": [
-      "golden knights vs wild",
-      "golden knights vs wild news",
-      "golden knights vs wild today"
+      "timberwolves vs nuggets",
+      "timberwolves vs nuggets news",
+      "timberwolves vs nuggets today"
     ],
     "tags": [
-      "golden knights vs wild",
+      "timberwolves vs nuggets",
       "us trends",
       "sports",
-      "espn"
+      "canis hoopus"
     ],
-    "title": "golden knights vs wild: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday. \"golden knights vs wild\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "timberwolves vs nuggets: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Game Preview #34: Wolves at Nuggets Discussion Thread. \"timberwolves vs nuggets\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"golden knights vs wild\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday\" and \"Wild vs. Golden Knights live stream: How to watch NHL, TV channel, start time\".",
+      "\"timberwolves vs nuggets\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Canis Hoopus and national outlets.",
+      "Top reported coverage includes: \"Game Preview #34: Wolves at Nuggets Discussion Thread\" and \"Denver Nuggets Injury Report: Every Status vs. Minnesota Timberwolves\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: ESPN.",
+      "Primary coverage: Canis Hoopus.",
       "Category: sports."
     ],
     "heatScore": 87,
@@ -35,36 +35,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-28T18:10:00.000Z",
+    "publishedAt": "2026-12-29T02:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nhl/story/_/id/50891872/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+    "sourceUrl": "https://www.canishoopus.com/timberwolves-game-previews/73438/nba-discussion-thread-denver-nuggets-rudy-gobert-jaden-mcdaniels",
     "sponsored": false
   },
   {
-    "slug": "al-ahly-vs-al-ittihad-us-trend",
-    "category": "sports",
-    "focusKeyword": "al ahly vs al ittihad",
+    "slug": "nfc-east-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "nfc east",
     "secondaryKeywords": [
-      "al ahly vs al ittihad",
-      "al ahly vs al ittihad news",
-      "al ahly vs al ittihad today"
+      "nfc east",
+      "nfc east news",
+      "nfc east today"
     ],
     "tags": [
-      "al ahly vs al ittihad",
+      "nfc east",
+      "us trends",
+      "tech-gaming",
+      "espn"
+    ],
+    "title": "nfc east: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings. \"nfc east\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nfc east\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings\" and \"Commanders to sign Jauan Jennings to practice squad amid NFC East race, per report\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-29T02:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad",
+    "sponsored": false
+  },
+  {
+    "slug": "mvp-race-nfl-us-trend",
+    "category": "sports",
+    "focusKeyword": "mvp race nfl",
+    "secondaryKeywords": [
+      "mvp race nfl",
+      "mvp race nfl news",
+      "mvp race nfl today"
+    ],
+    "tags": [
+      "mvp race nfl",
       "us trends",
       "sports",
-      "sport news africa"
+      "nbc sports"
     ],
-    "title": "al ahly vs al ittihad: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Egyptian Premier League fixtures: midweek schedule and kick-off times (29 December 2026). \"al ahly vs al ittihad\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "mvp race nfl: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Brock Purdy’s subpar day tightens MVP race with Josh Allen. \"mvp race nfl\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"al ahly vs al ittihad\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Sport News Africa and national outlets.",
-      "Top reported coverage includes: \"Egyptian Premier League fixtures: midweek schedule and kick-off times (29 December 2026)\" and \"Mohamed Maarouf to referee Al Ahly against Al Ittihad Alexandria\".",
+      "\"mvp race nfl\" surged across United States search engines today, reaching 200+ searches as readers followed updates from NBC Sports and national outlets.",
+      "Top reported coverage includes: \"Brock Purdy’s subpar day tightens MVP race with Josh Allen\" and \"Why 49ers’ Brock Purdy is no longer Stephen A. Smith’s MVP favorite after loss to Chiefs\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Sport News Africa.",
+      "Primary coverage: NBC Sports.",
       "Category: sports."
     ],
     "heatScore": 85,
@@ -72,110 +109,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-28T18:10:00.000Z",
+    "publishedAt": "2026-12-29T02:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sportnewsafrica.com/en/news/egyptian-premier-league-fixtures-midweek-schedule-and-kick-off-times-29-december-2026/",
+    "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-subpar-day-tightens-mvp-race-with-josh-allen",
     "sponsored": false
   },
   {
-    "slug": "robinhood-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "robinhood",
-    "secondaryKeywords": [
-      "robinhood",
-      "robinhood news",
-      "robinhood today"
-    ],
-    "tags": [
-      "robinhood",
-      "us trends",
-      "retail-deals",
-      "stocktwits"
-    ],
-    "title": "robinhood: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Robinhood Customer Assets Could Hit $1 Trillion By 2030 As HOOD Evolves Beyond Trading, Predicts Northwise Projects. \"robinhood\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"robinhood\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Stocktwits and national outlets.",
-      "Top reported coverage includes: \"Robinhood Customer Assets Could Hit $1 Trillion By 2030 As HOOD Evolves Beyond Trading, Predicts Northwise Projects\" and \"Robinhood Trades Like Bitcoin. Crypto Is 9% Of Sales\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Stocktwits.",
-      "Category: retail-deals."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-28T18:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/robinhood-customer-assets-could-hit-1-trillion-by-2030-as-hood-evolves-beyond-trading-predicts-northwise-projects/cNdMJY4RaBC",
-    "sponsored": false
-  },
-  {
-    "slug": "jauan-jennings-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "jauan jennings",
-    "secondaryKeywords": [
-      "jauan jennings",
-      "jauan jennings news",
-      "jauan jennings today"
-    ],
-    "tags": [
-      "jauan jennings",
-      "us trends",
-      "entertainment",
-      "nbc sports"
-    ],
-    "title": "jauan jennings: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Jauan Jennings agrees to sign with Commanders practice squad. \"jauan jennings\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jauan jennings\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NBC Sports and national outlets.",
-      "Top reported coverage includes: \"Jauan Jennings agrees to sign with Commanders practice squad\" and \"Jauan Jennings has a new home\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: NBC Sports.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-28T17:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jauan-jennings-agrees-to-sign-with-commanders-practice-squad",
-    "sponsored": false
-  },
-  {
-    "slug": "shedeur-sanders-stays-in-bounds-us-trend",
+    "slug": "oregon-ducks-football-us-trend",
     "category": "sports",
-    "focusKeyword": "shedeur sanders stays in bounds",
+    "focusKeyword": "oregon ducks football",
     "secondaryKeywords": [
-      "shedeur sanders stays in bounds",
-      "shedeur sanders stays in bounds news",
-      "shedeur sanders stays in bounds today"
+      "oregon ducks football",
+      "oregon ducks football news",
+      "oregon ducks football today"
     ],
     "tags": [
-      "shedeur sanders stays in bounds",
+      "oregon ducks football",
       "us trends",
       "sports",
-      "fox news"
+      "oregonlive.com"
     ],
-    "title": "shedeur sanders stays in bounds: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns&apos; loss. \"shedeur sanders stays in bounds\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "oregon ducks football: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "What time, TV channel is Oregon vs. Houston in the Alamo Bowl? Game preview, prediction, betting line. \"oregon ducks football\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"shedeur sanders stays in bounds\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Fox News and national outlets.",
-      "Top reported coverage includes: \"Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns&apos; loss\" and \"“Jerry Jeudy Is Absolutely Right,” “Never Had That Type of Issue With Deshaun Watson”: NFL Fans React to Shedeur Sanders Arguing With Browns WR on Sidelines\".",
+      "\"oregon ducks football\" surged across United States search engines today, reaching 500+ searches as readers followed updates from OregonLive.com and national outlets.",
+      "Top reported coverage includes: \"What time, TV channel is Oregon vs. Houston in the Alamo Bowl? Game preview, prediction, betting line\" and \"&apos;It was a little sad.&apos; Conner Weigman&apos;s last practice before being ruled out\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Fox News.",
+      "Primary coverage: OregonLive.com.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -183,36 +146,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-28T17:50:00.000Z",
+    "publishedAt": "2026-12-29T02:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.foxnews.com/outkick-sports/shedeur-sanders-shares-mind-numbing-answer-staying-bounds-crucial-play-browns-loss",
+    "sourceUrl": "https://www.oregonlive.com/ducks/2026/12/what-time-tv-channel-is-oregon-vs-houston-in-the-alamo-bowl-game-preview-prediction-betting-line.html",
     "sponsored": false
   },
   {
-    "slug": "the-irishman-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "the irishman",
+    "slug": "rose-bowl-2027-us-trend",
+    "category": "sports",
+    "focusKeyword": "rose bowl 2027",
     "secondaryKeywords": [
-      "the irishman",
-      "the irishman news",
-      "the irishman today"
+      "rose bowl 2027",
+      "rose bowl 2027 news",
+      "rose bowl 2027 today"
     ],
     "tags": [
-      "the irishman",
+      "rose bowl 2027",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "rose bowl 2027: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Rose Bowl organizers say safety top of mind with heavy rain expected for game. \"rose bowl 2027\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"rose bowl 2027\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Rose Bowl organizers say safety top of mind with heavy rain expected for game\" and \"Rose Bowl makes announcement on Wake Forest-Texas game after weather forecast warns of worst conditions in 71 years\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-29T02:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50905536/rose-bowl-organizers-monitoring-weather-forecasts-confident-preparations-heavy-rainfall-expected",
+    "sponsored": false
+  },
+  {
+    "slug": "primetime-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "primetime",
+    "secondaryKeywords": [
+      "primetime",
+      "primetime news",
+      "primetime today"
+    ],
+    "tags": [
+      "primetime",
       "us trends",
       "entertainment",
-      "movieweb"
+      "hypebeast"
     ],
-    "title": "the irishman: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Robert De Niro&apos;s 3.5-Hour Gangster Comeback Officially Sets New Release. \"the irishman\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "primetime: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "A24’s ‘PRIMETIME’ Is Getting Its HBO Max Streaming Premiere. \"primetime\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"the irishman\" surged across United States search engines today, reaching 500+ searches as readers followed updates from MovieWeb and national outlets.",
-      "Top reported coverage includes: \"Robert De Niro&apos;s 3.5-Hour Gangster Comeback Officially Sets New Release\" and \"Criterion Sets The Irishman 4K Blu-ray Release for 2027\".",
+      "\"primetime\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Hypebeast and national outlets.",
+      "Top reported coverage includes: \"A24’s ‘PRIMETIME’ Is Getting Its HBO Max Streaming Premiere\" and \"Robert Pattinson&apos;s New Anti-Batman Crime Thriller Based on a True Story Sets HBO Max Release Date\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: MovieWeb.",
+      "Primary coverage: Hypebeast.",
       "Category: entertainment."
     ],
     "heatScore": 86,
@@ -220,36 +220,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-28T17:50:00.000Z",
+    "publishedAt": "2026-12-29T02:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://movieweb.com/the-irishman-blu-ray-release/",
+    "sourceUrl": "https://hypebeast.com/2026/12/a24s-primetime-is-getting-its-hbo-max-streaming-premiere",
     "sponsored": false
   },
   {
-    "slug": "mar-timo-vs-braga-us-trend",
+    "slug": "u-of-a-basketball-us-trend",
     "category": "sports",
-    "focusKeyword": "marítimo vs braga",
+    "focusKeyword": "u of a basketball",
     "secondaryKeywords": [
-      "marítimo vs braga",
-      "marítimo vs braga news",
-      "marítimo vs braga today"
+      "u of a basketball",
+      "u of a basketball news",
+      "u of a basketball today"
     ],
     "tags": [
-      "marítimo vs braga",
+      "u of a basketball",
       "us trends",
       "sports",
-      "vavel.com"
+      "cbs sports"
     ],
-    "title": "marítimo vs braga: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Marítimo e Braga: onde assistir e prováveis escalações. \"marítimo vs braga\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "u of a basketball: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "College basketball rankings: Arizona gets back to work in preparation for Big 12 opener. \"u of a basketball\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"marítimo vs braga\" surged across United States search engines today, reaching 500+ searches as readers followed updates from VAVEL.com and national outlets.",
-      "Top reported coverage includes: \"Marítimo e Braga: onde assistir e prováveis escalações\" and \"Marítimo quer corrigir erros e pontuar (vídeo)\".",
+      "\"u of a basketball\" surged across United States search engines today, reaching 200+ searches as readers followed updates from CBS Sports and national outlets.",
+      "Top reported coverage includes: \"College basketball rankings: Arizona gets back to work in preparation for Big 12 opener\" and \"Arizona men’s basketball vs. Incarnate Word: Game time, TV schedule, odds, streaming and more\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: CBS Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-29T02:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-arizona-top-25-and-1-big-12/",
+    "sponsored": false
+  },
+  {
+    "slug": "ben-johnson-lineup-change-impact-us-trend",
+    "category": "sports",
+    "focusKeyword": "ben johnson lineup change impact",
+    "secondaryKeywords": [
+      "ben johnson lineup change impact",
+      "ben johnson lineup change impact news",
+      "ben johnson lineup change impact today"
+    ],
+    "tags": [
+      "ben johnson lineup change impact",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "ben johnson lineup change impact: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Bears center Logan Jones draws praise after first NFL start. \"ben johnson lineup change impact\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ben johnson lineup change impact\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Bears center Logan Jones draws praise after first NFL start\" and \"Rookie center Logan Jones makes 1st start and helps D’Andre Swift and Chicago Bears send Green Bay ‘packing’\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: VAVEL.com.",
+      "Primary coverage: ESPN.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -257,73 +294,36 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-28T17:50:00.000Z",
+    "publishedAt": "2026-12-29T02:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.vavel.com/br/futebol-internacional/2026/12/28/portugal/1285341-maritimo-e-braga-onde-assistir-e-provaveis-escalacoes.html",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
     "sponsored": false
   },
   {
-    "slug": "how-did-the-today-show-hosts-announce-emilie-ikeda-apos-s-baby-b-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "how did the today show hosts announce emilie ikeda&apos;s baby birth",
-    "secondaryKeywords": [
-      "how did the today show hosts announce emilie ikeda&apos;s baby birth",
-      "how did the today show hosts announce emilie ikeda&apos;s baby birth news",
-      "how did the today show hosts announce emilie ikeda&apos;s baby birth today"
-    ],
-    "tags": [
-      "how did the today show hosts announce emilie ikeda&apos;s baby birth",
-      "us trends",
-      "entertainment",
-      "imdb"
-    ],
-    "title": "how did the today show hosts announce emilie ikeda&apos;s baby birth: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "‘Today’s Emilie Ikeda Welcomes First Baby Early After ‘Dramatic’ Delivery. \"how did the today show hosts announce emilie ikeda&apos;s baby birth\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"how did the today show hosts announce emilie ikeda&apos;s baby birth\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from IMDb and national outlets.",
-      "Top reported coverage includes: \"‘Today’s Emilie Ikeda Welcomes First Baby Early After ‘Dramatic’ Delivery\" and \"‘Today’ Hosts Celebrate Star Welcoming Baby No. 1 on Christmas\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: IMDb.",
-      "Category: entertainment."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-28T17:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.imdb.com/news/ni66169876/?ref_=nwc_art_perm",
-    "sponsored": false
-  },
-  {
-    "slug": "lakers-7-2-center-acquisition-us-trend",
+    "slug": "the-rookie-north-us-trend",
     "category": "tech-gaming",
-    "focusKeyword": "lakers 7-2 center acquisition",
+    "focusKeyword": "the rookie north",
     "secondaryKeywords": [
-      "lakers 7-2 center acquisition",
-      "lakers 7-2 center acquisition news",
-      "lakers 7-2 center acquisition today"
+      "the rookie north",
+      "the rookie north news",
+      "the rookie north today"
     ],
     "tags": [
-      "lakers 7-2 center acquisition",
+      "the rookie north",
       "us trends",
       "tech-gaming",
-      "yahoo sports"
+      "entertainment weekly"
     ],
-    "title": "lakers 7-2 center acquisition: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Lakers Urged to Cut Ties With $52M Star to Address Pressing Roster Concern. \"lakers 7-2 center acquisition\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "the rookie north: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "‘The Rookie’ showrunner spills new details on Tim and Lucy’s ‘North’ crossover (exclusive). \"the rookie north\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"lakers 7-2 center acquisition\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Lakers Urged to Cut Ties With $52M Star to Address Pressing Roster Concern\" and \"JJ Redick made a rotation shift that instantly paid off for the Lakers\".",
+      "\"the rookie north\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Entertainment Weekly and national outlets.",
+      "Top reported coverage includes: \"‘The Rookie’ showrunner spills new details on Tim and Lucy’s ‘North’ crossover (exclusive)\" and \"&apos;The Rookie&apos;s Newest Spin-Off Is Officially Fixing a Major Problem in the Franchise\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Yahoo Sports.",
+      "Primary coverage: Entertainment Weekly.",
       "Category: tech-gaming."
     ],
     "heatScore": 86,
@@ -331,46 +331,46 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-28T17:30:00.000Z",
+    "publishedAt": "2026-12-29T02:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nba/articles/lakers-urged-cut-ties-52m-164747338.html",
+    "sourceUrl": "https://ew.com/the-rookie-showrunner-details-tim-lucy-north-crossover-exclusive-12418831",
     "sponsored": false
   },
   {
-    "slug": "nora-muchanic-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "nora muchanic",
+    "slug": "payton-pritchard-us-trend",
+    "category": "sports",
+    "focusKeyword": "payton pritchard",
     "secondaryKeywords": [
-      "nora muchanic",
-      "nora muchanic news",
-      "nora muchanic today"
+      "payton pritchard",
+      "payton pritchard news",
+      "payton pritchard today"
     ],
     "tags": [
-      "nora muchanic",
+      "payton pritchard",
       "us trends",
-      "entertainment",
-      "6abc philadelphia"
+      "sports",
+      "roundtable.io"
     ],
-    "title": "nora muchanic: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Longtime Action News New Jersey correspondent Nora Muchanic dies. \"nora muchanic\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "payton pritchard: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Boston Celtics: Payton Pritchard Passes Antoine Walker in Team History. \"payton pritchard\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"nora muchanic\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from 6abc Philadelphia and national outlets.",
-      "Top reported coverage includes: \"Longtime Action News New Jersey correspondent Nora Muchanic dies\" and \"Beloved 6abc Philadelphia Reporter, Nora Muchanic, Has Died\".",
+      "\"payton pritchard\" surged across United States search engines today, reaching 500+ searches as readers followed updates from roundtable.io and national outlets.",
+      "Top reported coverage includes: \"Boston Celtics: Payton Pritchard Passes Antoine Walker in Team History\" and \"The Rams took what feels like one final hit in Christmas loss to the Seahawks - The Athletic\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: 6abc Philadelphia.",
-      "Category: entertainment."
+      "Search volume: 500+ US searches.",
+      "Primary coverage: roundtable.io.",
+      "Category: sports."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-28T17:10:00.000Z",
+    "publishedAt": "2026-12-29T02:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://6abc.com/post/longtime-action-news-new-jersey-correspondent-nora-muchanic-dies/20201962/",
+    "sourceUrl": "https://roundtable.io/sports/nba/celtics/news/boston-celtics-payton-pritchard-passes-antoine-walker-in-team-history",
     "sponsored": false
   }
 ];
