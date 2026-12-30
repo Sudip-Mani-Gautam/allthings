@@ -1,376 +1,376 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-30T11:32:23.206Z
+ * Last synced: 2026-12-30T23:23:15.143Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "power-outages-sacramento-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "power outages sacramento",
+    "slug": "pelicans-vs-pistons-us-trend",
+    "category": "sports",
+    "focusKeyword": "pelicans vs pistons",
     "secondaryKeywords": [
-      "power outages sacramento",
-      "power outages sacramento news",
-      "power outages sacramento today"
+      "pelicans vs pistons",
+      "pelicans vs pistons news",
+      "pelicans vs pistons today"
     ],
     "tags": [
-      "power outages sacramento",
+      "pelicans vs pistons",
       "us trends",
-      "weather-alerts",
-      "kcra"
+      "sports",
+      "the detroit news"
     ],
-    "title": "power outages sacramento: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Over 20,000 SMUD customers without power in North Highlands amid stormy weather. \"power outages sacramento\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "pelicans vs pistons: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Pistons&apos; Jalen Duren to return vs. Pelicans following six-game absence. \"pelicans vs pistons\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"power outages sacramento\" surged across United States search engines today, reaching 200+ searches as readers followed updates from KCRA and national outlets.",
-      "Top reported coverage includes: \"Over 20,000 SMUD customers without power in North Highlands amid stormy weather\" and \"California utility giant issues urgent warning as monster storm barrels in\".",
+      "\"pelicans vs pistons\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from The Detroit News and national outlets.",
+      "Top reported coverage includes: \"Pistons&apos; Jalen Duren to return vs. Pelicans following six-game absence\" and \"Jalen Duren injury update: Pistons C returning vs Pelicans tonight\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: The Detroit News.",
+      "Category: sports."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-30T23:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/30/pistons-jalen-duren-to-return-vs-pelicans-following-six-game-absence/93429378007/",
+    "sponsored": false
+  },
+  {
+    "slug": "sabres-vs-panthers-us-trend",
+    "category": "sports",
+    "focusKeyword": "sabres vs panthers",
+    "secondaryKeywords": [
+      "sabres vs panthers",
+      "sabres vs panthers news",
+      "sabres vs panthers today"
+    ],
+    "tags": [
+      "sabres vs panthers",
+      "us trends",
+      "sports",
+      "nhl.com"
+    ],
+    "title": "sabres vs panthers: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Sabres at Panthers | How to watch, lineup notes, and storylines. \"sabres vs panthers\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"sabres vs panthers\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NHL.com and national outlets.",
+      "Top reported coverage includes: \"Sabres at Panthers | How to watch, lineup notes, and storylines\" and \"How to watch Buffalo Sabres vs. Florida Panthers: Live stream NHL, TV channel\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: NHL.com.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-30T23:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-florida-panthers-lineup-storylines-x0974",
+    "sponsored": false
+  },
+  {
+    "slug": "william-shatner-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "william shatner",
+    "secondaryKeywords": [
+      "william shatner",
+      "william shatner news",
+      "william shatner today"
+    ],
+    "tags": [
+      "william shatner",
+      "us trends",
+      "entertainment",
+      "parade magazine"
+    ],
+    "title": "william shatner: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "William Shatner, 95, Apologizes for Calling Gordon Ramsay English, Then Jokes About Scottish Food. \"william shatner\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"william shatner\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Parade Magazine and national outlets.",
+      "Top reported coverage includes: \"William Shatner, 95, Apologizes for Calling Gordon Ramsay English, Then Jokes About Scottish Food\" and \"William Shatner Apologizes for Calling Gordon Ramsay English, Then Jokes About the Dish Behind the Chef’s 5-0 Loss\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Parade Magazine.",
+      "Category: entertainment."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-30T23:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://parade.com/celebrities/william-shatner-95-apologizes-for-calling-gordon-ramsay-english-then-jokes-about-scottish-food",
+    "sponsored": false
+  },
+  {
+    "slug": "st-john-apos-s-vs-providence-us-trend",
+    "category": "sports",
+    "focusKeyword": "st john&apos;s vs providence",
+    "secondaryKeywords": [
+      "st john&apos;s vs providence",
+      "st john&apos;s vs providence news",
+      "st john&apos;s vs providence today"
+    ],
+    "tags": [
+      "st john&apos;s vs providence",
+      "us trends",
+      "sports",
+      "the providence journal"
+    ],
+    "title": "st john&apos;s vs providence: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Rick Pitino returns as Providence basketball faces a crossroads. \"st john&apos;s vs providence\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"st john&apos;s vs providence\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Providence Journal and national outlets.",
+      "Top reported coverage includes: \"Rick Pitino returns as Providence basketball faces a crossroads\" and \"St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: KCRA.",
-      "Category: weather-alerts."
+      "Primary coverage: The Providence Journal.",
+      "Category: sports."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-30T11:20:00.000Z",
+    "publishedAt": "2026-12-30T23:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.kcra.com/article/sacramento-county-power-outage-smud-storm/74814344",
+    "sourceUrl": "https://www.providencejournal.com/story/sports/college/providence-college/basketball/2026/12/29/rick-pitino-returns-as-providence-basketball-faces-a-crossroads/93398330007/",
     "sponsored": false
   },
   {
-    "slug": "nathan-fillion-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "nathan fillion",
+    "slug": "college-football-playoffs-schedule-us-trend",
+    "category": "sports",
+    "focusKeyword": "college football playoffs schedule",
     "secondaryKeywords": [
-      "nathan fillion",
-      "nathan fillion news",
-      "nathan fillion today"
+      "college football playoffs schedule",
+      "college football playoffs schedule news",
+      "college football playoffs schedule today"
     ],
     "tags": [
-      "nathan fillion",
+      "college football playoffs schedule",
       "us trends",
-      "tech-gaming",
-      "deadline"
+      "sports",
+      "ncaa.com"
     ],
-    "title": "nathan fillion: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "&apos;The Rookie North&apos;s Jay Ellis Talks Playing Black TV Cop In 2027, More. \"nathan fillion\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "college football playoffs schedule: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "2026-27 college football bowl game schedule, scores, TV channels, times. \"college football playoffs schedule\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"nathan fillion\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Deadline and national outlets.",
-      "Top reported coverage includes: \"&apos;The Rookie North&apos;s Jay Ellis Talks Playing Black TV Cop In 2027, More\" and \"‘The Rookie’ showrunner spills new details on Tim and Lucy’s ‘North’ crossover (exclusive)\".",
+      "\"college football playoffs schedule\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NCAA.com and national outlets.",
+      "Top reported coverage includes: \"2026-27 college football bowl game schedule, scores, TV channels, times\" and \"2026-27 College football bowl schedule, odds, betting, picks: Best bets for Florida-Nebraska\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: NCAA.com.",
+      "Category: sports."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-30T23:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-30/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+    "sponsored": false
+  },
+  {
+    "slug": "meet-the-fockers-2026-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "meet the fockers 2026",
+    "secondaryKeywords": [
+      "meet the fockers 2026",
+      "meet the fockers 2026 news",
+      "meet the fockers 2026 today"
+    ],
+    "tags": [
+      "meet the fockers 2026",
+      "us trends",
+      "entertainment",
+      "decider"
+    ],
+    "title": "meet the fockers 2026: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "‘Focker In-Law’ comes to digital, but where can you watch ‘Focker In-Law’ on streaming?. \"meet the fockers 2026\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"meet the fockers 2026\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Decider and national outlets.",
+      "Top reported coverage includes: \"‘Focker In-Law’ comes to digital, but where can you watch ‘Focker In-Law’ on streaming?\" and \"Robert De Niro’s ‘Focker In-Law’ Faces Box Office Flop as It Exits More Than 1,300 Theaters\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Decider.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-30T23:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://decider.com/2026/12/29/watch-focker-in-law-movie-streaming-release-date-peacock-focker-in-law-digital/",
+    "sponsored": false
+  },
+  {
+    "slug": "mizzou-football-us-trend",
+    "category": "sports",
+    "focusKeyword": "mizzou football",
+    "secondaryKeywords": [
+      "mizzou football",
+      "mizzou football news",
+      "mizzou football today"
+    ],
+    "tags": [
+      "mizzou football",
+      "us trends",
+      "sports",
+      "247sports"
+    ],
+    "title": "mizzou football: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Why Eli Drinkwitz believes Mizzou QB Matt Zollers ‘is in a totally different space’ compared to last year. \"mizzou football\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"mizzou football\" surged across United States search engines today, reaching 200+ searches as readers followed updates from 247Sports and national outlets.",
+      "Top reported coverage includes: \"Why Eli Drinkwitz believes Mizzou QB Matt Zollers ‘is in a totally different space’ compared to last year\" and \"Mizzou Football: Baylor Bears Preview\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: 247Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-30T23:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://247sports.com/college/missouri/article/why-eli-drinkwitz-believes-mizzou-qb-matt-zollers-is-in-a-totally-different-space-compared-to-last-year-295000846/",
+    "sponsored": false
+  },
+  {
+    "slug": "purdue-basketball-us-trend",
+    "category": "sports",
+    "focusKeyword": "purdue basketball",
+    "secondaryKeywords": [
+      "purdue basketball",
+      "purdue basketball news",
+      "purdue basketball today"
+    ],
+    "tags": [
+      "purdue basketball",
+      "us trends",
+      "sports",
+      "purdue boilermakers"
+    ],
+    "title": "purdue basketball: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Boilers Resume Big Ten Play Hosting #15 USC. \"purdue basketball\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"purdue basketball\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Purdue Boilermakers and national outlets.",
+      "Top reported coverage includes: \"Boilers Resume Big Ten Play Hosting #15 USC\" and \"Where to watch USC basketball vs Purdue: Start time tonight, Dec. 30\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: Deadline.",
-      "Category: tech-gaming."
+      "Primary coverage: Purdue Boilermakers.",
+      "Category: sports."
     ],
     "heatScore": 88,
     "searchVolume": "2000+ Searches",
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-30T11:20:00.000Z",
+    "publishedAt": "2026-12-30T23:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/",
+    "sourceUrl": "https://purduesports.com/news/2026/12/29/boilers-resume-big-ten-play-hosting-15-usc",
     "sponsored": false
   },
   {
-    "slug": "kick-us-trend",
+    "slug": "donna-mills-us-trend",
     "category": "entertainment",
-    "focusKeyword": "kick",
+    "focusKeyword": "donna mills",
     "secondaryKeywords": [
-      "kick",
-      "kick news",
-      "kick today"
+      "donna mills",
+      "donna mills news",
+      "donna mills today"
     ],
     "tags": [
-      "kick",
+      "donna mills",
       "us trends",
       "entertainment",
-      "yahoo"
+      "people.com"
     ],
-    "title": "kick: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Cassy Joy Garcia shares budget-friendly, high-protein recipes. \"kick\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "donna mills: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Knots Landing Star Donna Mills Opens Up What ‘Keeps Me Going’ at 86: ‘I Have Purpose’ (Exclusive Clip). \"donna mills\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"kick\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"Cassy Joy Garcia shares budget-friendly, high-protein recipes\" and \"Video Easy high-protein meal prep ideas from Cassy Joy Garcia\".",
+      "\"donna mills\" surged across United States search engines today, reaching 500+ searches as readers followed updates from People.com and national outlets.",
+      "Top reported coverage includes: \"Knots Landing Star Donna Mills Opens Up What ‘Keeps Me Going’ at 86: ‘I Have Purpose’ (Exclusive Clip)\" and \"Donna Mills, 86, Loves How Viola Davis and More Stars Supported Her Following Negative Comment About Her Age\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Yahoo.",
+      "Search volume: 500+ US searches.",
+      "Primary coverage: People.com.",
       "Category: entertainment."
     ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-30T11:10:00.000Z",
+    "publishedAt": "2026-12-30T23:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/news/videos/cassy-joy-garcia-shares-budget-131548513.html",
+    "sourceUrl": "https://people.com/donna-mills-opens-up-what-keeps-me-going-exclusive-clip-12403873",
     "sponsored": false
   },
   {
-    "slug": "mongolian-buddhist-leader-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "mongolian buddhist leader",
-    "secondaryKeywords": [
-      "mongolian buddhist leader",
-      "mongolian buddhist leader news",
-      "mongolian buddhist leader today"
-    ],
-    "tags": [
-      "mongolian buddhist leader",
-      "us trends",
-      "tech-gaming",
-      "bbc"
-    ],
-    "title": "mongolian buddhist leader: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Eleven-year-old becomes Mongolia&apos;s top Buddhist leader. \"mongolian buddhist leader\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mongolian buddhist leader\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"Eleven-year-old becomes Mongolia&apos;s top Buddhist leader\" and \"Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: BBC.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T11:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/news/articles/cm0rrz0pxwe2o",
-    "sponsored": false
-  },
-  {
-    "slug": "anthony-hill-jr-us-trend",
-    "category": "sports",
-    "focusKeyword": "anthony hill jr",
-    "secondaryKeywords": [
-      "anthony hill jr",
-      "anthony hill jr news",
-      "anthony hill jr today"
-    ],
-    "tags": [
-      "anthony hill jr",
-      "us trends",
-      "sports",
-      "nbc sports"
-    ],
-    "title": "anthony hill jr: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Titans’ Anthony Hill got a concussion check after following instruction to jump offside. \"anthony hill jr\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"anthony hill jr\" surged across United States search engines today, reaching 100+ searches as readers followed updates from NBC Sports and national outlets.",
-      "Top reported coverage includes: \"Titans’ Anthony Hill got a concussion check after following instruction to jump offside\" and \"How Robert Saleh’s gamesmanship led to concussion check for Titans linebacker - The Athletic\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: NBC Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T11:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-anthony-hill-got-a-concussion-check-after-following-instruction-to-jump-offside",
-    "sponsored": false
-  },
-  {
-    "slug": "dina-ruiz-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "dina ruiz",
-    "secondaryKeywords": [
-      "dina ruiz",
-      "dina ruiz news",
-      "dina ruiz today"
-    ],
-    "tags": [
-      "dina ruiz",
-      "us trends",
-      "tech-gaming",
-      "yahoo"
-    ],
-    "title": "dina ruiz: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Clint Eastwood’s Ex-Wife Dina Ruiz Remembers Marriage as ‘Incredibly Magical’. \"dina ruiz\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"dina ruiz\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"Clint Eastwood’s Ex-Wife Dina Ruiz Remembers Marriage as ‘Incredibly Magical’\" and \"Dina Ruiz Reflects on Her ‘Magical’ Marriage to Clint Eastwood After His Passing\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T10:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-ex-wife-dina-074657212.html",
-    "sponsored": false
-  },
-  {
-    "slug": "snowfall-us-trend",
-    "category": "weather-alerts",
-    "focusKeyword": "snowfall",
-    "secondaryKeywords": [
-      "snowfall",
-      "snowfall news",
-      "snowfall today"
-    ],
-    "tags": [
-      "snowfall",
-      "us trends",
-      "weather-alerts",
-      "bbc"
-    ],
-    "title": "snowfall: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Indian-administered Kashmir sees heaviest snowfall in a decade. \"snowfall\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"snowfall\" surged across United States search engines today, reaching 100+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"Indian-administered Kashmir sees heaviest snowfall in a decade\" and \"Extreme snowfall kills at least nine in Kashmir region\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: BBC.",
-      "Category: weather-alerts."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T09:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/news/videos/cqj9914kk88ko",
-    "sponsored": false
-  },
-  {
-    "slug": "princess-kate-us-trend",
+    "slug": "gucci-us-trend",
     "category": "entertainment",
-    "focusKeyword": "princess kate",
+    "focusKeyword": "gucci",
     "secondaryKeywords": [
-      "princess kate",
-      "princess kate news",
-      "princess kate today"
+      "gucci",
+      "gucci news",
+      "gucci today"
     ],
     "tags": [
-      "princess kate",
+      "gucci",
       "us trends",
       "entertainment",
-      "yahoo"
+      "the guardian"
     ],
-    "title": "princess kate: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "This Is the Ugly Truth About Kate’s Viral Moment: Royal Guru. \"princess kate\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "gucci: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Gucci battles PR disaster after boss says top customers ‘milked like cows’. \"gucci\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"princess kate\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"This Is the Ugly Truth About Kate’s Viral Moment: Royal Guru\" and \"Princess Kate’s Christmas Church Walk Spurs On Sussex Squad Criticisms\".",
+      "\"gucci\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The Guardian and national outlets.",
+      "Top reported coverage includes: \"Gucci battles PR disaster after boss says top customers ‘milked like cows’\" and \"Kering CEO Apologizes For Saying Gucci’s Biggest Spenders Were Milked ‘Like Cows’\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo.",
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: The Guardian.",
       "Category: entertainment."
     ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-30T09:40:00.000Z",
+    "publishedAt": "2026-12-30T23:00:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/royals/articles/ugly-truth-kate-viral-moment-220822091.html",
-    "sponsored": false
-  },
-  {
-    "slug": "mortgage-rates-today-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "mortgage rates today",
-    "secondaryKeywords": [
-      "mortgage rates today",
-      "mortgage rates today news",
-      "mortgage rates today today"
-    ],
-    "tags": [
-      "mortgage rates today",
-      "us trends",
-      "finance-economy",
-      "mortgage news daily"
-    ],
-    "title": "mortgage rates today: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Mortgage Rates Move Modestly Higher. \"mortgage rates today\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mortgage rates today\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Mortgage News Daily and national outlets.",
-      "Top reported coverage includes: \"Mortgage Rates Move Modestly Higher\" and \"Homebuyers are cringing at a 7% interest rate, and their parents can’t relate. Why it’s so hard to afford a home now\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Mortgage News Daily.",
-      "Category: finance-economy."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T09:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12292026",
-    "sponsored": false
-  },
-  {
-    "slug": "-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "石油",
-    "secondaryKeywords": [
-      "石油",
-      "石油 news",
-      "石油 today"
-    ],
-    "tags": [
-      "石油",
-      "us trends",
-      "entertainment",
-      "bbc"
-    ],
-    "title": "石油: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "美国轰炸古巴如何影响中国在拉美战略部署？. \"石油\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"石油\" surged across United States search engines today, reaching 100+ searches as readers followed updates from BBC and national outlets.",
-      "Top reported coverage includes: \"美国轰炸古巴如何影响中国在拉美战略部署？\" and \"航母未动，战争开打\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: BBC.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T09:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/simp",
+    "sourceUrl": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
     "sponsored": false
   }
 ];
