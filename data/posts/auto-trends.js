@@ -1,70 +1,33 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-30T23:23:15.143Z
+ * Last synced: 2026-12-31T00:52:56.320Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "pelicans-vs-pistons-us-trend",
+    "slug": "duke-vs-georgia-tech-us-trend",
     "category": "sports",
-    "focusKeyword": "pelicans vs pistons",
+    "focusKeyword": "duke vs georgia tech",
     "secondaryKeywords": [
-      "pelicans vs pistons",
-      "pelicans vs pistons news",
-      "pelicans vs pistons today"
+      "duke vs georgia tech",
+      "duke vs georgia tech news",
+      "duke vs georgia tech today"
     ],
     "tags": [
-      "pelicans vs pistons",
+      "duke vs georgia tech",
       "us trends",
       "sports",
-      "the detroit news"
+      "the atlanta journal-constitution"
     ],
-    "title": "pelicans vs pistons: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Pistons&apos; Jalen Duren to return vs. Pelicans following six-game absence. \"pelicans vs pistons\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "duke vs georgia tech: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "What we know — and don’t know — about Georgia Tech heading into ACC play. \"duke vs georgia tech\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"pelicans vs pistons\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from The Detroit News and national outlets.",
-      "Top reported coverage includes: \"Pistons&apos; Jalen Duren to return vs. Pelicans following six-game absence\" and \"Jalen Duren injury update: Pistons C returning vs Pelicans tonight\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 5000+ US searches.",
-      "Primary coverage: The Detroit News.",
-      "Category: sports."
-    ],
-    "heatScore": 89,
-    "searchVolume": "5000+ Searches",
-    "searchNumeric": 5000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/30/pistons-jalen-duren-to-return-vs-pelicans-following-six-game-absence/93429378007/",
-    "sponsored": false
-  },
-  {
-    "slug": "sabres-vs-panthers-us-trend",
-    "category": "sports",
-    "focusKeyword": "sabres vs panthers",
-    "secondaryKeywords": [
-      "sabres vs panthers",
-      "sabres vs panthers news",
-      "sabres vs panthers today"
-    ],
-    "tags": [
-      "sabres vs panthers",
-      "us trends",
-      "sports",
-      "nhl.com"
-    ],
-    "title": "sabres vs panthers: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Sabres at Panthers | How to watch, lineup notes, and storylines. \"sabres vs panthers\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"sabres vs panthers\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NHL.com and national outlets.",
-      "Top reported coverage includes: \"Sabres at Panthers | How to watch, lineup notes, and storylines\" and \"How to watch Buffalo Sabres vs. Florida Panthers: Live stream NHL, TV channel\".",
+      "\"duke vs georgia tech\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The Atlanta Journal-Constitution and national outlets.",
+      "Top reported coverage includes: \"What we know — and don’t know — about Georgia Tech heading into ACC play\" and \"Next Up - Georgia Tech On The Road\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: NHL.com.",
+      "Primary coverage: The Atlanta Journal-Constitution.",
       "Category: sports."
     ],
     "heatScore": 87,
@@ -72,221 +35,73 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:10:00.000Z",
+    "publishedAt": "2026-12-31T00:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-florida-panthers-lineup-storylines-x0974",
+    "sourceUrl": "https://www.ajc.com/sports/2026/12/georgia-tech-basketball-acc-play/",
     "sponsored": false
   },
   {
-    "slug": "william-shatner-us-trend",
+    "slug": "ryan-seacrest-face-us-trend",
     "category": "entertainment",
-    "focusKeyword": "william shatner",
+    "focusKeyword": "ryan seacrest face",
     "secondaryKeywords": [
-      "william shatner",
-      "william shatner news",
-      "william shatner today"
+      "ryan seacrest face",
+      "ryan seacrest face news",
+      "ryan seacrest face today"
     ],
     "tags": [
-      "william shatner",
+      "ryan seacrest face",
       "us trends",
       "entertainment",
-      "parade magazine"
+      "the sun"
     ],
-    "title": "william shatner: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "William Shatner, 95, Apologizes for Calling Gordon Ramsay English, Then Jokes About Scottish Food. \"william shatner\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "ryan seacrest face: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Ryan Seacrest sparks concern with gaunter-than-ever face and hollow cheeks in New Year’s Eve promo. \"ryan seacrest face\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"william shatner\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Parade Magazine and national outlets.",
-      "Top reported coverage includes: \"William Shatner, 95, Apologizes for Calling Gordon Ramsay English, Then Jokes About Scottish Food\" and \"William Shatner Apologizes for Calling Gordon Ramsay English, Then Jokes About the Dish Behind the Chef’s 5-0 Loss\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Parade Magazine.",
-      "Category: entertainment."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://parade.com/celebrities/william-shatner-95-apologizes-for-calling-gordon-ramsay-english-then-jokes-about-scottish-food",
-    "sponsored": false
-  },
-  {
-    "slug": "st-john-apos-s-vs-providence-us-trend",
-    "category": "sports",
-    "focusKeyword": "st john&apos;s vs providence",
-    "secondaryKeywords": [
-      "st john&apos;s vs providence",
-      "st john&apos;s vs providence news",
-      "st john&apos;s vs providence today"
-    ],
-    "tags": [
-      "st john&apos;s vs providence",
-      "us trends",
-      "sports",
-      "the providence journal"
-    ],
-    "title": "st john&apos;s vs providence: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Rick Pitino returns as Providence basketball faces a crossroads. \"st john&apos;s vs providence\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"st john&apos;s vs providence\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Providence Journal and national outlets.",
-      "Top reported coverage includes: \"Rick Pitino returns as Providence basketball faces a crossroads\" and \"St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday\".",
+      "\"ryan seacrest face\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The Sun and national outlets.",
+      "Top reported coverage includes: \"Ryan Seacrest sparks concern with gaunter-than-ever face and hollow cheeks in New Year’s Eve promo\" and \"Ryan Seacrest sparks concern with ‘gaunter than ever’ face NYE promo\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: The Providence Journal.",
-      "Category: sports."
+      "Primary coverage: The Sun.",
+      "Category: entertainment."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:10:00.000Z",
+    "publishedAt": "2026-12-31T00:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.providencejournal.com/story/sports/college/providence-college/basketball/2026/12/29/rick-pitino-returns-as-providence-basketball-faces-a-crossroads/93398330007/",
+    "sourceUrl": "https://www.the-sun.com/entertainment/17511734/ryan-seacrest-weight-loss-gaunt-new-years-eve/",
     "sponsored": false
   },
   {
-    "slug": "college-football-playoffs-schedule-us-trend",
+    "slug": "tnt-us-trend",
     "category": "sports",
-    "focusKeyword": "college football playoffs schedule",
+    "focusKeyword": "tnt",
     "secondaryKeywords": [
-      "college football playoffs schedule",
-      "college football playoffs schedule news",
-      "college football playoffs schedule today"
+      "tnt",
+      "tnt news",
+      "tnt today"
     ],
     "tags": [
-      "college football playoffs schedule",
+      "tnt",
       "us trends",
       "sports",
-      "ncaa.com"
+      "the source magazine"
     ],
-    "title": "college football playoffs schedule: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "2026-27 college football bowl game schedule, scores, TV channels, times. \"college football playoffs schedule\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "tnt: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "TNT Viewership Plummets 45% After Losing NBA Rights. \"tnt\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"college football playoffs schedule\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NCAA.com and national outlets.",
-      "Top reported coverage includes: \"2026-27 college football bowl game schedule, scores, TV channels, times\" and \"2026-27 College football bowl schedule, odds, betting, picks: Best bets for Florida-Nebraska\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: NCAA.com.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-30/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
-    "sponsored": false
-  },
-  {
-    "slug": "meet-the-fockers-2026-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "meet the fockers 2026",
-    "secondaryKeywords": [
-      "meet the fockers 2026",
-      "meet the fockers 2026 news",
-      "meet the fockers 2026 today"
-    ],
-    "tags": [
-      "meet the fockers 2026",
-      "us trends",
-      "entertainment",
-      "decider"
-    ],
-    "title": "meet the fockers 2026: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "‘Focker In-Law’ comes to digital, but where can you watch ‘Focker In-Law’ on streaming?. \"meet the fockers 2026\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"meet the fockers 2026\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Decider and national outlets.",
-      "Top reported coverage includes: \"‘Focker In-Law’ comes to digital, but where can you watch ‘Focker In-Law’ on streaming?\" and \"Robert De Niro’s ‘Focker In-Law’ Faces Box Office Flop as It Exits More Than 1,300 Theaters\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 500+ US searches.",
-      "Primary coverage: Decider.",
-      "Category: entertainment."
-    ],
-    "heatScore": 86,
-    "searchVolume": "500+ Searches",
-    "searchNumeric": 500,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://decider.com/2026/12/29/watch-focker-in-law-movie-streaming-release-date-peacock-focker-in-law-digital/",
-    "sponsored": false
-  },
-  {
-    "slug": "mizzou-football-us-trend",
-    "category": "sports",
-    "focusKeyword": "mizzou football",
-    "secondaryKeywords": [
-      "mizzou football",
-      "mizzou football news",
-      "mizzou football today"
-    ],
-    "tags": [
-      "mizzou football",
-      "us trends",
-      "sports",
-      "247sports"
-    ],
-    "title": "mizzou football: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Why Eli Drinkwitz believes Mizzou QB Matt Zollers ‘is in a totally different space’ compared to last year. \"mizzou football\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mizzou football\" surged across United States search engines today, reaching 200+ searches as readers followed updates from 247Sports and national outlets.",
-      "Top reported coverage includes: \"Why Eli Drinkwitz believes Mizzou QB Matt Zollers ‘is in a totally different space’ compared to last year\" and \"Mizzou Football: Baylor Bears Preview\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: 247Sports.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://247sports.com/college/missouri/article/why-eli-drinkwitz-believes-mizzou-qb-matt-zollers-is-in-a-totally-different-space-compared-to-last-year-295000846/",
-    "sponsored": false
-  },
-  {
-    "slug": "purdue-basketball-us-trend",
-    "category": "sports",
-    "focusKeyword": "purdue basketball",
-    "secondaryKeywords": [
-      "purdue basketball",
-      "purdue basketball news",
-      "purdue basketball today"
-    ],
-    "tags": [
-      "purdue basketball",
-      "us trends",
-      "sports",
-      "purdue boilermakers"
-    ],
-    "title": "purdue basketball: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Boilers Resume Big Ten Play Hosting #15 USC. \"purdue basketball\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"purdue basketball\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Purdue Boilermakers and national outlets.",
-      "Top reported coverage includes: \"Boilers Resume Big Ten Play Hosting #15 USC\" and \"Where to watch USC basketball vs Purdue: Start time tonight, Dec. 30\".",
+      "\"tnt\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The Source Magazine and national outlets.",
+      "Top reported coverage includes: \"TNT Viewership Plummets 45% After Losing NBA Rights\" and \"NASCAR Insider Predicts a TV Shake-Up That Has Fans Divided Over TNT and Amazon Prime\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: Purdue Boilermakers.",
+      "Primary coverage: The Source Magazine.",
       "Category: sports."
     ],
     "heatScore": 88,
@@ -294,83 +109,268 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:00:00.000Z",
+    "publishedAt": "2026-12-31T00:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://purduesports.com/news/2026/12/29/boilers-resume-big-ten-play-hosting-15-usc",
+    "sourceUrl": "https://thesource.com/2026/12/30/tnt-viewership-plummets-45-after-losing-nba-rights/",
     "sponsored": false
   },
   {
-    "slug": "donna-mills-us-trend",
+    "slug": "anderson-cooper-us-trend",
     "category": "entertainment",
-    "focusKeyword": "donna mills",
+    "focusKeyword": "anderson cooper",
     "secondaryKeywords": [
-      "donna mills",
-      "donna mills news",
-      "donna mills today"
+      "anderson cooper",
+      "anderson cooper news",
+      "anderson cooper today"
     ],
     "tags": [
-      "donna mills",
+      "anderson cooper",
       "us trends",
       "entertainment",
-      "people.com"
+      "the new york times"
     ],
-    "title": "donna mills: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Knots Landing Star Donna Mills Opens Up What ‘Keeps Me Going’ at 86: ‘I Have Purpose’ (Exclusive Clip). \"donna mills\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "title": "anderson cooper: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "10 Years in, Cohen and Cooper Are Still Live (and Tipsy) in Times Square. \"anderson cooper\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"donna mills\" surged across United States search engines today, reaching 500+ searches as readers followed updates from People.com and national outlets.",
-      "Top reported coverage includes: \"Knots Landing Star Donna Mills Opens Up What ‘Keeps Me Going’ at 86: ‘I Have Purpose’ (Exclusive Clip)\" and \"Donna Mills, 86, Loves How Viola Davis and More Stars Supported Her Following Negative Comment About Her Age\".",
+      "\"anderson cooper\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"10 Years in, Cohen and Cooper Are Still Live (and Tipsy) in Times Square\" and \"Ashe, Ricky Martin, Tim McGraw, Matchbox Twenty to perform on CNN&apos;s \"New Year&apos;s Eve Live with Anderson Cooper and Andy Cohen\"\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: entertainment."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T00:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html",
+    "sponsored": false
+  },
+  {
+    "slug": "ro-khanna-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "ro khanna",
+    "secondaryKeywords": [
+      "ro khanna",
+      "ro khanna news",
+      "ro khanna today"
+    ],
+    "tags": [
+      "ro khanna",
+      "us trends",
+      "retail-deals",
+      "politico"
+    ],
+    "title": "ro khanna: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Ro Khanna and Andy Beshear plan to announce presidential runs in January. \"ro khanna\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ro khanna\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Politico and national outlets.",
+      "Top reported coverage includes: \"Ro Khanna and Andy Beshear plan to announce presidential runs in January\" and \"Khanna and Beshear Set to Become the First 2028 Presidential Candidates\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Politico.",
+      "Category: retail-deals."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T00:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
+    "sponsored": false
+  },
+  {
+    "slug": "wayshawn-parker-us-trend",
+    "category": "sports",
+    "focusKeyword": "wayshawn parker",
+    "secondaryKeywords": [
+      "wayshawn parker",
+      "wayshawn parker news",
+      "wayshawn parker today"
+    ],
+    "tags": [
+      "wayshawn parker",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "wayshawn parker: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Utah RB Wayshawn Parker to enter 2027 NFL draft. \"wayshawn parker\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"wayshawn parker\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Utah RB Wayshawn Parker to enter 2027 NFL draft\" and \"NFL Draft 2027 Scouting Report for Utah RB Wayshawn Parker\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T00:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50914701/utah-rb-wayshawn-parker-enter-2027-nfl-draft",
+    "sponsored": false
+  },
+  {
+    "slug": "kansas-vs-west-virginia-us-trend",
+    "category": "sports",
+    "focusKeyword": "kansas vs west virginia",
+    "secondaryKeywords": [
+      "kansas vs west virginia",
+      "kansas vs west virginia news",
+      "kansas vs west virginia today"
+    ],
+    "tags": [
+      "kansas vs west virginia",
+      "us trends",
+      "sports",
+      "kansas jayhawks"
+    ],
+    "title": "kansas vs west virginia: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Jayhawks Close out 2026 at No. 23 West Virginia - University of Kansas. \"kansas vs west virginia\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"kansas vs west virginia\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Kansas Jayhawks and national outlets.",
+      "Top reported coverage includes: \"Jayhawks Close out 2026 at No. 23 West Virginia - University of Kansas\" and \"Loud Allen Fieldhouse crowd awaits WVU in Big 12 opener\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Kansas Jayhawks.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T00:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://kuathletics.com/news/2026/12/29/womens-basketball-jayhawks-close-out-2026-at-no-23-west-virginia",
+    "sponsored": false
+  },
+  {
+    "slug": "braden-pegan-us-trend",
+    "category": "sports",
+    "focusKeyword": "braden pegan",
+    "secondaryKeywords": [
+      "braden pegan",
+      "braden pegan news",
+      "braden pegan today"
+    ],
+    "tags": [
+      "braden pegan",
+      "us trends",
+      "sports",
+      "reuters connect"
+    ],
+    "title": "braden pegan: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Licensable picture: AZ: Utah 2026-2027 VRBO Fiesta Bowl Media Conferance. \"braden pegan\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"braden pegan\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Reuters Connect and national outlets.",
+      "Top reported coverage includes: \"Licensable picture: AZ: Utah 2026-2027 VRBO Fiesta Bowl Media Conferance\" and \"VIDEO: Mario Cristobal at Fiesta Bowl media day\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: People.com.",
-      "Category: entertainment."
+      "Primary coverage: Reuters Connect.",
+      "Category: sports."
     ],
     "heatScore": 86,
     "searchVolume": "500+ Searches",
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:00:00.000Z",
+    "publishedAt": "2026-12-31T00:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://people.com/donna-mills-opens-up-what-keeps-me-going-exclusive-clip-12403873",
+    "sourceUrl": "https://www.reutersconnect.com/item/az-utah-2026-2027-vrbo-fiesta-bowl-media-conferance/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDWE83RDQ",
     "sponsored": false
   },
   {
-    "slug": "gucci-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "gucci",
+    "slug": "byu-vs-georgia-us-trend",
+    "category": "sports",
+    "focusKeyword": "byu vs georgia",
     "secondaryKeywords": [
-      "gucci",
-      "gucci news",
-      "gucci today"
+      "byu vs georgia",
+      "byu vs georgia news",
+      "byu vs georgia today"
     ],
     "tags": [
-      "gucci",
+      "byu vs georgia",
       "us trends",
-      "entertainment",
-      "the guardian"
+      "sports",
+      "espn"
     ],
-    "title": "gucci: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Gucci battles PR disaster after boss says top customers ‘milked like cows’. \"gucci\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "byu vs georgia: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Peach Bowl concession specials will include CougarTails and milk. \"byu vs georgia\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"gucci\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The Guardian and national outlets.",
-      "Top reported coverage includes: \"Gucci battles PR disaster after boss says top customers ‘milked like cows’\" and \"Kering CEO Apologizes For Saying Gucci’s Biggest Spenders Were Milked ‘Like Cows’\".",
+      "\"byu vs georgia\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Peach Bowl concession specials will include CougarTails and milk\" and \"Pressure Rises on Kalani Sitake’s BYU After Nick Saban Gives Strong Georgia Verdict\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: The Guardian.",
-      "Category: entertainment."
+      "Search volume: 500+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-30T23:00:00.000Z",
+    "publishedAt": "2026-12-31T00:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50913185/peach-bowl-concession-specials-byu-georgia",
+    "sponsored": false
+  },
+  {
+    "slug": "morgan-scalley-us-trend",
+    "category": "sports",
+    "focusKeyword": "morgan scalley",
+    "secondaryKeywords": [
+      "morgan scalley",
+      "morgan scalley news",
+      "morgan scalley today"
+    ],
+    "tags": [
+      "morgan scalley",
+      "us trends",
+      "sports",
+      "yahoo sports"
+    ],
+    "title": "morgan scalley: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "From coach-in-waiting to 13-0: How Morgan Scalley turned Utah&apos;s risky succession plan into an immediate home run. \"morgan scalley\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"morgan scalley\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"From coach-in-waiting to 13-0: How Morgan Scalley turned Utah&apos;s risky succession plan into an immediate home run\" and \"Utah football: The making of Morgan Scalley\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T00:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/college-football/article/from-coach-in-waiting-to-13-0-how-morgan-scalley-turned-utahs-risky-succession-plan-into-an-immediate-home-run-231759455.html",
     "sponsored": false
   }
 ];
