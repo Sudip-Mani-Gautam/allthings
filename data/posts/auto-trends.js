@@ -1,292 +1,292 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-31T11:55:19.703Z
+ * Last synced: 2026-12-31T19:29:33.638Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "blueface-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "blueface",
+    "slug": "bucks-vs-hawks-us-trend",
+    "category": "sports",
+    "focusKeyword": "bucks vs hawks",
     "secondaryKeywords": [
-      "blueface",
-      "blueface news",
-      "blueface today"
+      "bucks vs hawks",
+      "bucks vs hawks news",
+      "bucks vs hawks today"
     ],
     "tags": [
-      "blueface",
+      "bucks vs hawks",
       "us trends",
-      "entertainment",
-      "hotnewhiphop"
+      "sports",
+      "sportsgambler"
     ],
-    "title": "blueface: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "DJ Akademiks Shares Explicit Texts Between His Friend And Blueface&apos;s New Girlfriend. \"blueface\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "bucks vs hawks: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Milwaukee Bucks vs Atlanta Hawks Prediction, Picks & Odds | NBA Thursday. \"bucks vs hawks\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"blueface\" surged across United States search engines today, reaching 100+ searches as readers followed updates from HotNewHipHop and national outlets.",
-      "Top reported coverage includes: \"DJ Akademiks Shares Explicit Texts Between His Friend And Blueface&apos;s New Girlfriend\" and \"DJ Akademiks Defends Blueface Over Ashley and AJ Drama\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: HotNewHipHop.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T11:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.hotnewhiphop.com/1019149-dj-akademiks-explicit-texts-friend-blueface-girlfriend",
-    "sponsored": false
-  },
-  {
-    "slug": "seth-rogen-wife-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "seth rogen wife",
-    "secondaryKeywords": [
-      "seth rogen wife",
-      "seth rogen wife news",
-      "seth rogen wife today"
-    ],
-    "tags": [
-      "seth rogen wife",
-      "us trends",
-      "tech-gaming",
-      "the guardian"
-    ],
-    "title": "seth rogen wife: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’. \"seth rogen wife\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"seth rogen wife\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The Guardian and national outlets.",
-      "Top reported coverage includes: \"Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’\" and \"Joyce Carol Oates Apologizes for Posts Aimed at Seth Rogen\".",
+      "\"bucks vs hawks\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Sportsgambler and national outlets.",
+      "Top reported coverage includes: \"Milwaukee Bucks vs Atlanta Hawks Prediction, Picks & Odds | NBA Thursday\" and \"Hawks Host Struggling Bucks After Comeback Win Over Bulls\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 2000+ US searches.",
-      "Primary coverage: The Guardian.",
-      "Category: tech-gaming."
+      "Primary coverage: Sportsgambler.",
+      "Category: sports."
     ],
     "heatScore": 88,
     "searchVolume": "2000+ Searches",
     "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-31T11:30:00.000Z",
+    "publishedAt": "2026-12-31T19:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/milwaukee-bucks-vs-atlanta-hawks-prediction-odds-6020054/",
     "sponsored": false
   },
   {
-    "slug": "steelers-release-michael-badgley-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "steelers release michael badgley",
+    "slug": "magic-vs-pacers-us-trend",
+    "category": "sports",
+    "focusKeyword": "magic vs pacers",
     "secondaryKeywords": [
-      "steelers release michael badgley",
-      "steelers release michael badgley news",
-      "steelers release michael badgley today"
+      "magic vs pacers",
+      "magic vs pacers news",
+      "magic vs pacers today"
     ],
     "tags": [
-      "steelers release michael badgley",
+      "magic vs pacers",
+      "us trends",
+      "sports",
+      "sportsgambler"
+    ],
+    "title": "magic vs pacers: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "Orlando Magic vs Indiana Pacers Prediction, Picks & Odds | NBA Thursday. \"magic vs pacers\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"magic vs pacers\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Sportsgambler and national outlets.",
+      "Top reported coverage includes: \"Orlando Magic vs Indiana Pacers Prediction, Picks & Odds | NBA Thursday\" and \"Orlando Magic at Indiana Pacers: Game Preview\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 2000+ US searches.",
+      "Primary coverage: Sportsgambler.",
+      "Category: sports."
+    ],
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T19:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-indiana-pacers-prediction-odds-6020052/",
+    "sponsored": false
+  },
+  {
+    "slug": "blues-vs-golden-knights-us-trend",
+    "category": "sports",
+    "focusKeyword": "blues vs golden knights",
+    "secondaryKeywords": [
+      "blues vs golden knights",
+      "blues vs golden knights news",
+      "blues vs golden knights today"
+    ],
+    "tags": [
+      "blues vs golden knights",
+      "us trends",
+      "sports",
+      "nhl.com"
+    ],
+    "title": "blues vs golden knights: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Projected Lineup: Dec. 31 at Vegas. \"blues vs golden knights\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"blues vs golden knights\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NHL.com and national outlets.",
+      "Top reported coverage includes: \"Projected Lineup: Dec. 31 at Vegas\" and \"Blues vs Golden Knights Prediction, Pick, NHL Odds for Thursday, December 31\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: NHL.com.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T19:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nhl.com/blues/news/projected-lineup-dec-31-at-vegas",
+    "sponsored": false
+  },
+  {
+    "slug": "henry-cavill-r-rated-thriller-us-trend",
+    "category": "finance-economy",
+    "focusKeyword": "henry cavill r-rated thriller",
+    "secondaryKeywords": [
+      "henry cavill r-rated thriller",
+      "henry cavill r-rated thriller news",
+      "henry cavill r-rated thriller today"
+    ],
+    "tags": [
+      "henry cavill r-rated thriller",
+      "us trends",
+      "finance-economy",
+      "collider"
+    ],
+    "title": "henry cavill r-rated thriller: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Henry Cavill’s (Very) R-Rated Thriller Officially Named One of the Biggest Streaming Hits of the Year. \"henry cavill r-rated thriller\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"henry cavill r-rated thriller\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Collider and national outlets.",
+      "Top reported coverage includes: \"Henry Cavill’s (Very) R-Rated Thriller Officially Named One of the Biggest Streaming Hits of the Year\" and \"Henry Cavill and Jake Gyllenhaal’s (Very) R-Rated 98-Minute Thriller Is Still a Streaming Super-Hit\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Collider.",
+      "Category: finance-economy."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T19:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://collider.com/henry-cavill-biggest-streaming-hit-night-hunter/",
+    "sponsored": false
+  },
+  {
+    "slug": "lana-del-rey-new-album-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "lana del rey new album",
+    "secondaryKeywords": [
+      "lana del rey new album",
+      "lana del rey new album news",
+      "lana del rey new album today"
+    ],
+    "tags": [
+      "lana del rey new album",
       "us trends",
       "entertainment",
-      "steelers.com"
+      "pitchfork"
     ],
-    "title": "steelers release michael badgley: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Steelers make practice squad moves. \"steelers release michael badgley\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "lana del rey new album: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend. \"lana del rey new album\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"steelers release michael badgley\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Steelers.com and national outlets.",
-      "Top reported coverage includes: \"Steelers make practice squad moves\" and \"First Call: Steelers make roster moves; penalties could be a big issue in Tennessee\".",
+      "\"lana del rey new album\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Pitchfork and national outlets.",
+      "Top reported coverage includes: \"Lana Del Rey Announces New Albums Stove and You’ve Got a Friend\" and \"Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Steelers.com.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Pitchfork.",
       "Category: entertainment."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-31T11:10:00.000Z",
+    "publishedAt": "2026-12-31T19:10:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.steelers.com/news/steelers-make-practice-squad-moves-x9381",
+    "sourceUrl": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
     "sponsored": false
   },
   {
-    "slug": "jonesboro-mayor-donya-sartor-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "jonesboro mayor donya sartor",
-    "secondaryKeywords": [
-      "jonesboro mayor donya sartor",
-      "jonesboro mayor donya sartor news",
-      "jonesboro mayor donya sartor today"
-    ],
-    "tags": [
-      "jonesboro mayor donya sartor",
-      "us trends",
-      "tech-gaming",
-      "wsb-tv"
-    ],
-    "title": "jonesboro mayor donya sartor: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Jonesboro mayor arrested, released from jail after felony charges. \"jonesboro mayor donya sartor\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jonesboro mayor donya sartor\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WSB-TV and national outlets.",
-      "Top reported coverage includes: \"Jonesboro mayor arrested, released from jail after felony charges\" and \"Arrest warrants filed against Jonesboro mayor after council votes to remove her\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: WSB-TV.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T11:00:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.wsbtv.com/news/local/jonesboro-mayor-arrested-released-jail/DHCWZWDOTNBSFJLH5HJTIFL4AA/",
-    "sponsored": false
-  },
-  {
-    "slug": "tahiti-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "tahiti",
-    "secondaryKeywords": [
-      "tahiti",
-      "tahiti news",
-      "tahiti today"
-    ],
-    "tags": [
-      "tahiti",
-      "us trends",
-      "tech-gaming",
-      "l&apos;echo touristique"
-    ],
-    "title": "tahiti: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Sous pression sur le carburant, Air Tahiti Nui passe sa ligne Papeete-Tokyo en saisonnier. \"tahiti\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"tahiti\" surged across United States search engines today, reaching 100+ searches as readers followed updates from L&apos;Echo touristique and national outlets.",
-      "Top reported coverage includes: \"Sous pression sur le carburant, Air Tahiti Nui passe sa ligne Papeete-Tokyo en saisonnier\" and \"Air Tahiti Nui inaugure sa nouvelle liaison directe sur Sydney\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: L&apos;Echo touristique.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T10:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.lechotouristique.com/transport/sous-pression-sur-le-carburant-air-tahiti-nui-passe-sa-ligne-papeete-tokyo-en-saisonnier",
-    "sponsored": false
-  },
-  {
-    "slug": "kristen-bell-us-trend",
+    "slug": "where-to-watch-the-ball-drop-us-trend",
     "category": "entertainment",
-    "focusKeyword": "kristen bell",
+    "focusKeyword": "where to watch the ball drop",
     "secondaryKeywords": [
-      "kristen bell",
-      "kristen bell news",
-      "kristen bell today"
+      "where to watch the ball drop",
+      "where to watch the ball drop news",
+      "where to watch the ball drop today"
     ],
     "tags": [
-      "kristen bell",
+      "where to watch the ball drop",
       "us trends",
       "entertainment",
-      "yahoo"
+      "the boston globe"
     ],
-    "title": "kristen bell: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Kristen Bell & Dax Shepard Get Closer by Sleeping Apart — Insider. \"kristen bell\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "where to watch the ball drop: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Ring in 2027 with the ultimate guide to all the big New Year’s Eve countdowns and TV specials. \"where to watch the ball drop\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"kristen bell\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Yahoo and national outlets.",
-      "Top reported coverage includes: \"Kristen Bell & Dax Shepard Get Closer by Sleeping Apart — Insider\" and \"EXCLUSIVE: Kristen Bell and Dax Shepard&apos;s Marriage Under Scrutiny as Actor Reveals Depression Battle and Separate Sleeping Arrangements\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Yahoo.",
-      "Category: entertainment."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T10:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/articles/kristen-bell-dax-shepard-closer-073616509.html",
-    "sponsored": false
-  },
-  {
-    "slug": "beyonce-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "beyonce",
-    "secondaryKeywords": [
-      "beyonce",
-      "beyonce news",
-      "beyonce today"
-    ],
-    "tags": [
-      "beyonce",
-      "us trends",
-      "tech-gaming",
-      "usa today"
-    ],
-    "title": "beyonce: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Beyoncé &apos;Act III&apos; album speculation is growing for 2027: Here&apos;s why. \"beyonce\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"beyonce\" surged across United States search engines today, reaching 100+ searches as readers followed updates from USA Today and national outlets.",
-      "Top reported coverage includes: \"Beyoncé &apos;Act III&apos; album speculation is growing for 2027: Here&apos;s why\" and \"From Cowboy Carter to Paisley Park? Whispers Claim Beyoncé Re-Recorded Prince&apos;s &apos;Adore&apos; for Act III\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: USA Today.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T10:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.usatoday.com/story/entertainment/music/2026/12/28/beyonce-act-iii-album-2027/93396703007/",
-    "sponsored": false
-  },
-  {
-    "slug": "frontier-airlines-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "frontier airlines",
-    "secondaryKeywords": [
-      "frontier airlines",
-      "frontier airlines news",
-      "frontier airlines today"
-    ],
-    "tags": [
-      "frontier airlines",
-      "us trends",
-      "tech-gaming",
-      "ap news"
-    ],
-    "title": "frontier airlines: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Frontier Airlines plane swept in New York after bomb threat and no explosives found. \"frontier airlines\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"frontier airlines\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from AP News and national outlets.",
-      "Top reported coverage includes: \"Frontier Airlines plane swept in New York after bomb threat and no explosives found\" and \"Bomb threat sparks major police response at LaGuardia Airport. Here&apos;s what travelers can expect today\".",
+      "\"where to watch the ball drop\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The Boston Globe and national outlets.",
+      "Top reported coverage includes: \"Ring in 2027 with the ultimate guide to all the big New Year’s Eve countdowns and TV specials\" and \"Watch &apos;New Year&apos;s Eve Around the World 2027&apos; With No Sign-in Needed!\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: AP News.",
+      "Primary coverage: The Boston Globe.",
+      "Category: entertainment."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T19:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.bostonglobe.com/2026/12/31/arts/new-years-eve-2027-countdown/",
+    "sponsored": false
+  },
+  {
+    "slug": "clippers-vs-cavaliers-us-trend",
+    "category": "sports",
+    "focusKeyword": "clippers vs cavaliers",
+    "secondaryKeywords": [
+      "clippers vs cavaliers",
+      "clippers vs cavaliers news",
+      "clippers vs cavaliers today"
+    ],
+    "tags": [
+      "clippers vs cavaliers",
+      "us trends",
+      "sports",
+      "yahoo sports"
+    ],
+    "title": "clippers vs cavaliers: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Cavaliers score, lineups today vs Clippers, Darius Garland. \"clippers vs cavaliers\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"clippers vs cavaliers\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Cavaliers score, lineups today vs Clippers, Darius Garland\" and \"Clippers List Five Key Players on Injury Report vs Cavaliers\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T19:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/nba/articles/cavaliers-score-lineups-today-vs-190101811.html",
+    "sponsored": false
+  },
+  {
+    "slug": "carson-wentz-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "carson wentz",
+    "secondaryKeywords": [
+      "carson wentz",
+      "carson wentz news",
+      "carson wentz today"
+    ],
+    "tags": [
+      "carson wentz",
+      "us trends",
+      "tech-gaming",
+      "nbc sports"
+    ],
+    "title": "carson wentz: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Vikings release Carson Wentz. \"carson wentz\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"carson wentz\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NBC Sports and national outlets.",
+      "Top reported coverage includes: \"Vikings release Carson Wentz\" and \"Vikings Waive QB Carson Wentz\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: NBC Sports.",
       "Category: tech-gaming."
     ],
     "heatScore": 87,
@@ -294,83 +294,83 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-31T10:40:00.000Z",
+    "publishedAt": "2026-12-31T18:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://apnews.com/article/laguardia-frontier-airlines-plane-bomb-threat-911e54152498aafd6fdcf0a9f3a74e2f",
+    "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-release-carson-wentz",
     "sponsored": false
   },
   {
-    "slug": "california-storm-flooding-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "california storm flooding",
-    "secondaryKeywords": [
-      "california storm flooding",
-      "california storm flooding news",
-      "california storm flooding today"
-    ],
-    "tags": [
-      "california storm flooding",
-      "us trends",
-      "tech-gaming",
-      "the new york times"
-    ],
-    "title": "california storm flooding: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "A Month’s Rain in a Few Days: What to Know About California’s Storm. \"california storm flooding\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"california storm flooding\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"A Month’s Rain in a Few Days: What to Know About California’s Storm\" and \"Massive winter storm slams Southern California after bringing blizzard conditions to mountains\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: The New York Times.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T10:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
-    "sponsored": false
-  },
-  {
-    "slug": "saudi-pro-league-us-trend",
+    "slug": "dylan-harper-us-trend",
     "category": "sports",
-    "focusKeyword": "saudi pro league",
+    "focusKeyword": "dylan harper",
     "secondaryKeywords": [
-      "saudi pro league",
-      "saudi pro league news",
-      "saudi pro league today"
+      "dylan harper",
+      "dylan harper news",
+      "dylan harper today"
     ],
     "tags": [
-      "saudi pro league",
+      "dylan harper",
       "us trends",
       "sports",
-      "sports mole"
+      "air alamo"
     ],
-    "title": "saudi pro league: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Preview: Al Ittihad vs Al-Taawoun - prediction, team news, lineups. \"saudi pro league\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "dylan harper: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Dylan Harper is bolstering his MIP case by stepping up in Victor Wembanyama&apos;s absence. \"dylan harper\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"saudi pro league\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Sports Mole and national outlets.",
-      "Top reported coverage includes: \"Preview: Al Ittihad vs Al-Taawoun - prediction, team news, lineups\" and \"Rios starts ball training with Al Ittihad ahead of… | Yalla Shoot\".",
+      "\"dylan harper\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Air Alamo and national outlets.",
+      "Top reported coverage includes: \"Dylan Harper is bolstering his MIP case by stepping up in Victor Wembanyama&apos;s absence\" and \"Game Recap: Spurs 123, Grizzlies 104 (Dec. 29)\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Sports Mole.",
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Air Alamo.",
       "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-31T10:10:00.000Z",
+    "publishedAt": "2026-12-31T18:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
+    "sourceUrl": "https://airalamo.com/dylan-harper-is-bolstering-his-mip-case-by-stepping-up-in-victor-wembanyama-s-absence",
+    "sponsored": false
+  },
+  {
+    "slug": "dodd-trophy-us-trend",
+    "category": "sports",
+    "focusKeyword": "dodd trophy",
+    "secondaryKeywords": [
+      "dodd trophy",
+      "dodd trophy news",
+      "dodd trophy today"
+    ],
+    "tags": [
+      "dodd trophy",
+      "us trends",
+      "sports",
+      "247sports"
+    ],
+    "title": "dodd trophy: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Josh Heupel wins 2026 Dodd Trophy as national coach of the year. \"dodd trophy\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"dodd trophy\" surged across United States search engines today, reaching 200+ searches as readers followed updates from 247Sports and national outlets.",
+      "Top reported coverage includes: \"Josh Heupel wins 2026 Dodd Trophy as national coach of the year\" and \"Tennessee football&apos;s Josh Heupel wins Bobby Dodd national coach of year\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: 247Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2026-12-31T18:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://247sports.com/college/tennessee/article/josh-heupel-tennessee-vols-wins-2026-dodd-trophy-national-coach-of-the-year-295065834/",
     "sponsored": false
   }
 ];
