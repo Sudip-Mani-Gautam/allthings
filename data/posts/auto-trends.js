@@ -1,107 +1,144 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2026-12-31T19:29:33.638Z
+ * Last synced: 2027-01-01T01:11:04.553Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "bucks-vs-hawks-us-trend",
+    "slug": "andrew-whitworth-us-trend",
     "category": "sports",
-    "focusKeyword": "bucks vs hawks",
+    "focusKeyword": "andrew whitworth",
     "secondaryKeywords": [
-      "bucks vs hawks",
-      "bucks vs hawks news",
-      "bucks vs hawks today"
+      "andrew whitworth",
+      "andrew whitworth news",
+      "andrew whitworth today"
     ],
     "tags": [
-      "bucks vs hawks",
+      "andrew whitworth",
       "us trends",
       "sports",
-      "sportsgambler"
+      "cincinnati enquirer"
     ],
-    "title": "bucks vs hawks: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Milwaukee Bucks vs Atlanta Hawks Prediction, Picks & Odds | NBA Thursday. \"bucks vs hawks\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "andrew whitworth: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Whitworth says it&apos;s time for ex-Bengal Anderson to be Hall of Famer. \"andrew whitworth\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"bucks vs hawks\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Sportsgambler and national outlets.",
-      "Top reported coverage includes: \"Milwaukee Bucks vs Atlanta Hawks Prediction, Picks & Odds | NBA Thursday\" and \"Hawks Host Struggling Bucks After Comeback Win Over Bulls\".",
+      "\"andrew whitworth\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Cincinnati Enquirer and national outlets.",
+      "Top reported coverage includes: \"Whitworth says it&apos;s time for ex-Bengal Anderson to be Hall of Famer\" and \"Willie Anderson continues his push for the Pro Football Hall of Fame\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Sportsgambler.",
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Cincinnati Enquirer.",
       "Category: sports."
     ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-31T19:10:00.000Z",
+    "publishedAt": "2027-01-01T00:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/milwaukee-bucks-vs-atlanta-hawks-prediction-odds-6020054/",
+    "sourceUrl": "https://www.cincinnati.com/story/sports/nfl/bengals/2026/12/31/andrew-whitworth-supports-willie-anderson-hall-of-fame-case/93440919007/",
     "sponsored": false
   },
   {
-    "slug": "magic-vs-pacers-us-trend",
-    "category": "sports",
-    "focusKeyword": "magic vs pacers",
+    "slug": "netflix-movies-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "netflix movies",
     "secondaryKeywords": [
-      "magic vs pacers",
-      "magic vs pacers news",
-      "magic vs pacers today"
+      "netflix movies",
+      "netflix movies news",
+      "netflix movies today"
     ],
     "tags": [
-      "magic vs pacers",
+      "netflix movies",
       "us trends",
-      "sports",
-      "sportsgambler"
+      "entertainment",
+      "what&apos;s on netflix"
     ],
-    "title": "magic vs pacers: Why It Is Trending in the US Today (2000+ Searches)",
-    "excerpt": "Orlando Magic vs Indiana Pacers Prediction, Picks & Odds | NBA Thursday. \"magic vs pacers\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "netflix movies: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "8 Best New Movies on Netflix in January 2027. \"netflix movies\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"magic vs pacers\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Sportsgambler and national outlets.",
-      "Top reported coverage includes: \"Orlando Magic vs Indiana Pacers Prediction, Picks & Odds | NBA Thursday\" and \"Orlando Magic at Indiana Pacers: Game Preview\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 2000+ US searches.",
-      "Primary coverage: Sportsgambler.",
-      "Category: sports."
-    ],
-    "heatScore": 88,
-    "searchVolume": "2000+ Searches",
-    "searchNumeric": 2000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T19:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-indiana-pacers-prediction-odds-6020052/",
-    "sponsored": false
-  },
-  {
-    "slug": "blues-vs-golden-knights-us-trend",
-    "category": "sports",
-    "focusKeyword": "blues vs golden knights",
-    "secondaryKeywords": [
-      "blues vs golden knights",
-      "blues vs golden knights news",
-      "blues vs golden knights today"
-    ],
-    "tags": [
-      "blues vs golden knights",
-      "us trends",
-      "sports",
-      "nhl.com"
-    ],
-    "title": "blues vs golden knights: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Projected Lineup: Dec. 31 at Vegas. \"blues vs golden knights\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"blues vs golden knights\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NHL.com and national outlets.",
-      "Top reported coverage includes: \"Projected Lineup: Dec. 31 at Vegas\" and \"Blues vs Golden Knights Prediction, Pick, NHL Odds for Thursday, December 31\".",
+      "\"netflix movies\" surged across United States search engines today, reaching 500+ searches as readers followed updates from What&apos;s on Netflix and national outlets.",
+      "Top reported coverage includes: \"8 Best New Movies on Netflix in January 2027\" and \"10 new and returning Netflix shows to kick off the new year\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: NHL.com.",
+      "Primary coverage: What&apos;s on Netflix.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-01T00:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.whats-on-netflix.com/what-to-watch/8-best-new-movies-on-netflix-in-january-2027/",
+    "sponsored": false
+  },
+  {
+    "slug": "uber-ride-us-trend",
+    "category": "retail-deals",
+    "focusKeyword": "uber ride",
+    "secondaryKeywords": [
+      "uber ride",
+      "uber ride news",
+      "uber ride today"
+    ],
+    "tags": [
+      "uber ride",
+      "us trends",
+      "retail-deals",
+      "fox news"
+    ],
+    "title": "uber ride: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Uber driver admits targeting elderly passenger in shocking $26K credit card scam, police say. \"uber ride\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"uber ride\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Fox News and national outlets.",
+      "Top reported coverage includes: \"Uber driver admits targeting elderly passenger in shocking $26K credit card scam, police say\" and \"Uber driver arrested after charging Bradenton 90-year-old $26K+ for ride home: police\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Fox News.",
+      "Category: retail-deals."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-01T00:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.foxnews.com/us/uber-driver-admits-targeting-elderly-passenger-shocking-26k-credit-card-scam-police-say",
+    "sponsored": false
+  },
+  {
+    "slug": "western-kentucky-basketball-us-trend",
+    "category": "sports",
+    "focusKeyword": "western kentucky basketball",
+    "secondaryKeywords": [
+      "western kentucky basketball",
+      "western kentucky basketball news",
+      "western kentucky basketball today"
+    ],
+    "tags": [
+      "western kentucky basketball",
+      "us trends",
+      "sports",
+      "newsbreak: local news & alerts"
+    ],
+    "title": "western kentucky basketball: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Kennesaw State Hosts Western Kentucky on Thursday. \"western kentucky basketball\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"western kentucky basketball\" surged across United States search engines today, reaching 500+ searches as readers followed updates from NewsBreak: Local News & Alerts and national outlets.",
+      "Top reported coverage includes: \"Kennesaw State Hosts Western Kentucky on Thursday\" and \"Best bets today for all sports: New Year&apos;s Eve picks include Western Kentucky vs. Kennesaw State men&apos;s college basketball play [12/31/2026]\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: NewsBreak: Local News & Alerts.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -109,268 +146,231 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-31T19:10:00.000Z",
+    "publishedAt": "2027-01-01T00:50:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nhl.com/blues/news/projected-lineup-dec-31-at-vegas",
+    "sourceUrl": "https://www.newsbreak.com/ball-exclusives-359366719/5100829610642-kennesaw-state-hosts-western-kentucky-on-thursday",
     "sponsored": false
   },
   {
-    "slug": "henry-cavill-r-rated-thriller-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "henry cavill r-rated thriller",
-    "secondaryKeywords": [
-      "henry cavill r-rated thriller",
-      "henry cavill r-rated thriller news",
-      "henry cavill r-rated thriller today"
-    ],
-    "tags": [
-      "henry cavill r-rated thriller",
-      "us trends",
-      "finance-economy",
-      "collider"
-    ],
-    "title": "henry cavill r-rated thriller: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Henry Cavill’s (Very) R-Rated Thriller Officially Named One of the Biggest Streaming Hits of the Year. \"henry cavill r-rated thriller\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"henry cavill r-rated thriller\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Collider and national outlets.",
-      "Top reported coverage includes: \"Henry Cavill’s (Very) R-Rated Thriller Officially Named One of the Biggest Streaming Hits of the Year\" and \"Henry Cavill and Jake Gyllenhaal’s (Very) R-Rated 98-Minute Thriller Is Still a Streaming Super-Hit\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Collider.",
-      "Category: finance-economy."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T19:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://collider.com/henry-cavill-biggest-streaming-hit-night-hunter/",
-    "sponsored": false
-  },
-  {
-    "slug": "lana-del-rey-new-album-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "lana del rey new album",
-    "secondaryKeywords": [
-      "lana del rey new album",
-      "lana del rey new album news",
-      "lana del rey new album today"
-    ],
-    "tags": [
-      "lana del rey new album",
-      "us trends",
-      "entertainment",
-      "pitchfork"
-    ],
-    "title": "lana del rey new album: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend. \"lana del rey new album\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"lana del rey new album\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Pitchfork and national outlets.",
-      "Top reported coverage includes: \"Lana Del Rey Announces New Albums Stove and You’ve Got a Friend\" and \"Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Pitchfork.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T19:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
-    "sponsored": false
-  },
-  {
-    "slug": "where-to-watch-the-ball-drop-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "where to watch the ball drop",
-    "secondaryKeywords": [
-      "where to watch the ball drop",
-      "where to watch the ball drop news",
-      "where to watch the ball drop today"
-    ],
-    "tags": [
-      "where to watch the ball drop",
-      "us trends",
-      "entertainment",
-      "the boston globe"
-    ],
-    "title": "where to watch the ball drop: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Ring in 2027 with the ultimate guide to all the big New Year’s Eve countdowns and TV specials. \"where to watch the ball drop\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"where to watch the ball drop\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The Boston Globe and national outlets.",
-      "Top reported coverage includes: \"Ring in 2027 with the ultimate guide to all the big New Year’s Eve countdowns and TV specials\" and \"Watch &apos;New Year&apos;s Eve Around the World 2027&apos; With No Sign-in Needed!\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: The Boston Globe.",
-      "Category: entertainment."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T19:10:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.bostonglobe.com/2026/12/31/arts/new-years-eve-2027-countdown/",
-    "sponsored": false
-  },
-  {
-    "slug": "clippers-vs-cavaliers-us-trend",
+    "slug": "james-garner-us-trend",
     "category": "sports",
-    "focusKeyword": "clippers vs cavaliers",
+    "focusKeyword": "james garner",
     "secondaryKeywords": [
-      "clippers vs cavaliers",
-      "clippers vs cavaliers news",
-      "clippers vs cavaliers today"
+      "james garner",
+      "james garner news",
+      "james garner today"
     ],
     "tags": [
-      "clippers vs cavaliers",
+      "james garner",
+      "us trends",
+      "sports",
+      "wsj"
+    ],
+    "title": "james garner: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "‘The Rockford Files’ Review: A Private Eye’s New Guise on NBC. \"james garner\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"james garner\" surged across United States search engines today, reaching 200+ searches as readers followed updates from WSJ and national outlets.",
+      "Top reported coverage includes: \"‘The Rockford Files’ Review: A Private Eye’s New Guise on NBC\" and \"David Boreanaz’s Reboot of a Classic NBC Detective Series Officially Debuts a Perfect 100% Rotten Tomatoes Score\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: WSJ.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-01T00:50:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.wsj.com/arts-culture/television/the-rockford-files-review-a-private-eyes-new-guise-on-nbc-af50466b",
+    "sponsored": false
+  },
+  {
+    "slug": "lamar-jackson-us-trend",
+    "category": "sports",
+    "focusKeyword": "lamar jackson",
+    "secondaryKeywords": [
+      "lamar jackson",
+      "lamar jackson news",
+      "lamar jackson today"
+    ],
+    "tags": [
+      "lamar jackson",
       "us trends",
       "sports",
       "yahoo sports"
     ],
-    "title": "clippers vs cavaliers: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Cavaliers score, lineups today vs Clippers, Darius Garland. \"clippers vs cavaliers\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "lamar jackson: Why It Is Trending in the US Today (2000+ Searches)",
+    "excerpt": "What Happened to Lamar Jackson, and Has He Played His Final Game for the Ravens? Why the Star QB Is Out for TNF vs. Bengals in Week 17. \"lamar jackson\" reached 2000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"clippers vs cavaliers\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Cavaliers score, lineups today vs Clippers, Darius Garland\" and \"Clippers List Five Key Players on Injury Report vs Cavaliers\".",
+      "\"lamar jackson\" surged across United States search engines today, reaching 2000+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"What Happened to Lamar Jackson, and Has He Played His Final Game for the Ravens? Why the Star QB Is Out for TNF vs. Bengals in Week 17\" and \"Ravens shut down Lamar Jackson due to injury as major contract decisions loom - The Athletic\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 5000+ US searches.",
+      "Search volume: 2000+ US searches.",
       "Primary coverage: Yahoo Sports.",
       "Category: sports."
     ],
-    "heatScore": 89,
-    "searchVolume": "5000+ Searches",
-    "searchNumeric": 5000,
+    "heatScore": 88,
+    "searchVolume": "2000+ Searches",
+    "searchNumeric": 2000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-31T19:00:00.000Z",
+    "publishedAt": "2027-01-01T00:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/nba/articles/cavaliers-score-lineups-today-vs-190101811.html",
+    "sourceUrl": "https://sports.yahoo.com/nfl/articles/happened-lamar-jackson-played-final-002708307.html",
     "sponsored": false
   },
   {
-    "slug": "carson-wentz-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "carson wentz",
-    "secondaryKeywords": [
-      "carson wentz",
-      "carson wentz news",
-      "carson wentz today"
-    ],
-    "tags": [
-      "carson wentz",
-      "us trends",
-      "tech-gaming",
-      "nbc sports"
-    ],
-    "title": "carson wentz: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Vikings release Carson Wentz. \"carson wentz\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"carson wentz\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from NBC Sports and national outlets.",
-      "Top reported coverage includes: \"Vikings release Carson Wentz\" and \"Vikings Waive QB Carson Wentz\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: NBC Sports.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2026-12-31T18:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-release-carson-wentz",
-    "sponsored": false
-  },
-  {
-    "slug": "dylan-harper-us-trend",
+    "slug": "domantas-sabonis-us-trend",
     "category": "sports",
-    "focusKeyword": "dylan harper",
+    "focusKeyword": "domantas sabonis",
     "secondaryKeywords": [
-      "dylan harper",
-      "dylan harper news",
-      "dylan harper today"
+      "domantas sabonis",
+      "domantas sabonis news",
+      "domantas sabonis today"
     ],
     "tags": [
-      "dylan harper",
+      "domantas sabonis",
       "us trends",
       "sports",
-      "air alamo"
+      "the new york times"
     ],
-    "title": "dylan harper: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Dylan Harper is bolstering his MIP case by stepping up in Victor Wembanyama&apos;s absence. \"dylan harper\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "domantas sabonis: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "NBA trade deadline: What all 30 teams need most, from help for Steph Curry to a Clippers rebuild - The Athletic. \"domantas sabonis\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"dylan harper\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Air Alamo and national outlets.",
-      "Top reported coverage includes: \"Dylan Harper is bolstering his MIP case by stepping up in Victor Wembanyama&apos;s absence\" and \"Game Recap: Spurs 123, Grizzlies 104 (Dec. 29)\".",
+      "\"domantas sabonis\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"NBA trade deadline: What all 30 teams need most, from help for Steph Curry to a Clippers rebuild - The Athletic\" and \"The latest Late Night NBA Intel from NBA Trade Season\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: Air Alamo.",
+      "Search volume: 500+ US searches.",
+      "Primary coverage: The New York Times.",
       "Category: sports."
     ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-31T18:50:00.000Z",
+    "publishedAt": "2027-01-01T00:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://airalamo.com/dylan-harper-is-bolstering-his-mip-case-by-stepping-up-in-victor-wembanyama-s-absence",
+    "sourceUrl": "https://www.nytimes.com/athletic/7885965/2026/12/28/nba-trade-deadline-needs-2026-27/",
     "sponsored": false
   },
   {
-    "slug": "dodd-trophy-us-trend",
-    "category": "sports",
-    "focusKeyword": "dodd trophy",
+    "slug": "george-clooney-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "george clooney",
     "secondaryKeywords": [
-      "dodd trophy",
-      "dodd trophy news",
-      "dodd trophy today"
+      "george clooney",
+      "george clooney news",
+      "george clooney today"
     ],
     "tags": [
-      "dodd trophy",
+      "george clooney",
       "us trends",
-      "sports",
-      "247sports"
+      "entertainment",
+      "yahoo"
     ],
-    "title": "dodd trophy: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Josh Heupel wins 2026 Dodd Trophy as national coach of the year. \"dodd trophy\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "george clooney: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "George Clooney Reportedly Stressed Out As Amal’s Demanding New Job Pulls Couple Apart: ‘Marriage Could Really Suffer’. \"george clooney\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"dodd trophy\" surged across United States search engines today, reaching 200+ searches as readers followed updates from 247Sports and national outlets.",
-      "Top reported coverage includes: \"Josh Heupel wins 2026 Dodd Trophy as national coach of the year\" and \"Tennessee football&apos;s Josh Heupel wins Bobby Dodd national coach of year\".",
+      "\"george clooney\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo and national outlets.",
+      "Top reported coverage includes: \"George Clooney Reportedly Stressed Out As Amal’s Demanding New Job Pulls Couple Apart: ‘Marriage Could Really Suffer’\" and \"George and Amal Clooney preparing for next big chapter with twins in France\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: 247Sports.",
-      "Category: sports."
+      "Primary coverage: Yahoo.",
+      "Category: entertainment."
     ],
     "heatScore": 85,
     "searchVolume": "200+ Searches",
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2026-12-31T18:50:00.000Z",
+    "publishedAt": "2027-01-01T00:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://247sports.com/college/tennessee/article/josh-heupel-tennessee-vols-wins-2026-dodd-trophy-national-coach-of-the-year-295065834/",
+    "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/articles/george-clooney-reportedly-stressed-amal-150000407.html",
+    "sponsored": false
+  },
+  {
+    "slug": "richard-sherman-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "richard sherman",
+    "secondaryKeywords": [
+      "richard sherman",
+      "richard sherman news",
+      "richard sherman today"
+    ],
+    "tags": [
+      "richard sherman",
+      "us trends",
+      "tech-gaming",
+      "yahoo sports"
+    ],
+    "title": "richard sherman: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Richard Sherman explains resurfaced clip showing him on ‘Judge Judy’ as a child. \"richard sherman\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"richard sherman\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Richard Sherman explains resurfaced clip showing him on ‘Judge Judy’ as a child\" and \"Former Seattle Seahawks star Richard Sherman was once a ten-year-old on Judge Judy, and the old clip has\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-01T00:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/nfl/articles/richard-sherman-explains-resurfaced-clip-150037071.html",
+    "sponsored": false
+  },
+  {
+    "slug": "gucci-stock-us-trend",
+    "category": "finance-economy",
+    "focusKeyword": "gucci stock",
+    "secondaryKeywords": [
+      "gucci stock",
+      "gucci stock news",
+      "gucci stock today"
+    ],
+    "tags": [
+      "gucci stock",
+      "us trends",
+      "finance-economy",
+      "reuters"
+    ],
+    "title": "gucci stock: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025. \"gucci stock\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"gucci stock\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Reuters and national outlets.",
+      "Top reported coverage includes: \"Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025\" and \"Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Reuters.",
+      "Category: finance-economy."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-01T00:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.reuters.com/business/retail-consumer/gucci-owner-kering-discarded-157000-bags-shoes-worth-tens-millions-2025-2026-12-31/",
     "sponsored": false
   }
 ];
