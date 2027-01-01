@@ -1,70 +1,33 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2027-01-01T12:09:37.176Z
+ * Last synced: 2027-01-01T21:56:47.157Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "is-the-stock-market-open-today-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "is the stock market open today",
-    "secondaryKeywords": [
-      "is the stock market open today",
-      "is the stock market open today news",
-      "is the stock market open today today"
-    ],
-    "tags": [
-      "is the stock market open today",
-      "us trends",
-      "finance-economy",
-      "yahoo finance"
-    ],
-    "title": "is the stock market open today: Why It Is Trending in the US Today (20000+ Searches)",
-    "excerpt": "Is the stock market open on New Year&apos;s Eve and New Year&apos;s Day? Trading hours heading into 2027.. \"is the stock market open today\" reached 20000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"is the stock market open today\" surged across United States search engines today, reaching 20000+ searches as readers followed updates from Yahoo Finance and national outlets.",
-      "Top reported coverage includes: \"Is the stock market open on New Year&apos;s Eve and New Year&apos;s Day? Trading hours heading into 2027.\" and \"Is the stock market open New Year&apos;s Day 2027? See NYSE trading hours\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 20000+ US searches.",
-      "Primary coverage: Yahoo Finance.",
-      "Category: finance-economy."
-    ],
-    "heatScore": 91,
-    "searchVolume": "20000+ Searches",
-    "searchNumeric": 20000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:50:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://finance.yahoo.com/personal-finance/investing/article/is-the-stock-market-open-on-new-years-eve-and-new-years-day-trading-hours-heading-into-2027-133327524.html",
-    "sponsored": false
-  },
-  {
-    "slug": "hubert-hurkacz-us-trend",
+    "slug": "kevin-knight-us-trend",
     "category": "entertainment",
-    "focusKeyword": "hubert hurkacz",
+    "focusKeyword": "kevin knight",
     "secondaryKeywords": [
-      "hubert hurkacz",
-      "hubert hurkacz news",
-      "hubert hurkacz today"
+      "kevin knight",
+      "kevin knight news",
+      "kevin knight today"
     ],
     "tags": [
-      "hubert hurkacz",
+      "kevin knight",
       "us trends",
       "entertainment",
-      "przegląd sportowy"
+      "all elite wrestling"
     ],
-    "title": "hubert hurkacz: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "United Cup: Polska - Szwajcaria: relacja na żywo. Chwalińska i Świątek w akcji! LIVE. \"hubert hurkacz\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "kevin knight: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "AEW x Cascade Skating: Kevin Knight Birthday & Merch Drop. \"kevin knight\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"hubert hurkacz\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Przegląd Sportowy and national outlets.",
-      "Top reported coverage includes: \"United Cup: Polska - Szwajcaria: relacja na żywo. Chwalińska i Świątek w akcji! LIVE\" and \"Chwalińska zdemolowała Bencić! Szwajcarka nie wiedziała, gdzie jest\".",
+      "\"kevin knight\" surged across United States search engines today, reaching 200+ searches as readers followed updates from All Elite Wrestling and national outlets.",
+      "Top reported coverage includes: \"AEW x Cascade Skating: Kevin Knight Birthday & Merch Drop\" and \"AEW Star Rings In 2027 With Birthday Skate Night After Dynamite\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: Przegląd Sportowy.",
+      "Primary coverage: All Elite Wrestling.",
       "Category: entertainment."
     ],
     "heatScore": 85,
@@ -72,73 +35,147 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:50:00.000Z",
+    "publishedAt": "2027-01-01T21:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://przegladsportowy.onet.pl/tenis/united-cup-polska-szwajcaria-relacja-na-zywo-chwalinska-i-swiatek-w-akcji-live/v24gynd",
+    "sourceUrl": "https://www.allelitewrestling.com/news/aew-x-cascade-skating-kevin-knight-birthday",
     "sponsored": false
   },
   {
-    "slug": "ms-rachel-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "ms rachel",
+    "slug": "carson-wentz-giants-us-trend",
+    "category": "sports",
+    "focusKeyword": "carson wentz giants",
     "secondaryKeywords": [
-      "ms rachel",
-      "ms rachel news",
-      "ms rachel today"
+      "carson wentz giants",
+      "carson wentz giants news",
+      "carson wentz giants today"
     ],
     "tags": [
-      "ms rachel",
+      "carson wentz giants",
       "us trends",
-      "tech-gaming",
-      "portland press herald - maine sunday telegram"
+      "sports",
+      "espn"
     ],
-    "title": "ms rachel: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Ms. Rachel sued by former business partners. \"ms rachel\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "carson wentz giants: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Sources: Giants claim Carson Wentz off waivers from Vikings. \"carson wentz giants\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"ms rachel\" surged across United States search engines today, reaching 100+ searches as readers followed updates from Portland Press Herald - Maine Sunday Telegram and national outlets.",
-      "Top reported coverage includes: \"Ms. Rachel sued by former business partners\" and \"Maine native Ms. Rachel accused of cutting ex-partners out of ‘Songs for Littles’\".",
+      "\"carson wentz giants\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Sources: Giants claim Carson Wentz off waivers from Vikings\" and \"NFL news roundup: Vikings waive veteran QB Carson Wentz; Lions RB Jahmyr Gibbs (ankle) DNP\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: Portland Press Herald - Maine Sunday Telegram.",
-      "Category: tech-gaming."
+      "Search volume: 200+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:50:00.000Z",
+    "publishedAt": "2027-01-01T21:40:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.pressherald.com/2026/12/30/ms-rachel-sued-by-former-business-partners/",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
     "sponsored": false
   },
   {
-    "slug": "playstation-plus-january-2027-games-us-trend",
-    "category": "sports",
-    "focusKeyword": "playstation plus january 2027 games",
+    "slug": "mike-dunleavy-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "mike dunleavy",
     "secondaryKeywords": [
-      "playstation plus january 2027 games",
-      "playstation plus january 2027 games news",
-      "playstation plus january 2027 games today"
+      "mike dunleavy",
+      "mike dunleavy news",
+      "mike dunleavy today"
     ],
     "tags": [
-      "playstation plus january 2027 games",
+      "mike dunleavy",
+      "us trends",
+      "entertainment",
+      "the new york times"
+    ],
+    "title": "mike dunleavy: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Warriors GM says Kristaps Porziņģis left team ‘high and dry’ with a ‘lowbrow move’. \"mike dunleavy\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"mike dunleavy\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Times and national outlets.",
+      "Top reported coverage includes: \"Warriors GM says Kristaps Porziņģis left team ‘high and dry’ with a ‘lowbrow move’\" and \"Warriors&apos; Dunleavy Slams Kristaps Porzingis for &apos;Low-Brow Move&apos; After Not Showing Up to Camp\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The New York Times.",
+      "Category: entertainment."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-01T21:40:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nytimes.com/athletic/7902680/2027/01/01/warriors-gm-porzingis-comments-contract-health-nba/",
+    "sponsored": false
+  },
+  {
+    "slug": "mike-bobo-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "mike bobo",
+    "secondaryKeywords": [
+      "mike bobo",
+      "mike bobo news",
+      "mike bobo today"
+    ],
+    "tags": [
+      "mike bobo",
+      "us trends",
+      "entertainment",
+      "nbc sports"
+    ],
+    "title": "mike bobo: Why It Is Trending in the US Today (5000+ Searches)",
+    "excerpt": "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak. \"mike bobo\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"mike bobo\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from NBC Sports and national outlets.",
+      "Top reported coverage includes: \"Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak\" and \"Smith-Njigba keeps pace for single-season receiving record with 121 yards\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 5000+ US searches.",
+      "Primary coverage: NBC Sports.",
+      "Category: entertainment."
+    ],
+    "heatScore": 89,
+    "searchVolume": "5000+ Searches",
+    "searchNumeric": 5000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-01T21:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak",
+    "sponsored": false
+  },
+  {
+    "slug": "byu-football-roster-us-trend",
+    "category": "sports",
+    "focusKeyword": "byu football roster",
+    "secondaryKeywords": [
+      "byu football roster",
+      "byu football roster news",
+      "byu football roster today"
+    ],
+    "tags": [
+      "byu football roster",
       "us trends",
       "sports",
-      "playstation.blog"
+      "byu athletics"
     ],
-    "title": "playstation plus january 2027 games: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter. \"playstation plus january 2027 games\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "title": "byu football roster: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "BYU-Nike Contract Renewed Through 2033. \"byu football roster\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"playstation plus january 2027 games\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from PlayStation.Blog and national outlets.",
-      "Top reported coverage includes: \"PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter\" and \"Ghost Of Yōtei Legends And Kena: Bridge Of Spirits Lead The January 2027 PlayStation Plus Free Games Drop\".",
+      "\"byu football roster\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from BYU Athletics and national outlets.",
+      "Top reported coverage includes: \"BYU-Nike Contract Renewed Through 2033\" and \"BYU vs. Georgia score, live updates: College Football Playoff Peach Bowl predictions, odds and latest - The Athletic\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: PlayStation.Blog.",
+      "Primary coverage: BYU Athletics.",
       "Category: sports."
     ],
     "heatScore": 87,
@@ -146,73 +183,110 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:40:00.000Z",
+    "publishedAt": "2027-01-01T21:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+    "sourceUrl": "https://byucougars.com/news/2026/12/30/byu-nike-contract-renewed-through-2033",
     "sponsored": false
   },
   {
-    "slug": "local-news-us-trend",
+    "slug": "jack-smith-us-trend",
     "category": "entertainment",
-    "focusKeyword": "local news",
+    "focusKeyword": "jack smith",
     "secondaryKeywords": [
-      "local news",
-      "local news news",
-      "local news today"
+      "jack smith",
+      "jack smith news",
+      "jack smith today"
     ],
     "tags": [
-      "local news",
+      "jack smith",
       "us trends",
       "entertainment",
-      "triblive.com"
+      "the new york sun"
     ],
-    "title": "local news: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Editorial: 2026 in review. \"local news\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jack smith: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Jack Smith’s Secret Mar-a-Lago Report Faces Crucial Court Test as Trump Fights To Keep It Buried. \"jack smith\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"local news\" surged across United States search engines today, reaching 100+ searches as readers followed updates from TribLIVE.com and national outlets.",
-      "Top reported coverage includes: \"Editorial: 2026 in review\" and \"Booming data centers, ICE detention, a Dem trifecta, and Pa.’s other biggest stories in 2026\".",
+      "\"jack smith\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Sun and national outlets.",
+      "Top reported coverage includes: \"Jack Smith’s Secret Mar-a-Lago Report Faces Crucial Court Test as Trump Fights To Keep It Buried\" and \"Trump DOJ Warns Jack Smith It Could Seize Royalties From His Tell-All Memoir\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: TribLIVE.com.",
+      "Search volume: 200+ US searches.",
+      "Primary coverage: The New York Sun.",
       "Category: entertainment."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:30:00.000Z",
+    "publishedAt": "2027-01-01T21:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://triblive.com/opinion/editorial-2026-in-review/",
+    "sourceUrl": "https://www.nysun.com/article/jack-smiths-secret-mar-a-lago-report-faces-crucial-court-test-as-trump-fights-to-keep-it-buried",
     "sponsored": false
   },
   {
-    "slug": "flash-flood-warning-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "flash flood warning",
+    "slug": "commanders-vs-jaguars-us-trend",
+    "category": "sports",
+    "focusKeyword": "commanders vs jaguars",
     "secondaryKeywords": [
-      "flash flood warning",
-      "flash flood warning news",
-      "flash flood warning today"
+      "commanders vs jaguars",
+      "commanders vs jaguars news",
+      "commanders vs jaguars today"
     ],
     "tags": [
-      "flash flood warning",
+      "commanders vs jaguars",
       "us trends",
-      "tech-gaming",
-      "abc7 bay area"
+      "sports",
+      "espn"
     ],
-    "title": "flash flood warning: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Bay Area weather live updates: Bay Area assesses damage after atmospheric river storm - ABC7 San Francisco. \"flash flood warning\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "commanders vs jaguars: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Source - WR Jennings to make Commanders debut vs. Jaguars. \"commanders vs jaguars\" reached 200+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"flash flood warning\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ABC7 Bay Area and national outlets.",
-      "Top reported coverage includes: \"Bay Area weather live updates: Bay Area assesses damage after atmospheric river storm - ABC7 San Francisco\" and \"California rainfall map: See exactly how much rain your neighborhood got during the latest storm\".",
+      "\"commanders vs jaguars\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Source - WR Jennings to make Commanders debut vs. Jaguars\" and \"Commanders will elevate WR Jauan Jennings for Saturday’s game\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 200+ US searches.",
-      "Primary coverage: ABC7 Bay Area.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-01T21:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50939231/source-wr-jennings-make-commanders-debut-vs-jaguars",
+    "sponsored": false
+  },
+  {
+    "slug": "drew-bobo-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "drew bobo",
+    "secondaryKeywords": [
+      "drew bobo",
+      "drew bobo news",
+      "drew bobo today"
+    ],
+    "tags": [
+      "drew bobo",
+      "us trends",
+      "tech-gaming",
+      "yahoo sports"
+    ],
+    "title": "drew bobo: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Georgia Veteran Lineman Reveals How Kirby Smart Reacted to Joe Moore Award News. \"drew bobo\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"drew bobo\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Georgia Veteran Lineman Reveals How Kirby Smart Reacted to Joe Moore Award News\" and \"UGA center Drew Bobo explains how Kirby Smart has used Joe Moore award as motivation for CFP\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Yahoo Sports.",
       "Category: tech-gaming."
     ],
     "heatScore": 85,
@@ -220,157 +294,83 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 200,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:20:00.000Z",
+    "publishedAt": "2027-01-01T21:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/",
+    "sourceUrl": "https://sports.yahoo.com/college-football/articles/georgia-veteran-lineman-reveals-kirby-170036832.html",
     "sponsored": false
   },
   {
-    "slug": "home-prices-us-trend",
-    "category": "finance-economy",
-    "focusKeyword": "home prices",
+    "slug": "byu-coach-us-trend",
+    "category": "sports",
+    "focusKeyword": "byu coach",
     "secondaryKeywords": [
-      "home prices",
-      "home prices news",
-      "home prices today"
+      "byu coach",
+      "byu coach news",
+      "byu coach today"
     ],
     "tags": [
-      "home prices",
+      "byu coach",
       "us trends",
-      "finance-economy",
-      "realtor.com"
+      "sports",
+      "espn"
     ],
-    "title": "home prices: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Home Asking Prices Dropped the Most in These Cities in 2026, Offering Buyers Some Relief. \"home prices\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "byu coach: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "The coaching ties run deep between rivals Utah and BYU. \"byu coach\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"home prices\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Realtor.com and national outlets.",
-      "Top reported coverage includes: \"Home Asking Prices Dropped the Most in These Cities in 2026, Offering Buyers Some Relief\" and \"104 housing markets where home prices are falling heading into 2027\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Realtor.com.",
-      "Category: finance-economy."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.realtor.com/news/trends/home-prices-falling-cities-2026/",
-    "sponsored": false
-  },
-  {
-    "slug": "housing-market-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "housing market",
-    "secondaryKeywords": [
-      "housing market",
-      "housing market news",
-      "housing market today"
-    ],
-    "tags": [
-      "housing market",
-      "us trends",
-      "tech-gaming",
-      "cnbc"
-    ],
-    "title": "housing market: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card. \"housing market\" reached 100+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"housing market\" surged across United States search engines today, reaching 100+ searches as readers followed updates from CNBC and national outlets.",
-      "Top reported coverage includes: \"2027 housing market forecast: Mortgage rates, home prices and the AI wild card\" and \"‘Playmakers’: Industry execs make bold predictions for 2027\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: CNBC.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-    "sponsored": false
-  },
-  {
-    "slug": "movie-times-us-trend",
-    "category": "retail-deals",
-    "focusKeyword": "movie times",
-    "secondaryKeywords": [
-      "movie times",
-      "movie times news",
-      "movie times today"
-    ],
-    "tags": [
-      "movie times",
-      "us trends",
-      "retail-deals",
-      "the new york times"
-    ],
-    "title": "movie times: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.. \"movie times\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"movie times\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.\" and \"The 5 Biggest Takeaways From a Resurgent, $10.5 Billion 2026 Box Office\".",
+      "\"byu coach\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"The coaching ties run deep between rivals Utah and BYU\" and \"The College Football Playoff Team Backed by Private Equity\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 1000+ US searches.",
-      "Primary coverage: The New York Times.",
-      "Category: retail-deals."
+      "Primary coverage: ESPN.",
+      "Category: sports."
     ],
     "heatScore": 87,
     "searchVolume": "1000+ Searches",
     "searchNumeric": 1000,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:10:00.000Z",
+    "publishedAt": "2027-01-01T21:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50873080/playoff-utah-byu-quarterfinals-coaching-ties",
     "sponsored": false
   },
   {
-    "slug": "jonesboro-mayor-donya-sartor-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "jonesboro mayor donya sartor",
+    "slug": "jemele-hill-us-trend",
+    "category": "sports",
+    "focusKeyword": "jemele hill",
     "secondaryKeywords": [
-      "jonesboro mayor donya sartor",
-      "jonesboro mayor donya sartor news",
-      "jonesboro mayor donya sartor today"
+      "jemele hill",
+      "jemele hill news",
+      "jemele hill today"
     ],
     "tags": [
-      "jonesboro mayor donya sartor",
+      "jemele hill",
       "us trends",
-      "tech-gaming",
-      "wsb-tv"
+      "sports",
+      "fox news"
     ],
-    "title": "jonesboro mayor donya sartor: Why It Is Trending in the US Today (100+ Searches)",
-    "excerpt": "Jonesboro mayor arrested, released from jail after felony charges. \"jonesboro mayor donya sartor\" reached 100+ US searches today—here is what is happening and where to follow updates.",
+    "title": "jemele hill: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a &apos;coach killer&apos;. \"jemele hill\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"jonesboro mayor donya sartor\" surged across United States search engines today, reaching 100+ searches as readers followed updates from WSB-TV and national outlets.",
-      "Top reported coverage includes: \"Jonesboro mayor arrested, released from jail after felony charges\" and \"Arrest warrants filed against Jonesboro mayor after council votes to remove her\".",
+      "\"jemele hill\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Fox News and national outlets.",
+      "Top reported coverage includes: \"Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a &apos;coach killer&apos;\" and \"“Impossible to Win”: Ex-ESPN Host Urges Fever to Hire Phil Jackson-Like Personality to Handle Caitlin Clark Spotlight\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
-      "Search volume: 100+ US searches.",
-      "Primary coverage: WSB-TV.",
-      "Category: tech-gaming."
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Fox News.",
+      "Category: sports."
     ],
-    "heatScore": 84,
-    "searchVolume": "100+ Searches",
-    "searchNumeric": 100,
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2027-01-01T11:00:00.000Z",
+    "publishedAt": "2027-01-01T21:20:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.wsbtv.com/news/local/jonesboro-mayor-arrested-released-jail/DHCWZWDOTNBSFJLH5HJTIFL4AA/",
+    "sourceUrl": "https://www.foxnews.com/outkick-sports/jemele-hill-fox-news-17-minute-video-asking-caitlin-clark-coach-killer",
     "sponsored": false
   }
 ];
