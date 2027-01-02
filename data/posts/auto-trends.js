@@ -1,366 +1,70 @@
 /**
  * Auto-generated US Trending Posts from Google Trends US RSS
- * Last synced: 2027-01-01T21:56:47.157Z
+ * Last synced: 2027-01-02T04:47:43.754Z
  */
 export const AUTO_TRENDS_POSTS = [
   {
-    "slug": "kevin-knight-us-trend",
+    "slug": "newsmax-us-trend",
     "category": "entertainment",
-    "focusKeyword": "kevin knight",
+    "focusKeyword": "newsmax",
     "secondaryKeywords": [
-      "kevin knight",
-      "kevin knight news",
-      "kevin knight today"
+      "newsmax",
+      "newsmax news",
+      "newsmax today"
     ],
     "tags": [
-      "kevin knight",
+      "newsmax",
       "us trends",
       "entertainment",
-      "all elite wrestling"
+      "fox10 news"
     ],
-    "title": "kevin knight: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "AEW x Cascade Skating: Kevin Knight Birthday & Merch Drop. \"kevin knight\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "title": "newsmax: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "WATCH LIVE: MoonPie Over Mobile New Year celebration. \"newsmax\" reached 500+ US searches today—here is what is happening and where to follow updates.",
     "bodyParagraphs": [
-      "\"kevin knight\" surged across United States search engines today, reaching 200+ searches as readers followed updates from All Elite Wrestling and national outlets.",
-      "Top reported coverage includes: \"AEW x Cascade Skating: Kevin Knight Birthday & Merch Drop\" and \"AEW Star Rings In 2027 With Birthday Skate Night After Dynamite\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: All Elite Wrestling.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.allelitewrestling.com/news/aew-x-cascade-skating-kevin-knight-birthday",
-    "sponsored": false
-  },
-  {
-    "slug": "carson-wentz-giants-us-trend",
-    "category": "sports",
-    "focusKeyword": "carson wentz giants",
-    "secondaryKeywords": [
-      "carson wentz giants",
-      "carson wentz giants news",
-      "carson wentz giants today"
-    ],
-    "tags": [
-      "carson wentz giants",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "carson wentz giants: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Sources: Giants claim Carson Wentz off waivers from Vikings. \"carson wentz giants\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"carson wentz giants\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Sources: Giants claim Carson Wentz off waivers from Vikings\" and \"NFL news roundup: Vikings waive veteran QB Carson Wentz; Lions RB Jahmyr Gibbs (ankle) DNP\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
-    "sponsored": false
-  },
-  {
-    "slug": "mike-dunleavy-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "mike dunleavy",
-    "secondaryKeywords": [
-      "mike dunleavy",
-      "mike dunleavy news",
-      "mike dunleavy today"
-    ],
-    "tags": [
-      "mike dunleavy",
-      "us trends",
-      "entertainment",
-      "the new york times"
-    ],
-    "title": "mike dunleavy: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Warriors GM says Kristaps Porziņģis left team ‘high and dry’ with a ‘lowbrow move’. \"mike dunleavy\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mike dunleavy\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Times and national outlets.",
-      "Top reported coverage includes: \"Warriors GM says Kristaps Porziņģis left team ‘high and dry’ with a ‘lowbrow move’\" and \"Warriors&apos; Dunleavy Slams Kristaps Porzingis for &apos;Low-Brow Move&apos; After Not Showing Up to Camp\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: The New York Times.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:40:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nytimes.com/athletic/7902680/2027/01/01/warriors-gm-porzingis-comments-contract-health-nba/",
-    "sponsored": false
-  },
-  {
-    "slug": "mike-bobo-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "mike bobo",
-    "secondaryKeywords": [
-      "mike bobo",
-      "mike bobo news",
-      "mike bobo today"
-    ],
-    "tags": [
-      "mike bobo",
-      "us trends",
-      "entertainment",
-      "nbc sports"
-    ],
-    "title": "mike bobo: Why It Is Trending in the US Today (5000+ Searches)",
-    "excerpt": "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak. \"mike bobo\" reached 5000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"mike bobo\" surged across United States search engines today, reaching 5000+ searches as readers followed updates from NBC Sports and national outlets.",
-      "Top reported coverage includes: \"Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak\" and \"Smith-Njigba keeps pace for single-season receiving record with 121 yards\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 5000+ US searches.",
-      "Primary coverage: NBC Sports.",
-      "Category: entertainment."
-    ],
-    "heatScore": 89,
-    "searchVolume": "5000+ Searches",
-    "searchNumeric": 5000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak",
-    "sponsored": false
-  },
-  {
-    "slug": "byu-football-roster-us-trend",
-    "category": "sports",
-    "focusKeyword": "byu football roster",
-    "secondaryKeywords": [
-      "byu football roster",
-      "byu football roster news",
-      "byu football roster today"
-    ],
-    "tags": [
-      "byu football roster",
-      "us trends",
-      "sports",
-      "byu athletics"
-    ],
-    "title": "byu football roster: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "BYU-Nike Contract Renewed Through 2033. \"byu football roster\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"byu football roster\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from BYU Athletics and national outlets.",
-      "Top reported coverage includes: \"BYU-Nike Contract Renewed Through 2033\" and \"BYU vs. Georgia score, live updates: College Football Playoff Peach Bowl predictions, odds and latest - The Athletic\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: BYU Athletics.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://byucougars.com/news/2026/12/30/byu-nike-contract-renewed-through-2033",
-    "sponsored": false
-  },
-  {
-    "slug": "jack-smith-us-trend",
-    "category": "entertainment",
-    "focusKeyword": "jack smith",
-    "secondaryKeywords": [
-      "jack smith",
-      "jack smith news",
-      "jack smith today"
-    ],
-    "tags": [
-      "jack smith",
-      "us trends",
-      "entertainment",
-      "the new york sun"
-    ],
-    "title": "jack smith: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Jack Smith’s Secret Mar-a-Lago Report Faces Crucial Court Test as Trump Fights To Keep It Buried. \"jack smith\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jack smith\" surged across United States search engines today, reaching 200+ searches as readers followed updates from The New York Sun and national outlets.",
-      "Top reported coverage includes: \"Jack Smith’s Secret Mar-a-Lago Report Faces Crucial Court Test as Trump Fights To Keep It Buried\" and \"Trump DOJ Warns Jack Smith It Could Seize Royalties From His Tell-All Memoir\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: The New York Sun.",
-      "Category: entertainment."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.nysun.com/article/jack-smiths-secret-mar-a-lago-report-faces-crucial-court-test-as-trump-fights-to-keep-it-buried",
-    "sponsored": false
-  },
-  {
-    "slug": "commanders-vs-jaguars-us-trend",
-    "category": "sports",
-    "focusKeyword": "commanders vs jaguars",
-    "secondaryKeywords": [
-      "commanders vs jaguars",
-      "commanders vs jaguars news",
-      "commanders vs jaguars today"
-    ],
-    "tags": [
-      "commanders vs jaguars",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "commanders vs jaguars: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Source - WR Jennings to make Commanders debut vs. Jaguars. \"commanders vs jaguars\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"commanders vs jaguars\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"Source - WR Jennings to make Commanders debut vs. Jaguars\" and \"Commanders will elevate WR Jauan Jennings for Saturday’s game\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50939231/source-wr-jennings-make-commanders-debut-vs-jaguars",
-    "sponsored": false
-  },
-  {
-    "slug": "drew-bobo-us-trend",
-    "category": "tech-gaming",
-    "focusKeyword": "drew bobo",
-    "secondaryKeywords": [
-      "drew bobo",
-      "drew bobo news",
-      "drew bobo today"
-    ],
-    "tags": [
-      "drew bobo",
-      "us trends",
-      "tech-gaming",
-      "yahoo sports"
-    ],
-    "title": "drew bobo: Why It Is Trending in the US Today (200+ Searches)",
-    "excerpt": "Georgia Veteran Lineman Reveals How Kirby Smart Reacted to Joe Moore Award News. \"drew bobo\" reached 200+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"drew bobo\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Yahoo Sports and national outlets.",
-      "Top reported coverage includes: \"Georgia Veteran Lineman Reveals How Kirby Smart Reacted to Joe Moore Award News\" and \"UGA center Drew Bobo explains how Kirby Smart has used Joe Moore award as motivation for CFP\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 200+ US searches.",
-      "Primary coverage: Yahoo Sports.",
-      "Category: tech-gaming."
-    ],
-    "heatScore": 85,
-    "searchVolume": "200+ Searches",
-    "searchNumeric": 200,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:30:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://sports.yahoo.com/college-football/articles/georgia-veteran-lineman-reveals-kirby-170036832.html",
-    "sponsored": false
-  },
-  {
-    "slug": "byu-coach-us-trend",
-    "category": "sports",
-    "focusKeyword": "byu coach",
-    "secondaryKeywords": [
-      "byu coach",
-      "byu coach news",
-      "byu coach today"
-    ],
-    "tags": [
-      "byu coach",
-      "us trends",
-      "sports",
-      "espn"
-    ],
-    "title": "byu coach: Why It Is Trending in the US Today (1000+ Searches)",
-    "excerpt": "The coaching ties run deep between rivals Utah and BYU. \"byu coach\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"byu coach\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from ESPN and national outlets.",
-      "Top reported coverage includes: \"The coaching ties run deep between rivals Utah and BYU\" and \"The College Football Playoff Team Backed by Private Equity\".",
-      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
-    ],
-    "takeaways": [
-      "Search volume: 1000+ US searches.",
-      "Primary coverage: ESPN.",
-      "Category: sports."
-    ],
-    "heatScore": 87,
-    "searchVolume": "1000+ Searches",
-    "searchNumeric": 1000,
-    "region": "United States",
-    "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:20:00.000Z",
-    "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.espn.com/college-football/story/_/id/50873080/playoff-utah-byu-quarterfinals-coaching-ties",
-    "sponsored": false
-  },
-  {
-    "slug": "jemele-hill-us-trend",
-    "category": "sports",
-    "focusKeyword": "jemele hill",
-    "secondaryKeywords": [
-      "jemele hill",
-      "jemele hill news",
-      "jemele hill today"
-    ],
-    "tags": [
-      "jemele hill",
-      "us trends",
-      "sports",
-      "fox news"
-    ],
-    "title": "jemele hill: Why It Is Trending in the US Today (500+ Searches)",
-    "excerpt": "Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a &apos;coach killer&apos;. \"jemele hill\" reached 500+ US searches today—here is what is happening and where to follow updates.",
-    "bodyParagraphs": [
-      "\"jemele hill\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Fox News and national outlets.",
-      "Top reported coverage includes: \"Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a &apos;coach killer&apos;\" and \"“Impossible to Win”: Ex-ESPN Host Urges Fever to Hire Phil Jackson-Like Personality to Handle Caitlin Clark Spotlight\".",
+      "\"newsmax\" surged across United States search engines today, reaching 500+ searches as readers followed updates from FOX10 News and national outlets.",
+      "Top reported coverage includes: \"WATCH LIVE: MoonPie Over Mobile New Year celebration\" and \"MoonPie Drop: How to stream New Year’s Eve celebration in downtown Mobile\".",
       "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
     ],
     "takeaways": [
       "Search volume: 500+ US searches.",
-      "Primary coverage: Fox News.",
+      "Primary coverage: FOX10 News.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-02T04:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.fox10tv.com/2026/12/30/watch-live-moonpie-over-mobile-new-year-celebration/",
+    "sponsored": false
+  },
+  {
+    "slug": "payton-pritchard-us-trend",
+    "category": "sports",
+    "focusKeyword": "payton pritchard",
+    "secondaryKeywords": [
+      "payton pritchard",
+      "payton pritchard news",
+      "payton pritchard today"
+    ],
+    "tags": [
+      "payton pritchard",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "payton pritchard: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Celtics 134-120 Cavaliers (Dec 28, 2026) Game Recap. \"payton pritchard\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"payton pritchard\" surged across United States search engines today, reaching 500+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"Celtics 134-120 Cavaliers (Dec 28, 2026) Game Recap\" and \"NBA season live updates: Anthony Davis traded to Warriors in season&apos;s first blockbuster - The Athletic\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: ESPN.",
       "Category: sports."
     ],
     "heatScore": 86,
@@ -368,9 +72,305 @@ export const AUTO_TRENDS_POSTS = [
     "searchNumeric": 500,
     "region": "United States",
     "readTime": "2 min read",
-    "publishedAt": "2027-01-01T21:20:00.000Z",
+    "publishedAt": "2027-01-02T04:30:00.000Z",
     "author": "AllThings Trends Desk",
-    "sourceUrl": "https://www.foxnews.com/outkick-sports/jemele-hill-fox-news-17-minute-video-asking-caitlin-clark-coach-killer",
+    "sourceUrl": "https://www.espn.com/nba/recap/_/gameId/401910208",
+    "sponsored": false
+  },
+  {
+    "slug": "ana-gabriela-amato-cause-of-death-us-trend",
+    "category": "sports",
+    "focusKeyword": "ana gabriela amato cause of death",
+    "secondaryKeywords": [
+      "ana gabriela amato cause of death",
+      "ana gabriela amato cause of death news",
+      "ana gabriela amato cause of death today"
+    ],
+    "tags": [
+      "ana gabriela amato cause of death",
+      "us trends",
+      "sports",
+      "yahoo sports"
+    ],
+    "title": "ana gabriela amato cause of death: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Al Qadsiah announces death of Ana Gabriela, wife of striker Julián Quiñones. \"ana gabriela amato cause of death\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"ana gabriela amato cause of death\" surged across United States search engines today, reaching 500+ searches as readers followed updates from Yahoo Sports and national outlets.",
+      "Top reported coverage includes: \"Al Qadsiah announces death of Ana Gabriela, wife of striker Julián Quiñones\" and \"Ana Gabriela Amato, wife of Mexican soccer star Julián Quiñones, dies\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: Yahoo Sports.",
+      "Category: sports."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-02T04:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://sports.yahoo.com/soccer/article/al-qadsiah-announces-death-of-ana-gabriela-wife-of-striker-julian-quinones-133155897.html",
+    "sponsored": false
+  },
+  {
+    "slug": "qatar-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "qatar",
+    "secondaryKeywords": [
+      "qatar",
+      "qatar news",
+      "qatar today"
+    ],
+    "tags": [
+      "qatar",
+      "us trends",
+      "tech-gaming",
+      "wsj"
+    ],
+    "title": "qatar: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Qatar Says It Intercepted Aerial Attacks. \"qatar\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"qatar\" surged across United States search engines today, reaching 200+ searches as readers followed updates from WSJ and national outlets.",
+      "Top reported coverage includes: \"Qatar Says It Intercepted Aerial Attacks\" and \"Qatar: the interior ministry says there are no casualties and no damage after attacks were successfully intercepted\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: WSJ.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-02T04:30:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-it-intercepted-aerial-attacks-36tfABKqcqhBsPl7bRaQ",
+    "sponsored": false
+  },
+  {
+    "slug": "mike-lawler-us-trend",
+    "category": "tech-gaming",
+    "focusKeyword": "mike lawler",
+    "secondaryKeywords": [
+      "mike lawler",
+      "mike lawler news",
+      "mike lawler today"
+    ],
+    "tags": [
+      "mike lawler",
+      "us trends",
+      "tech-gaming",
+      "the daily beast"
+    ],
+    "title": "mike lawler: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Kaitlan Collins Humiliates Trump With Brutal Flashback. \"mike lawler\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"mike lawler\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Daily Beast and national outlets.",
+      "Top reported coverage includes: \"Kaitlan Collins Humiliates Trump With Brutal Flashback\" and \"CNN’s Kaitlan Collins Calls Out Trump Over Cuba Attack Claims\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: The Daily Beast.",
+      "Category: tech-gaming."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-02T04:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.thedailybeast.com/kaitlan-collins-humiliates-trump-with-brutal-flashback",
+    "sponsored": false
+  },
+  {
+    "slug": "bears-vs-lions-us-trend",
+    "category": "sports",
+    "focusKeyword": "bears vs lions",
+    "secondaryKeywords": [
+      "bears vs lions",
+      "bears vs lions news",
+      "bears vs lions today"
+    ],
+    "tags": [
+      "bears vs lions",
+      "us trends",
+      "sports",
+      "espn"
+    ],
+    "title": "bears vs lions: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "&apos;Doesn&apos;t get any better than this:&apos; Bears-Lions roundtable: Key matchup, best bet, health checks. \"bears vs lions\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"bears vs lions\" surged across United States search engines today, reaching 200+ searches as readers followed updates from ESPN and national outlets.",
+      "Top reported coverage includes: \"&apos;Doesn&apos;t get any better than this:&apos; Bears-Lions roundtable: Key matchup, best bet, health checks\" and \"Football 301 on NFC North showdown: Here&apos;s what will ultimately decide Lions-Bears\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: ESPN.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-02T04:20:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting",
+    "sponsored": false
+  },
+  {
+    "slug": "celtics-us-trend",
+    "category": "sports",
+    "focusKeyword": "celtics",
+    "secondaryKeywords": [
+      "celtics",
+      "celtics news",
+      "celtics today"
+    ],
+    "tags": [
+      "celtics",
+      "us trends",
+      "sports",
+      "the boston globe"
+    ],
+    "title": "celtics: Why It Is Trending in the US Today (10000+ Searches)",
+    "excerpt": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form?. \"celtics\" reached 10000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"celtics\" surged across United States search engines today, reaching 10000+ searches as readers followed updates from The Boston Globe and national outlets.",
+      "Top reported coverage includes: \"Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form?\" and \"Live updates: Celtics lead Jazz in first quarter\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 10000+ US searches.",
+      "Primary coverage: The Boston Globe.",
+      "Category: sports."
+    ],
+    "heatScore": 90,
+    "searchVolume": "10000+ Searches",
+    "searchNumeric": 10000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-02T04:10:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://www.bostonglobe.com/2027/01/01/sports/celtics-jazz-january-1-preview/",
+    "sponsored": false
+  },
+  {
+    "slug": "mike-pompeo-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "mike pompeo",
+    "secondaryKeywords": [
+      "mike pompeo",
+      "mike pompeo news",
+      "mike pompeo today"
+    ],
+    "tags": [
+      "mike pompeo",
+      "us trends",
+      "entertainment",
+      "the hill"
+    ],
+    "title": "mike pompeo: Why It Is Trending in the US Today (500+ Searches)",
+    "excerpt": "Pompeo: Overthrowing Cuban regime would ‘benefit’ US and Cuba. \"mike pompeo\" reached 500+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"mike pompeo\" surged across United States search engines today, reaching 500+ searches as readers followed updates from The Hill and national outlets.",
+      "Top reported coverage includes: \"Pompeo: Overthrowing Cuban regime would ‘benefit’ US and Cuba\" and \"Watch Mike Pompeo warns US cannot underestimate Cuban drone capabilities - America&apos;s Newsroom\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 500+ US searches.",
+      "Primary coverage: The Hill.",
+      "Category: entertainment."
+    ],
+    "heatScore": 86,
+    "searchVolume": "500+ Searches",
+    "searchNumeric": 500,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-02T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://thehill.com/policy/international/6303287-mike-pompeo-overthrowing-cuban-regime-enormous-benefit/",
+    "sponsored": false
+  },
+  {
+    "slug": "stranger-things-us-trend",
+    "category": "entertainment",
+    "focusKeyword": "stranger things",
+    "secondaryKeywords": [
+      "stranger things",
+      "stranger things news",
+      "stranger things today"
+    ],
+    "tags": [
+      "stranger things",
+      "us trends",
+      "entertainment",
+      "collider"
+    ],
+    "title": "stranger things: Why It Is Trending in the US Today (1000+ Searches)",
+    "excerpt": "‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release. \"stranger things\" reached 1000+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"stranger things\" surged across United States search engines today, reaching 1000+ searches as readers followed updates from Collider and national outlets.",
+      "Top reported coverage includes: \"‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release\" and \"Stranger Things: Other Worlds – Release Date, Cast, Story and Everything We Know\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 1000+ US searches.",
+      "Primary coverage: Collider.",
+      "Category: entertainment."
+    ],
+    "heatScore": 87,
+    "searchVolume": "1000+ Searches",
+    "searchNumeric": 1000,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-02T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/",
+    "sponsored": false
+  },
+  {
+    "slug": "nicholas-hoult-us-trend",
+    "category": "sports",
+    "focusKeyword": "nicholas hoult",
+    "secondaryKeywords": [
+      "nicholas hoult",
+      "nicholas hoult news",
+      "nicholas hoult today"
+    ],
+    "tags": [
+      "nicholas hoult",
+      "us trends",
+      "sports",
+      "entertainment weekly"
+    ],
+    "title": "nicholas hoult: Why It Is Trending in the US Today (200+ Searches)",
+    "excerpt": "Nicholas Hoult’s sons get a sweet surprise from the Los Angeles Lakers in rare photos. \"nicholas hoult\" reached 200+ US searches today—here is what is happening and where to follow updates.",
+    "bodyParagraphs": [
+      "\"nicholas hoult\" surged across United States search engines today, reaching 200+ searches as readers followed updates from Entertainment Weekly and national outlets.",
+      "Top reported coverage includes: \"Nicholas Hoult’s sons get a sweet surprise from the Los Angeles Lakers in rare photos\" and \"Nicholas Hoult’s 2 Sons Surprised by Los Angeles Lakers’ Luka Dončić Before Recent Home Game in Rare Photo\".",
+      "AllThings monitors live Google Trends US RSS signals to surface what Americans are searching right now along with primary source links."
+    ],
+    "takeaways": [
+      "Search volume: 200+ US searches.",
+      "Primary coverage: Entertainment Weekly.",
+      "Category: sports."
+    ],
+    "heatScore": 85,
+    "searchVolume": "200+ Searches",
+    "searchNumeric": 200,
+    "region": "United States",
+    "readTime": "2 min read",
+    "publishedAt": "2027-01-02T04:00:00.000Z",
+    "author": "AllThings Trends Desk",
+    "sourceUrl": "https://ew.com/nicholas-hoult-sons-get-los-angeles-lakers-surprise-rare-photos-12434807",
     "sponsored": false
   }
 ];
